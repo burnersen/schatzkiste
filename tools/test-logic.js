@@ -80,7 +80,7 @@ for (const lvl of [1, 2, 3]) {
         if (!(want === got && Number.isInteger(got) && got >= 0)) { ok(false, `Kopfrechnen Stufe ${lvl}: ${r.q} → ${r.a}`); break; }
     }
     n++;
-    for (const g of ['reihe', 'kette', 'einkauf', 'geld', 'uhr', 'salat', 'rueckwaerts', 'saetze', 'slf', 'zaehlen', 'suche', 'unterschied', 'muster', 'stroop', 'zahlenmerken', 'merkliste', 'kim', 'koffer', 'buchstabe', 'zahl', 'muenze', 'janein']) {
+    for (const g of ['reihe', 'kette', 'einkauf', 'geld', 'uhr', 'salat', 'rueckwaerts', 'saetze', 'zaehlen', 'suche', 'unterschied', 'muster', 'stroop', 'zahlenmerken', 'merkliste', 'kim', 'koffer', 'zahl', 'muenze', 'janein']) {
         try {
             const c = ctx(g);
             for (let i = 0; i < 60; i++) {

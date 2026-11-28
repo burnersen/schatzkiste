@@ -72,7 +72,7 @@
         for (let i = 0; i < n; i++) coins.push(SK.pick(pool));
         coins.sort((a, b) => b - a);
         const sum = Math.round(coins.reduce((a, b) => a + b, 0) * 100) / 100;
-        const node = () => h('div', { class: 'coins' }, coins.map(c => h('span', { class: 'coin ' + (c >= 5 ? 'note' : c >= 1 ? 'euro' : c >= .1 ? 'gold' : 'copper'), text: c >= 1 ? c + ' ' + SK.loc('_money') : Math.round(c * 100) + ' ct' })));
+        const node = () => grown(h('div', { class: 'coins' }, coins.map(c => h('span', { class: 'coin ' + (c >= 5 ? 'note' : c >= 1 ? 'euro' : c >= .1 ? 'gold' : 'copper'), text: c >= 1 ? c + ' ' + SK.loc('_money') : Math.round(c * 100) + ' ct' }))));
         return { q: node, a: SK.money(sum), label: 'Wie viel Geld ist das?', say: t('Wie viel Geld ist das?') };
     };
     const clockWords = (hh, m) => {
@@ -134,14 +134,6 @@
         const l = []; while (l.length < n) l.push(abc[SK.rnd(abc.length)]);
         return { q: l.join('   '), label: 'Bildet einen Satz: Jedes Wort beginnt mit einem dieser Buchstaben, in dieser Reihenfolge', n: '' };
     };
-    /** Stadt-Land-Fluss: Buchstabe und Kategorie, beide ohne Wiederholung, bis alle einmal dran waren */
-    G.slf = ctx => {
-        const abc = SK.loc('_alphabet'), n = ctx.opt('n', 1);
-        const src = SK.aud() === 'kinder' ? 'kategorien-kinder' : ctx.opt('set', 'gross') === 'klassisch' ? 'kategorien-klassisch' : 'kategorien';
-        const l = SK.draw('slf-abc', [...abc].map(c => ({ id: c, x: c }))).x;
-        const cats = []; for (let i = 0; i < n; i++) { const c = SK.draw('slf-' + src, SK.items(src)); if (c && !cats.includes(c.x)) cats.push(c.x); }
-        return { q: [l].concat(cats), label: 'Wer findet zuerst etwas Passendes?', say: l + '. ' + cats.join(', ') };
-    };
     G.zaehlen = (ctx, lvl) => {
         const s = SK.draw('zaehlen', SK.items('sprichwoerter').filter(x => x.a && (x.x + x.a).length < [45, 70, 120][lvl - 1]));
         if (!s) return null;
@@ -153,14 +145,28 @@
     };
 
     /* ---------- Suchbilder aus Symbolen ---------- */
-    const grid = (cells, colsN, cls) => { const g = h('div', { class: 'symgrid ' + (cls || '') }, cells.map(c => h('span', { text: c }))); g.style.setProperty('--n', colsN); g.style.setProperty('--r', Math.ceil(cells.length / colsN)); return g; };
+    /* Ein Feld aus Symbolen. Mit free = true sucht es sich selbst die Aufteilung, die das Feld am besten füllt (hoch oder quer). */
+    const CW = 1.45, CH = 1.3;   // Platz je Symbol in em, mit Abstand
+    const grid = (cells, colsN, cls, free) => {
+        const g = h('div', { class: 'symgrid ' + (cls || '') }, cells.map(c => h('span', { text: c })));
+        g.style.setProperty('--n', colsN);
+        g._fit = wrap => {
+            const W = wrap.clientWidth, H = wrap.clientHeight;
+            let c = colsN, size = Math.min(W / (colsN * CW), H / (Math.ceil(cells.length / colsN) * CH));
+            if (free) { const b = SK.ui.grid(cells.length, W, H, CW / CH); c = b.cols; size = b.size / CH; }
+            g.style.setProperty('--n', c);
+            g.style.fontSize = Math.floor(size) + 'px';
+        };
+        return g;
+    };
+    const grown = (node, max) => { node._fit = () => SK.ui.grow(node, max); return node; };
     G.suche = (ctx, lvl) => {
         const [colsN, rows, kinds] = [[4, 3, 3], [6, 4, 4], [8, 5, 6]][lvl - 1];
         const s = SK.sample(sym(), kinds);
         if (s.length < 2) return null;
         const cells = []; for (let i = 0; i < colsN * rows; i++) cells.push(SK.pick(s).x);
         const target = s[0], n = cells.filter(c => c === target.x).length;
-        return { q: () => grid(cells, colsN), a: String(n), label: t('Wie oft ist %s zu sehen?', target.x + ' ' + target.a), say: t('Wie oft ist %s zu sehen?', target.a) };
+        return { q: () => grid(cells, colsN, '', true), a: String(n), label: t('Wie oft ist %s zu sehen?', target.x + ' ' + target.a), say: t('Wie oft ist %s zu sehen?', target.a) };
     };
     G.unterschied = (ctx, lvl) => {
         const [colsN, rows] = [[3, 2], [4, 3], [5, 4]][lvl - 1];
@@ -168,7 +174,18 @@
         if (s.length < colsN * rows + 1) return null;
         const a = s.slice(0, colsN * rows).map(x => x.x), b = [...a], i = SK.rnd(a.length);
         b[i] = s[s.length - 1].x;
-        return { q: () => h('div', { class: 'twogrids' }, grid(a, colsN), grid(b, colsN)), a: t('Reihe %s, Platz %s', Math.floor(i / colsN) + 1, i % colsN + 1), n: a[i] + ' → ' + b[i], label: 'Ein Symbol ist anders. Welches?', say: t('Ein Symbol ist anders. Welches?') };
+        const two = () => {
+            const ga = grid(a, colsN), gb = grid(b, colsN), box = h('div', { class: 'twogrids' }, ga, gb);
+            /* nebeneinander oder übereinander, je nachdem, was die Symbole größer macht */
+            box._fit = wrap => {
+                const W = wrap.clientWidth, H = wrap.clientHeight, f = (w, hh) => Math.min(w / (colsN * CW + .6), hh / (rows * CH + .6));
+                const side = f(W / 2 - 8, H), stack = f(W, H / 2 - 8);
+                box.style.flexDirection = stack > side ? 'column' : 'row';
+                box.style.fontSize = Math.floor(Math.max(side, stack)) + 'px';
+            };
+            return box;
+        };
+        return { q: two, a: t('Reihe %s, Platz %s', Math.floor(i / colsN) + 1, i % colsN + 1), n: a[i] + ' → ' + b[i], label: 'Ein Symbol ist anders. Welches?', say: t('Ein Symbol ist anders. Welches?') };
     };
     G.muster = (ctx, lvl) => {
         const pats = lvl === 1 ? ['AB', 'AAB', 'ABB'] : lvl === 2 ? ['ABC', 'AABB', 'ABAC', 'ABBC'] : ['ABCB', 'AABC', 'ABCD', 'ABACAD', 'AABBC'];
@@ -176,13 +193,13 @@
         const len = Math.max(7, pat.length * 2 + R(1, pat.length - 1)), seq = [];
         for (let i = 0; i <= len; i++) seq.push(s['ABCD'.indexOf(pat[i % pat.length])]);
         const last = seq.pop();
-        return { q: () => grid(seq.concat('❓'), Math.min(seq.length + 1, 6), 'pattern'), a: last, label: 'Welches Zeichen kommt als nächstes?', say: t('Welches Zeichen kommt als nächstes?') };
+        return { q: () => grid(seq.concat('❓'), Math.min(seq.length + 1, 6), 'pattern', true), a: last, label: 'Welches Zeichen kommt als nächstes?', say: t('Welches Zeichen kommt als nächstes?') };
     };
     G.stroop = (ctx, lvl) => {
         const cols = [['ROT', '#d11a1a'], ['BLAU', '#1d4ed8'], ['GRÜN', '#15803d'], ['GELB', '#e6b800'], ['SCHWARZ', '#111111'], ['LILA', '#7e22ce'], ['ORANGE', '#ea6a00']].slice(0, [4, 5, 7][lvl - 1]);
         const n = [1, 3, 6][lvl - 1], out = [];
         for (let i = 0; i < n; i++) { const w = SK.pick(cols), c = SK.pick(cols.filter(x => x !== w)); out.push([w, c]); }
-        const node = () => h('div', { class: 'stroop' }, out.map(([w, c]) => h('span', { text: t(w[0]), style: { color: c[1] } })));
+        const node = () => grown(h('div', { class: 'stroop' }, out.map(([w, c]) => h('span', { text: t(w[0]), style: { color: c[1] } }))), 400);
         return { q: node, a: out.map(([, c]) => t(c[0])).join(', '), label: 'Nicht lesen! Sagt die Farbe, in der das Wort geschrieben ist', say: ' ' };
     };
 
@@ -203,7 +220,7 @@
         const n = ctx.opt('n', [5, 8, 12][lvl - 1]);
         const s = SK.sample(sym(), n), gone = SK.pick(s), rest = SK.shuffle(s.filter(x => x !== gone));
         const colsN = Math.ceil(Math.sqrt(n * 1.5));
-        return { q: () => grid(s.map(x => x.x), colsN, 'kim'), coverQ: () => grid(rest.map(x => x.x), colsN, 'kim'), a: gone.x + ' ' + gone.a, hideQ: true, solveLabel: 'Was fehlt?', label: 'Gut ansehen, dann verdecken: Ein Ding verschwindet', say: t('Gut ansehen. Gleich verschwindet ein Ding.') };
+        return { q: () => grid(s.map(x => x.x), colsN, 'kim', true), coverQ: () => grid(rest.map(x => x.x), colsN, 'kim', true), a: gone.x + ' ' + gone.a, hideQ: true, solveLabel: 'Was fehlt?', label: 'Gut ansehen, dann verdecken: Ein Ding verschwindet', say: t('Gut ansehen. Gleich verschwindet ein Ding.') };
     };
     G.koffer = ctx => {
         const st = ctx.state = ctx.state || { list: [] };
@@ -211,11 +228,10 @@
         if (!d) return null;
         const before = st.list.length;
         st.list.push(d.x);
-        return { q: [before ? t('… %s Dinge sind schon im Koffer, und dazu kommt:', before) : t('Ich packe meinen Koffer und nehme mit:'), d.x], a: [...st.list], solveLabel: 'Koffer öffnen', label: 'Reihum alles aufzählen, was schon im Koffer ist', say: d.x };
+        return { head: before ? t('… %s Dinge sind schon im Koffer, und dazu kommt:', before) : t('Ich packe meinen Koffer und nehme mit:'), q: d.x, a: [...st.list], solveLabel: 'Koffer öffnen', label: 'Reihum alles aufzählen, was schon im Koffer ist', say: d.x };
     };
 
     /* ---------- Ziehungen ---------- */
-    G.buchstabe = ctx => { const abc = ctx.opt('alle', false) ? SK.loc('_alphabetFull') : SK.loc('_alphabet'); const it = SK.draw('abc' + abc.length, [...abc].map(c => ({ id: c, x: c }))); return { q: it.x }; };
     G.zahl = ctx => { const max = ctx.opt('max', 10); const it = SK.draw('zahl' + max, Array.from({ length: max }, (_, i) => ({ id: String(i + 1), x: String(i + 1) }))); return { q: it.x }; };
     G.muenze = () => ({ q: SK.rnd(2) ? [t('Kopf'), '🙂'] : [t('Zahl'), '1️⃣'] });
     G.janein = () => ({ q: SK.pick([t('Ja'), t('Nein'), t('Ja'), t('Nein'), t('Vielleicht')]) });

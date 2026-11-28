@@ -89,20 +89,63 @@
     ui.start = route;
     ui.refresh = route;
 
-    /* ---------- Text randvoll einpassen: größte Schrift, bei der nichts übersteht und kein Wort getrennt wird ---------- */
+    /* ---------- Einpassen: jede Anzeige so groß, wie ihr Feld es hergibt ---------- */
+    /** Kleinste Schrift, die aus der Runde noch gut lesbar ist. Passt ein langer Text damit nicht ins Feld, wird er geblättert statt verkleinert. */
+    ui.readable = () => Math.max(19, Math.round(Math.min(innerWidth, innerHeight) * .036));
+    /** Text randvoll einpassen: größte Schrift, bei der nichts übersteht und kein Wort getrennt wird.
+        Listen (.lines) dürfen dafür in zwei oder drei Spalten laufen. Lange Texte bleiben lesbar und lassen sich blättern. */
     ui.fit = (el, max) => {
         const box = el.parentElement;
         if (!box || !box.clientHeight) return;
         const scale = +getComputedStyle(document.documentElement).getPropertyValue('--stage') || 1;
+        el.classList.remove('long', 'multi'); box.classList.remove('scrolly');
         const cs = getComputedStyle(box), innerH = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-        const others = [...box.children].filter(c => c !== el).reduce((a, c) => a + c.offsetHeight, 0);
-        let lo = 14, hi = Math.max(16, Math.min(innerH * .95, max || 520) * scale);
-        for (let i = 0; i < 11; i++) {
-            const mid = (lo + hi) / 2;
-            el.style.fontSize = mid + 'px';
-            if (el.scrollWidth <= el.clientWidth + 1 && el.offsetHeight <= innerH - others + 1) lo = mid; else hi = mid;
+        const room = () => innerH - [...box.children].filter(c => c !== el).reduce((a, c) => { const m = getComputedStyle(c); return a + c.offsetHeight + parseFloat(m.marginTop) + parseFloat(m.marginBottom); }, 0);
+        const top = Math.max(16, Math.min(innerH * 1.05, max || 1200) * scale);
+        const search = () => {
+            let lo = 12, hi = top;
+            for (let i = 0; i < 12; i++) {
+                const mid = (lo + hi) / 2;
+                el.style.fontSize = mid + 'px';
+                if (el.scrollWidth <= el.clientWidth + 1 && el.offsetHeight <= room() + 1) lo = mid; else hi = mid;
+            }
+            return Math.floor(lo);
+        };
+        let best = search(), cols = 1;
+        const n = el.classList.contains('lines') ? el.children.length : 0;
+        if (n >= 4) for (let c = 2; c <= 3 && n / c >= 2; c++) {
+            el.classList.add('multi'); el.style.setProperty('--cols', c); el.style.setProperty('--rows', Math.ceil(n / c));
+            const v = search();
+            if (v > best * 1.12) { best = v; cols = c; }
         }
-        el.style.fontSize = Math.floor(lo) + 'px';
+        el.classList.toggle('multi', cols > 1);
+        if (cols > 1) { el.style.setProperty('--cols', cols); el.style.setProperty('--rows', Math.ceil(n / cols)); }
+        const min = Math.round(ui.readable() * scale);
+        if (best < min && el.textContent.length > 60) { el.classList.remove('multi'); el.classList.add('long'); box.classList.add('scrolly'); best = min; box.scrollTop = 0; }
+        el.style.fontSize = best + 'px';
+    };
+    /** Bilder aus Bausteinen (Münzen, Farbwörter, Gruppen) wachsen lassen: größte Schrift, bei der der Baustein in sein Feld passt. Maße im Baustein stehen in em. */
+    ui.grow = (node, max, min) => {
+        const box = node.parentElement;
+        if (!box || !box.clientHeight) return;
+        const cs = getComputedStyle(box), W = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+        let lo = min || 8, hi = max || 600;
+        for (let i = 0; i < 12; i++) {
+            const mid = (lo + hi) / 2;
+            node.style.fontSize = mid + 'px';
+            if (node.scrollWidth <= W + 1 && node.offsetWidth <= W + 1 && node.offsetHeight <= H + 1 && node.scrollHeight <= H + 1) lo = mid; else hi = mid;
+        }
+        node.style.fontSize = Math.floor(lo) + 'px';
+    };
+    /** Bestes Raster für n gleich große Felder in einer Fläche: { cols, rows, size }. ratio = Breite durch Höhe eines Feldes. */
+    ui.grid = (n, W, H, ratio, gap) => {
+        let best = { cols: 1, rows: n, size: 0 };
+        ratio = ratio || 1; gap = gap || 0;
+        for (let c = 1; c <= n; c++) {
+            const r = Math.ceil(n / c), size = Math.min((W - gap * (c - 1)) / c / ratio, (H - gap * (r - 1)) / r);
+            if (size > best.size) best = { cols: c, rows: r, size };
+        }
+        return best;
     };
 
     /* ---------- Vorlesen ---------- */
@@ -223,18 +266,28 @@
         const timerSec = SK.aud() === 'demenz' ? 0 : ctx.opt('timer', 0);
         const qBox = h('div', { class: 'pane q' }), aBox = h('div', { class: 'pane a', hidden: true });
         const sand = h('div', { class: 'sand', hidden: true }, h('i', {}));
-        main.append(qBox, aBox, sand);
+        main.append(qBox, aBox);
+        main.before(sand);
         const hist = [];
         let pos = -1, shown = false, covered = false, timer = 0;
 
-        const paint = (box, v, max) => {
-            box.replaceChildren();
+        /* Ein Feld füllen: Überschrift (klein, oben), Inhalt (Text, Zeilen oder Baustein) so groß wie möglich, Hinweis (klein, unten) */
+        const paint = (box, v, max, head, note) => {
+            box.replaceChildren(); box.classList.remove('scrolly');
             if (v == null || v === '') return;
             if (typeof v === 'function') v = v();
-            if (v && v.nodeType) { box.append(h('div', { class: 'fitnode' }, v)); return; }
+            if (head) box.append(h('div', { class: 'pane-head', text: head }));
+            if (v && v.nodeType) {
+                const wrap = h('div', { class: 'fitnode' }, v);
+                box.append(wrap);
+                if (note) box.append(h('p', { class: 'note', text: note }));
+                if (v._fit) v._fit(wrap);
+                return;
+            }
             const el = h('div', { class: 'fit' + (Array.isArray(v) ? ' lines' : '') });
             if (Array.isArray(v)) v.forEach(line => el.append(h('div', { text: line }))); else el.textContent = v;
             box.append(el);
+            if (note) box.append(h('p', { class: 'note', text: note }));
             ui.fit(el, max);
         };
         const plain = v => typeof v === 'string' ? v : Array.isArray(v) ? v.join(', ') : '';
@@ -250,16 +303,22 @@
                 if (left <= 0) { stopTimer(); SK.gong(); }
             }, 250);
         };
+        const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
         const layout = () => {
             const it = hist[pos];
             if (!it) return;
+            const isNode = typeof it.q === 'function' || (it.q && it.q.nodeType);
+            /* Aufdecken derselben Sache (Merkliste, Zahlen merken) oder Antworten, die die Fragen schon enthalten: ein Feld reicht */
+            const aOnly = shown && (it.aOnly || (it.hideQ && same(it.q, it.a)));
             main.classList.toggle('solved', shown);
+            main.classList.toggle('nodeq', isNode);
+            const row = shown && !aOnly && main.clientWidth > main.clientHeight * (isNode || main.clientHeight < 340 ? 1.5 : 2.1);
+            main.classList.toggle('side', row);
             aBox.hidden = !shown;
-            paint(qBox, covered ? (it.coverQ || t('Was war zu sehen?')) : it.q, shown ? 260 : 520);
-            if (shown) {
-                paint(aBox, it.a);
-                if (it.n) aBox.append(h('p', { class: 'note', text: it.n }));
-            }
+            qBox.hidden = aOnly;
+            if (!aOnly) paint(qBox, covered ? (it.coverQ || t('Was war zu sehen?')) : it.q, shown && !isNode && !row ? 320 : 0, covered ? '' : it.head);
+            if (shown) paint(aBox, it.a, 0, '', it.n);
+            if (shown && !aOnly && !isNode) qBox.classList.toggle('keep', qBox.classList.contains('scrolly'));
             solveBtn.hidden = !it.a && !it.hideQ;
             solveBtn.textContent = it.hideQ && !covered && !shown ? t('Verdecken') : shown ? t('Lösung verdecken') : t(it.solveLabel || mod.solveLabel || 'Lösung zeigen');
             prevBtn.disabled = pos <= 0;
@@ -289,7 +348,12 @@
             shown = !shown; if (shown) { covered = false; stopTimer(); SK.speak(plain(it.a)); } else if (it.hideQ) covered = true;
             layout();
         };
-        const step = () => { const it = hist[pos]; if (it && (it.a || it.hideQ) && !shown) solve(); else next(); };
+        /* Weiter per Antippen, Taste oder Klicker: Ein langer Text wird erst zu Ende geblättert, dann kommt die Lösung, dann die nächste Karte */
+        const step = () => {
+            const sc = [qBox, aBox].find(b => !b.hidden && b.classList.contains('scrolly') && b.scrollTop + b.clientHeight < b.scrollHeight - 8);
+            if (sc) { sc.scrollBy({ top: sc.clientHeight * .8, behavior: 'smooth' }); return; }
+            const it = hist[pos]; if (it && (it.a || it.hideQ) && !shown) solve(); else next();
+        };
 
         const prevBtn = h('button', { class: 'btn big', type: 'button', onclick: prev, 'aria-label': t('Zurück') }, ui.icon('prev'));
         const solveBtn = h('button', { class: 'btn big grow', type: 'button', onclick: solve });
@@ -313,7 +377,7 @@
         ctx.next = next; ctx.relayout = layout;
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => layout());
         next();
-        return stopTimer;
+        return () => { stopTimer(); sand.remove(); };
     };
 
     /* ---------- Startseite und Schubladen ---------- */
