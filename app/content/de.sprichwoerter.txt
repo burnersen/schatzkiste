@@ -50,7 +50,6 @@ In der Not frisst der Teufel ... | Fliegen
 Je später der Abend, ... | desto schöner die Gäste
 Jeder ist seines Glückes ... | Schmied #leicht
 Jeder kehre ... | vor seiner eigenen Tür
-Jedes Ding hat ... | zwei Seiten
 Jung gefreit, ... | hat nie gereut
 Keine Antwort ist ... | auch eine Antwort
 Keine Regel ... | ohne Ausnahme
@@ -145,7 +144,6 @@ Man soll das Eisen schmieden, ... | solange es heiß ist
 Man soll den Tag nicht vor dem Abend ... | loben
 Man soll die Rechnung nicht ... | ohne den Wirt machen
 Mit Geduld und Spucke ... | fängt man eine Mucke
-Müßiggang ist aller Laster ... | Anfang
 Salz und Brot ... | macht Wangen rot
 Schönheit liegt ... | im Auge des Betrachters
 Sauer macht ... | lustig #leicht
@@ -154,7 +152,6 @@ Sport ist ... | Mord
 Wer den Schaden hat, ... | braucht für den Spott nicht zu sorgen
 Wer ernten will, ... | muss säen
 Wer lang hat, ... | lässt lang hängen
-Wer nicht kommt zur rechten Zeit, ... | der muss nehmen, was übrig bleibt
 Wer sich in Gefahr begibt, ... | kommt darin um
 Wo man singt, da lass dich ruhig nieder, ... | böse Menschen haben keine Lieder
 Zeit ist Geld, ... | aber Geld ist nicht alles #schwer
@@ -203,47 +200,32 @@ Ehrlich währt nicht weit vom Stamm | Ehrlich währt am längsten. Der Apfel fä
 
 [zwillinge] Zwillingswörter
 Salz und ... | Pfeffer #leicht
-Messer und ... | Gabel #leicht
 Hänsel und ... | Gretel #leicht
 Max und ... | Moritz #leicht
 Pech und ... | Schwefel
-Kaffee und ... | Kuchen #leicht
-Sonne und ... | Mond #leicht
 Tag und ... | Nacht #leicht
 Himmel und ... | Hölle
 Katz und ... | Maus #leicht
 Hund und ... | Katze #leicht
 Mann und ... | Maus
-Haus und ... | Hof #leicht
-Kind und ... | Kegel
-Wind und ... | Wetter
-Blitz und ... | Donner #leicht
-Feuer und ... | Flamme
 Gift und ... | Galle
-Lust und ... | Laune
 Hab und ... | Gut
-Dick und ... | Doof
 Tom und ... | Jerry
 Romeo und ... | Julia #leicht
 Adam und ... | Eva #leicht
-Kain und ... | Abel
 Ernie und ... | Bert
 Schneeweißchen und ... | Rosenrot
-Braut und ... | Bräutigam #leicht
 Nadel und ... | Faden #leicht
 Topf und ... | Deckel #leicht
 Tisch und ... | Stuhl #leicht
 Hammer und ... | Nagel
 Pinsel und ... | Farbe
-Schloss und ... | Riegel
 Schlüssel und ... | Schloss
-Tasse und ... | Untertasse
 Brot und ... | Butter #leicht
 Milch und ... | Honig
 Essig und ... | Öl
 Pfeil und ... | Bogen
 Kimme und ... | Korn
-Stock und ... | Hut
 Mantel und ... | Degen
 Schuhe und ... | Strümpfe
 Hemd und ... | Hose #leicht
@@ -256,7 +238,6 @@ Stadt und ... | Land
 Ebbe und ... | Flut #leicht
 Regen und ... | Sonnenschein
 Sturm und ... | Drang
-Dichter und ... | Denker
 Kraut und ... | Rüben
 Äpfel und ... | Birnen #leicht
 Ross und ... | Reiter
@@ -272,16 +253,9 @@ Soll und ... | Haben
 Angebot und ... | Nachfrage
 Rede und ... | Antwort
 Frage und ... | Antwort #leicht
-Leib und ... | Seele
-Herz und ... | Nieren
-Haut und ... | Haar
-Hand und ... | Fuß #leicht
-Kopf und ... | Kragen
 Mund und ... | Nase
 Fleisch und ... | Blut
-Mark und ... | Bein
 Freud und ... | Leid
-Glück und ... | Segen
 Angst und ... | Bange
 Schimpf und ... | Schande
 Lug und ... | Trug
@@ -303,23 +277,13 @@ Stein und ... | Bein
 Bausch und ... | Bogen #schwer
 Fug und ... | Recht #schwer
 Biegen und ... | Brechen
-Hegen und ... | Pflegen
-Schalten und ... | Walten
-Tun und ... | Lassen
-Kommen und ... | Gehen
 Singen und ... | Klingen
 Essen und ... | Trinken #leicht
 Geben und ... | Nehmen
-Leben und ... | leben lassen
-kurz und ... | bündig
 klipp und ... | klar
-fix und ... | fertig #leicht
 ganz und ... | gar
 gut und ... | gerne
-kreuz und ... | quer
-hin und ... | her #leicht
 auf und ... | ab #leicht
-drunter und ... | drüber
 dies und ... | das
 ab und ... | zu
 null und ... | nichtig
@@ -329,9 +293,7 @@ recht und ... | billig
 alt und ... | jung #leicht
 arm und ... | reich #leicht
 groß und ... | klein #leicht
-hoch und ... | heilig
 klein, aber ... | fein
-Zucker und ... | Zimt
 Erbsen und ... | Möhren
 Kartoffeln und ... | Quark
 Strumpf und ... | Schuh
@@ -357,14 +319,11 @@ schlau wie ... | ein Fuchs #leicht
 arm wie ... | eine Kirchenmaus #leicht
 stur wie ... | ein Esel #leicht
 fleißig wie ... | eine Biene #leicht
-flink wie ... | ein Wiesel
-stolz wie ... | ein Pfau
 stumm wie ... | ein Fisch #leicht
 schlank wie ... | eine Tanne
 langsam wie ... | eine Schnecke #leicht
 hungrig wie ... | ein Wolf #leicht
 treu wie ... | ein Hund
-frech wie ... | Oskar
 dumm wie ... | Bohnenstroh
 schwarz wie ... | die Nacht #leicht
 weiß wie ... | Schnee #leicht
@@ -389,9 +348,6 @@ dünn wie ... | ein Strich
 alt wie ... | Methusalem
 munter wie ... | ein Fisch im Wasser
 gesund wie ... | ein Fisch im Wasser
-schnell wie ... | der Blitz #leicht
-klar wie ... | Kloßbrühe
-dunkel wie ... | im Kohlenkeller
 still wie ... | ein Mäuschen #leicht
 müde wie ... | ein Hund
 schlafen wie ... | ein Murmeltier #leicht
@@ -407,12 +363,10 @@ zittern wie ... | Espenlaub
 lügen wie ... | gedruckt
 arbeiten wie ... | ein Pferd
 passen wie ... | die Faust aufs Auge
-stehen wie ... | eine Eins
 reden wie ... | ein Wasserfall
 laufen wie ... | am Schnürchen
 strahlen wie ... | ein Honigkuchenpferd
 sich freuen wie ... | ein Schneekönig
-aussehen wie ... | aus dem Ei gepellt
 sich benehmen wie ... | ein Elefant im Porzellanladen
 dastehen wie ... | ein begossener Pudel
 sich fühlen wie ... | das fünfte Rad am Wagen
@@ -492,11 +446,9 @@ Wenn im November die Wasser steigen, ... | wird sich im Sommer viel Regen zeigen
 Ist der November kalt und klar, ... | wird trüb und mild der Januar #m11
 Hat Martini einen weißen Bart, ... | wird der Winter lang und hart #m11
 Grüne Weihnacht, ... | weiße Ostern #m12 #leicht
-Dezember kalt mit Schnee, ... | gibt Korn auf jeder Höh #m12
 Ist's um Weihnachten feucht und nass, ... | gibt's leere Speicher und leeres Fass #m12
 Fließt im Dezember noch der Birkensaft, ... | dann kriegt der Winter keine Kraft #m12
 Abendrot, Schönwetterbot, ... | Morgenrot mit Regen droht #leicht
-Wenn der Hahn kräht auf dem Mist, ... | ändert sich das Wetter, oder es bleibt, wie es ist #leicht
 Wenn die Schwalben niedrig fliegen, ... | werden wir bald Regen kriegen #leicht
 Regenbogen am Morgen ... | macht dem Schäfer Sorgen
 Ist der Nussbaum früchteschwer, ... | kommt ein harter Winter her

@@ -43,14 +43,12 @@ Was nehmen Sie sich für diesen Frühling vor? #schluss
 [thema-sommer] Sommer
 Was ist für Sie das Schönste am Sommer? #einstieg
 Wie hört sich ein Sommertag an? #einstieg
-Wo haben Sie im Sommer gebadet?
 Was haben Sie an heißen Tagen getrunken und gegessen?
 Welches Obst gab es im Sommer frisch?
 Was haben Sie an langen Sommerabenden gemacht?
 Wie schützt man sich vor der Hitze?
 Was gehört in eine Badetasche?
 Wie haben Sie die großen Ferien verbracht? #bio
-Wo haben Sie schwimmen gelernt? #bio
 Welches Sommergewitter haben Sie nie vergessen? #bio
 Was hat ein Eis gekostet, und welche Sorte nahmen Sie? #bio
 Wie fühlt sich Sommer an? Wir halten die Hände in warmes und kühles Wasser. | Zwei Schüsseln Wasser, ein Fächer, Sonnencreme zum Riechen #sinne
@@ -93,7 +91,6 @@ Was ist das Schöne daran, wenn es draußen kalt ist? #schluss
 Woran denken Sie beim Wort Weihnachten zuerst? #einstieg
 Wonach riecht Weihnachten? #einstieg
 Wie wurde bei Ihnen der Advent begangen?
-Welche Plätzchen wurden gebacken?
 Wie sah Ihr Weihnachtsbaum aus?
 Was gab es am Heiligabend zu essen, was an den Feiertagen?
 Welche Weihnachtslieder wurden gesungen?
@@ -127,7 +124,6 @@ Verkleiden Sie sich gern? #einstieg
 Als was haben Sie sich früher verkleidet?
 Woraus wurden Kostüme gemacht?
 Welche Lieder wurden gesungen und geschunkelt?
-Was gab es zu essen und zu trinken?
 Wie ruft man bei Ihnen: Helau, Alaaf oder etwas anderes?
 Was passiert am Aschermittwoch?
 Wie wurde bei Ihnen im Ort gefeiert? #bio
@@ -177,7 +173,6 @@ Wie heißt das Volksfest bei Ihnen zu Hause? #einstieg
 Wonach riecht ein Jahrmarkt? #einstieg
 Welche Buden und Karussells gab es?
 Was haben Sie auf dem Jahrmarkt gegessen?
-Was konnte man gewinnen?
 Welche Musik hörte man?
 Was war das Aufregendste auf dem Rummel?
 Wer kam alles zusammen, wenn im Ort gefeiert wurde?
@@ -240,10 +235,8 @@ Was macht das Meer mit der Seele? #schluss
 Sind Sie eher für die Berge oder fürs flache Land? #einstieg
 Was sieht man von einem Gipfel aus? #einstieg
 Was braucht man zum Wandern?
-Was gehört in den Rucksack?
 Was gibt es auf einer Berghütte zu essen?
 Welche Tiere und Blumen gibt es in den Bergen?
-Welche Wanderlieder kennen Sie?
 Welche Berge und Gebirge kennen Sie mit Namen?
 Welche Wanderung haben Sie nie vergessen? #bio
 Waren Sie einmal auf einem hohen Berg oder in einer Seilbahn? #bio
@@ -254,7 +247,6 @@ Wir wandern im Sitzen: marschieren, steigen, oben tief durchatmen und jodeln. #a
 Welchen Weg würden Sie gern noch einmal gehen? #schluss
 
 [thema-wetter] Wetter
-Wie ist das Wetter heute? #einstieg
 Woran erkennt man, dass es Regen gibt?
 Welche Bauernregeln kennen Sie?
 Was zieht man bei welchem Wetter an?

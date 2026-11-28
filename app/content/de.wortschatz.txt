@@ -6,7 +6,6 @@ Wein | Bein, Stein, fein, klein, Schein, Schwein #leicht
 Herz | Schmerz, Scherz, März, Kommerz #leicht
 Zeit | weit, breit, Kleid, Leid, Streit, bereit
 Wald | kalt, bald, alt, Halt, Gestalt
-Feld | Geld, Welt, Held, Zelt, bestellt
 Tag | mag, Schlag, sag, Belag, Vertrag
 Jahr | Haar, klar, Paar, wahr, Gefahr, Schar
 Feuer | teuer, Steuer, Scheuer, Abenteuer, Ungeheuer
@@ -18,7 +17,6 @@ Stadt | satt, matt, Blatt, glatt, Rabatt
 Brücke | Lücke, Mücke, Tücke, Krücke, Stücke, Perücke
 Turm | Sturm, Wurm
 Glocke | Locke, Socke, Flocke, Hocke
-Kanne | Pfanne, Wanne, Tanne, Panne, Spanne
 Teller | Keller, heller, schneller, Propeller
 Flasche | Tasche, Asche, Masche, Lasche
 Schrank | krank, Dank, Bank, schlank, Trank, Gestank
@@ -45,7 +43,6 @@ Lied | Schmied, Glied, mied, Unterschied, schied
 Tanz | Kranz, Glanz, Schwanz, ganz, Franz
 Spiel | Ziel, viel, Stiel, Kiel, fiel, Profil
 Reise | leise, Speise, Meise, Weise, Kreise, Preise
-Wagen | sagen, tragen, fragen, klagen, Magen, Kragen
 Schiff | Griff, Riff, Pfiff, Kniff, Schliff
 Kuh | Schuh, Ruh, zu, du, Känguru
 Schwein | fein, klein, Wein, Bein, allein, Sonnenschein
@@ -54,7 +51,6 @@ Pferd | Herd, Schwert, Wert, verkehrt, begehrt
 Fliege | Ziege, Wiege, Liege, Intrige
 Fuchs | Luchs, Wuchs, Buchs #schwer
 Schlange | Zange, Stange, Wange, bange, lange
-Traube | Taube, Haube, Laube, Schraube, Glaube
 Nuss | Kuss, Fluss, Schluss, muss, Genuss
 Suppe | Puppe, Gruppe, Truppe, Kuppe, Schuppe
 Braten | raten, Taten, Spaten, Soldaten, Tomaten, geraten
@@ -65,7 +61,6 @@ Gold | hold, Sold, Unhold, gewollt, gerollt
 Fleiß | Preis, heiß, weiß, Kreis, Schweiß, Beweis
 Frieden | zufrieden, verschieden, geschieden, entschieden
 Mai | zwei, drei, frei, Brei, Ei, vorbei, herbei #leicht
-Morgen | Sorgen, borgen, geborgen, besorgen, verborgen
 Stunde | Runde, Kunde, Wunde, Hunde, Sekunde, gesunde
 Haar | Jahr, Paar, klar, wahr, Bar, wunderbar
 Lachen | machen, Sachen, Drachen, wachen, krachen, Rachen
@@ -101,7 +96,6 @@ schwer | leicht #leicht
 hart | weich #leicht
 nass | trocken #leicht
 voll | leer #leicht
-süß | sauer oder bitter #leicht
 sauber | schmutzig #leicht
 arm | reich #leicht
 stark | schwach #leicht
@@ -122,7 +116,6 @@ innen | außen #leicht
 offen | geschlossen #leicht
 Tag | Nacht #leicht
 Sommer | Winter #leicht
-Morgen | Abend #leicht
 Anfang | Ende #leicht
 Himmel | Erde oder Hölle
 Feuer | Wasser
@@ -439,22 +432,12 @@ Apfel ... Stamm | Baum | Apfelbaum, Baumstamm #leicht
 Regen ... Ständer | Schirm | Regenschirm, Schirmständer #leicht
 Sonnen ... Topf | Blumen | Sonnenblumen, Blumentopf #leicht
 Hand ... Macher | Schuh | Handschuh, Schuhmacher #leicht
-Tisch ... Schirm | Lampen | Tischlampen, Lampenschirm
-Kinder ... Tür | Garten | Kindergarten, Gartentür #leicht
-Fuß ... Spiel | Ball | Fußball, Ballspiel #leicht
-Schnee ... Schrank | Besen | Schneebesen, Besenschrank
 Bilder ... Seite | Buch | Bilderbuch, Buchseite
-Kaffee ... Wärmer | Kannen | Kaffeekannen, Kannenwärmer
 Zahn ... Stiel | Bürsten | Zahnbürsten, Bürstenstiel
 Garten ... Bein | Stuhl | Gartenstuhl, Stuhlbein
-Küchen ... Decke | Tisch | Küchentisch, Tischdecke #leicht
 Bett ... Bezug | Decken | Bettdecken, Deckenbezug
-Hühner ... Becher | Eier | Hühnereier, Eierbecher #leicht
-Butter ... Zeit | Brot | Butterbrot, Brotzeit
 Oster ... Schale | Eier | Ostereier, Eierschale #leicht
 Weihnachts ... Stamm | Baum | Weihnachtsbaum, Baumstamm
-Vogel ... Bau | Nest | Vogelnest, Nestbau
-Bienen ... Glas | Honig | Bienenhonig, Honigglas
 Kirsch ... Blech | Kuchen | Kirschkuchen, Kuchenblech #leicht
 Erdbeer ... Löffel | Eis | Erdbeereis, Eislöffel
 Suppen ... Rand | Teller | Suppenteller, Tellerrand
@@ -465,14 +448,9 @@ Milch ... Deckel | Kannen | Milchkannen, Kannendeckel
 Koch ... Stiel | Löffel | Kochlöffel, Löffelstiel
 Brat ... Stiel | Pfannen | Bratpfannen, Pfannenstiel
 Taschen ... Zeiger | Uhr | Taschenuhr, Uhrzeiger
-Kirch ... Uhr | Turm | Kirchturm, Turmuhr
-Rat ... Tür | Haus | Rathaus, Haustür #leicht
 Zeitungs ... Korb | Papier | Zeitungspapier, Papierkorb
-Schreib ... Bein | Tisch | Schreibtisch, Tischbein
 Lese ... Glas | Brillen | Lesebrillen, Brillenglas
 Sonnen ... Etui | Brillen | Sonnenbrillen, Brillenetui
-Stroh ... Band | Hut | Strohhut, Hutband
-Leder ... Träger | Hosen | Lederhosen, Hosenträger
 Hemd ... Knopf | Kragen | Hemdkragen, Kragenknopf
 Näh ... Öl | Maschinen | Nähmaschinen, Maschinenöl
 Strick ... Öhr | Nadel | Stricknadel, Nadelöhr
@@ -483,13 +461,10 @@ Wohn ... Tür | Zimmer | Wohnzimmer, Zimmertür #leicht
 Schlaf ... Decke | Zimmer | Schlafzimmer, Zimmerdecke
 Treppen ... Tür | Haus | Treppenhaus, Haustür
 Bauern ... Hund | Hof | Bauernhof, Hofhund
-Schäfer ... Hütte | Hunde | Schäferhunde, Hundehütte
 Pferde ... Tür | Stall | Pferdestall, Stalltür #leicht
-Kuh ... Kanne | Milch | Kuhmilch, Milchkanne #leicht
 Gänse ... Bett | Feder | Gänsefeder, Federbett
 Wild ... Braten | Schwein | Wildschwein, Schweinebraten
 Sommer ... Zeit | Ferien | Sommerferien, Ferienzeit
-Winter ... Kragen | Mantel | Wintermantel, Mantelkragen
 Blumen ... Blume | Topf | Blumentopf, Topfblume
 Rosen ... Zaun | Garten | Rosengarten, Gartenzaun
 Obst ... Krone | Baum | Obstbaum, Baumkrone
@@ -497,17 +472,11 @@ Wald ... Rand | Weg | Waldweg, Wegrand
 Berg ... Kreuz | Gipfel | Berggipfel, Gipfelkreuz
 Meer ... Streuer | Salz | Meersalz, Salzstreuer
 Sand ... Tor | Burg | Sandburg, Burgtor
-Segel ... Fahrt | Schiff | Segelschiff, Schifffahrt
-Eisen ... Hof | Bahn | Eisenbahn, Bahnhof #leicht
 Straßen ... Hof | Bahn | Straßenbahn, Bahnhof
 Flug ... Meister | Hafen | Flughafen, Hafenmeister
-Reise ... Griff | Koffer | Reisekoffer, Koffergriff
 Geld ... Tuch | Taschen | Geldtaschen, Taschentuch
 Schul ... Laden | Buch | Schulbuch, Buchladen
-Volks ... Buch | Lieder | Volkslieder, Liederbuch
 Mittags ... Wagen | Schlaf | Mittagsschlaf, Schlafwagen
-Sonntags ... Soße | Braten | Sonntagsbraten, Bratensoße
-Kartoffel ... Schüssel | Salat | Kartoffelsalat, Salatschüssel #leicht
 Apfel ... Flasche | Saft | Apfelsaft, Saftflasche #leicht
 Zitronen ... Presse | Saft | Zitronensaft, Saftpresse
 Honig ... Form | Kuchen | Honigkuchen, Kuchenform

@@ -475,7 +475,6 @@ FEL · STIE · MI · GUM | Gummistiefel
 SCHE · TA · EIN · KAUFS | Einkaufstasche
 LE · BRIL | Brille #leicht
 BAND · UHR · ARM | Armbanduhr
-DER · KA · LEN | Kalender
 STIFT · BLEI | Bleistift #leicht
 HEFT · SCHREIB | Schreibheft #leicht
 TE · TIN | Tinte #leicht
@@ -531,7 +530,6 @@ TEN · BRA | Braten #leicht
 DEL · KNÖ | Knödel
 DELN · NU | Nudeln #leicht
 DING · PUD | Pudding
-LA · KO · DE · SCHO | Schokolade
 BON · BON | Bonbon #leicht
 SE · HA | Hase #leicht
 ZE · KAT | Katze #leicht
@@ -584,7 +582,6 @@ FE · TAU | Taufe #leicht
 SCHAFT · FREUND | Freundschaft
 NE · RUNG · ER · IN | Erinnerung
 MAT · HEI | Heimat #leicht
-BEND · A · FEI · ER | Feierabend
 
 [wortanfang] Wortanfänge und Wortenden
 Wörter, die mit „Brot“ beginnen | Brotkorb, Brotmesser, Brotzeit, Brotkasten, Brotkrume, Brotrinde, Brotaufstrich, Brotteig

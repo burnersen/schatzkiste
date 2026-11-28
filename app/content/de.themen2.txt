@@ -239,7 +239,6 @@ Welche Kinderlieder und Abzählreime kennen Sie?
 Was haben Kinder genascht?
 Welche Aufgaben hatten Kinder im Haus?
 Was durften Kinder nicht?
-Was war Ihr liebstes Spielzeug? #bio
 Mit wem haben Sie am liebsten gespielt? #bio
 Wovon haben Sie als Kind geträumt? #bio
 Wir spielen mit Murmeln und Kreiseln. | Murmeln, ein Kreisel, ein Springseil, ein Teddy #sinne
@@ -294,7 +293,6 @@ Was ist das Wichtigste in der Liebe? #schluss
 
 [thema-mode] Mode und Kleidung
 Was tragen Sie am liebsten? #einstieg
-Welche Farbe steht Ihnen besonders gut? #einstieg
 Was trug man sonntags, was werktags?
 Welche Hüte und Frisuren waren modern?
 Was trugen Kinder früher?
@@ -477,7 +475,6 @@ Was half früher bei Husten und Erkältung?
 Was half bei Bauchweh, Fieber und Zahnweh?
 Welche Kräuter und Tees helfen wobei?
 Wann kam der Doktor ins Haus?
-Was stand in der Hausapotheke?
 Welche Ratschläge der Großmutter kennen Sie?
 Womit hat Ihre Mutter Sie gepflegt, wenn Sie krank waren? #bio
 Welche Kinderkrankheiten hatten Sie? #bio
@@ -548,7 +545,6 @@ Wer hat Ihnen in der Not geholfen? #bio
 Mit welchen Nachbarn haben Sie gern über den Zaun geredet? #bio
 Wir reichen uns die Hände im Kreis. | Fotos von Freunden, ein Poesiealbum #sinne
 Wir sagen der Person neben uns etwas Freundliches. #aktiv
-Wem möchten Sie heute Danke sagen? #schluss
 
 [thema-glueck] Glück
 Was ist für Sie Glück? #einstieg

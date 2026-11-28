@@ -15,10 +15,8 @@ k-wald | 🌳 Wald und Wiese (für Kinder) | wald, baum, pilz, blume, käfer, bi
 [thema-k-tiere] Tiere #kinder
 Welches Tier magst du am liebsten? #einstieg
 Welches Tier hast du schon einmal gestreichelt? #einstieg
-Welche Tiere leben auf dem Bauernhof?
 Welche Tiere leben im Zoo?
 Welche Tiere können fliegen, welche schwimmen?
-Welches Tier ist das größte, welches das kleinste?
 Was fressen Tiere?
 Welche Tiere schlafen im Winter?
 Wir fühlen ein Fell und eine Feder. | Ein Fell, Federn, ein Schneckenhaus #sinne
@@ -82,7 +80,6 @@ Was würdest du für alle kochen? #schluss
 
 [thema-k-spielen] Spielen #kinder
 Was spielst du am liebsten? #einstieg
-Mit wem spielst du gern? #einstieg
 Was kann man draußen spielen?
 Was kann man drinnen spielen?
 Was kann man ganz ohne Spielzeug spielen?
