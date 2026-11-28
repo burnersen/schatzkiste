@@ -109,7 +109,6 @@ Ich bin der Sohn deiner Eltern, aber nicht dein Bruder. Wer bin ich? | du selbst
 Der Vater von Monika hat fünf Töchter: Lala, Lele, Lili, Lolo. Wie heißt die fünfte? | Monika
 Ein Bauer hat siebzehn Schafe. Alle bis auf neun laufen weg. Wie viele hat er noch? | neun
 Wie oft kann man von 100 die 10 abziehen? | Nur einmal, danach ist es 90.
-Was ist schwerer: ein Kilo Federn oder ein Kilo Eisen? | Beide wiegen gleich viel, ein Kilo. #leicht
 Zwei Väter und zwei Söhne gehen angeln. Jeder fängt einen Fisch, zusammen sind es drei. Wie geht das? | Es sind Großvater, Vater und Sohn. #schwer
 Ein Hahn legt ein Ei auf den Dachfirst. Auf welche Seite rollt es? | Hähne legen keine Eier.
 Wenn fünf Katzen fünf Mäuse in fünf Minuten fangen, wie lange braucht eine Katze für eine Maus? | fünf Minuten #schwer
@@ -277,11 +276,8 @@ Ein Dutzend Eier, vier gehen kaputt. Wie viele bleiben? | Acht #leicht
 Die Oma ist 80, der Enkel 20. Wie alt war die Oma bei seiner Geburt? | 60 #leicht
 Ein Meter Stoff kostet 8 Euro. Was kosten zweieinhalb Meter? | 20 Euro
 Wie viele Beine haben drei Hühner und zwei Kühe zusammen? | 14 Beine
-Wie viele Ecken hat ein Würfel? | Acht
 Wie viele Augen sind auf einem Würfel insgesamt? | 21
-Wie viele Minuten hat eine Dreiviertelstunde? | 45 #leicht
 Wie viele Tage hat ein Schaltjahr? | 366
-Wie viele Wochen hat ein Jahr? | 52 #leicht
 Wie viele Sekunden hat eine Stunde? | 3600 #schwer
 
 [reihenfolgen] Reihenfolgen ordnen
@@ -389,7 +385,7 @@ Was ist größer: die Sonne oder die Erde? | Die Sonne. Die Erde würde über ei
 Was ist weiter weg: der Mond oder die Sonne? | Die Sonne, etwa 400-mal so weit.
 Was hat mehr Buchstaben: das Alphabet oder ein Skatblatt Karten? | Das Skatblatt hat 32 Karten, das Alphabet 26 Buchstaben.
 Was hat mehr Tage: der Juli oder der August? | Beide haben 31 Tage.
-Was ist höher: der Kölner Dom oder das Ulmer Münster? | Das Ulmer Münster. Mit gut 161 Metern hat es den höchsten Kirchturm der Welt.
+Was ist höher: der Kölner Dom oder das Ulmer Münster? | Das Ulmer Münster. Sein Turm ist mit gut 161 Metern der höchste Kirchturm Deutschlands.
 Was ist höher: der Eiffelturm oder der Berliner Fernsehturm? | Der Berliner Fernsehturm mit 368 Metern. Der Eiffelturm misst rund 330 Meter.
 Was ist länger: die Elbe oder die Weser? | Die Elbe
 Was ist größer: Rügen oder Sylt? | Rügen, die größte deutsche Insel.

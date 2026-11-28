@@ -103,34 +103,20 @@ Fünf Schmuckstücke #mode
 Fünf Kopfbedeckungen #mode
 Fünf Schuharten #mode
 Fünf Farben
-Fünf Dinge, die rot sind
-Fünf Dinge, die gelb sind
-Fünf Dinge, die grün sind
-Fünf Dinge, die blau sind
-Fünf Dinge, die weiß sind
 Fünf Dinge, die rund sind
-Fünf Dinge, die spitz sind
 Fünf Dinge, die weich sind
-Fünf Dinge, die kalt sind
-Fünf Dinge, die heiß sind
 Fünf Dinge, die süß sind
 Fünf Dinge, die sauer sind
 Fünf Dinge, die gut riechen
 Fünf Dinge, die Krach machen
-Fünf Dinge, die leuchten
 Fünf Dinge aus Holz
-Fünf Dinge aus Glas
 Fünf Dinge aus Metall
 Fünf Dinge aus Papier
-Fünf Dinge aus Leder
 Fünf Dinge aus Wolle #handarbeit
 Fünf Dinge, die man aufhängen kann
-Fünf Dinge, die man aufschließen kann
 Fünf Dinge, die man zuknöpfen kann
 Fünf Dinge, die man gießen kann
 Fünf Dinge, die man schälen muss #kueche
-Fünf Dinge, die man einkochen kann #kueche
-Fünf Dinge, die man sammeln kann
 Fünf Dinge, die man verschenken kann
 Fünf Dinge, die man mit den Händen macht
 Fünf Dinge, die man mit den Füßen macht
@@ -139,14 +125,11 @@ Fünf Dinge, die man am Sonntag tut
 Fünf Arbeiten am Waschtag #waschtag
 Fünf Arbeiten im Haushalt #wohnen
 Fünf Arbeiten im Garten #garten
-Fünf Arbeiten auf dem Feld #bauernhof
-Fünf Dinge, die es früher nicht gab
 Fünf Dinge, die es heute kaum noch gibt
 Fünf Vornamen für Mädchen mit A
 Fünf Vornamen für Jungen mit H
 Fünf Vornamen, die früher häufig waren
 Fünf Verwandte #familie
-Fünf Kosenamen #liebe
 Fünf Wörter mit „Sonne“
 Fünf Wörter mit „Haus“
 Fünf Wörter mit „Garten“
@@ -171,71 +154,39 @@ Fünf Wörter mit Doppel-M
 Fünf Wörter mit Ä, Ö oder Ü am Anfang
 Fünf einsilbige Wörter
 Fünf Wörter mit mindestens zehn Buchstaben
-Fünf Dichter oder Schriftsteller
-Fünf Komponisten #musik
-Fünf Schauspielerinnen oder Schauspieler von früher #kino
 Fünf Filme, die jeder kennt #kino
 Fünf Sängerinnen oder Sänger von früher #musik
 Fünf Dinge, die man im Kino erlebt #kino
 Fünf Zeitungen oder Zeitschriften
 Fünf Erfindungen
-Fünf Dinge, die mit Strom laufen
 Fünf Dinge, die man früher mit der Hand machte und heute mit der Maschine
 Fünf Bräuche im Jahreslauf #feste
 Fünf Feiertage #feste
-Fünf Dinge, für die man dankbar sein kann
 Fünf Dinge, die glücklich machen
 Fünf Dinge, die man einem Gast anbietet
-Fünf gute Eigenschaften eines Menschen
 Fünf Dinge, die man einem Kind beibringt
 Fünf Ratschläge der Großmutter
 
 [nennt5-kinder] Nennt fünf … (für Kinder)
-Fünf Tiere mit vier Beinen
-Fünf Tiere, die fliegen können
-Fünf Tiere, die im Wasser leben
-Fünf Tiere auf dem Bauernhof
-Fünf Tiere im Zoo
-Fünf Tiere, die größer sind als du
-Fünf Tiere, die kleiner sind als deine Hand
-Fünf Obstsorten
-Fünf Gemüsesorten
-Fünf Dinge, die du gern isst
-Fünf Dinge, die süß schmecken
 Fünf Farben
-Fünf Dinge, die rot sind
-Fünf Dinge, die grün sind
-Fünf Dinge, die gelb sind
-Fünf Dinge, die rund sind
-Fünf Spielsachen
 Fünf Spiele für draußen
 Fünf Spiele für drinnen
-Fünf Fahrzeuge
 Fünf Dinge mit Rädern
 Fünf Dinge im Kinderzimmer
 Fünf Dinge im Federmäppchen
-Fünf Dinge auf dem Spielplatz
 Fünf Dinge, die du im Winter anziehst
 Fünf Dinge, die du im Sommer machst
 Fünf Dinge, die zum Geburtstag gehören
 Fünf Dinge, die zu Weihnachten gehören
 Fünf Märchenfiguren
-Fünf Körperteile
 Fünf Dinge, die Krach machen
-Fünf Dinge, die leise sind
-Fünf Dinge, die weich sind
-Fünf Dinge, die kalt sind
 Fünf Dinge, die leuchten
-Fünf Berufe
 Fünf Musikinstrumente
 Fünf Kinderlieder
 Fünf Namen aus deiner Gruppe
 Fünf Dinge, die im Wald wachsen
-Fünf Dinge am Himmel
 Fünf Dinge, die schwimmen können
 Fünf Dinge, die du allein kannst
-Fünf Dinge, die dich fröhlich machen
-Fünf Wörter, die mit M anfangen
 Fünf Wörter, die mit S anfangen
 Fünf Wörter, die sich auf Haus reimen
 Fünf Dinge, die man zum Malen braucht
@@ -665,16 +616,9 @@ Etwas, das glücklich macht
 
 [kategorien-kinder] Kategorien für Kinder
 Etwas zum Anziehen
-Etwas auf dem Spielplatz
-Tier im Zoo
-Tier auf dem Bauernhof
-Etwas, das fliegt
 Etwas, das schwimmt
 Etwas im Wald
-Etwas am Himmel
-Etwas zum Trinken
 Etwas, das Krach macht
-Etwas im Garten
 
 [abc-themen] Themen für die ABC-Runde
 Im Garten
