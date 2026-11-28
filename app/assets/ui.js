@@ -157,7 +157,6 @@
 
     /* ---------- Der Rahmen einer Übung ---------- */
     const AUD_LVL = { demenz: 1, kinder: 1, senioren: 2, alle: 2 };
-    SK.aud = () => SK.set.aud || 'senioren';
 
     SK.stage = (app, mod, arg) => {
         SK.recent.add(mod.id);

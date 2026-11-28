@@ -1,4 +1,5 @@
-# Prüft jeden Pull Request und jeden Push auf main: PHP-Syntax, Logik, Listen, Übersetzungen und ob sich die Release-Dateien bauen lassen.
+# Prüft jeden Pull Request und jeden Push auf main: PHP-Syntax, Logik, Inhalte (nichts doppelt), Konten und Abgleich,
+# Übersetzungen und ob sich die Release-Dateien bauen lassen.
 name: Prüfen
 
 on:
@@ -18,11 +19,15 @@ jobs:
         with:
           node-version: 22
       - name: PHP-Syntax
-        run: for f in index.php app/lib/*.php app/views/*.php tools/*.php; do php -l "$f" || exit 1; done
+        run: for f in index.php app/lib/*.php app/routes/*.php app/views/*.php tools/*.php; do php -l "$f" || exit 1; done
+      - name: JavaScript-Syntax
+        run: for f in app/assets/*.js tools/*.js; do node --check "$f" || exit 1; done
       - name: Logik
-        run: node tools/test-engine.js
-      - name: Eingebaute Listen
-        run: node tools/check-lists.js
+        run: node tools/test-logic.js
+      - name: Inhalte
+        run: node tools/check-content.js de --stats
+      - name: Konten und Abgleich
+        run: node tools/test-api.js
       - name: Übersetzungen
         run: node tools/check-i18n.js
       - name: Release-Dateien bauen

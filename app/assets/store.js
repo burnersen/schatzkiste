@@ -25,6 +25,8 @@
 
     SK.set = SK.ls.get('set', {});
     SK.saveSet = () => SK.ls.set('set', SK.set);
+    /** Für wen gerade gespielt wird: senioren, demenz, kinder oder alle */
+    SK.aud = () => SK.set.aud || 'senioren';
     /** Regler einer Übung: SK.opt('rechnen', 'lvl', 2) liest, SK.opt('rechnen', 'lvl', undefined, 3) schreibt */
     SK.opt = (mod, k, def, val) => {
         const m = SK.set.mod = SK.set.mod || {};

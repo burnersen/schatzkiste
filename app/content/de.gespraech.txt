@@ -495,68 +495,68 @@ Ein Lied oder ein Sprichwort zum Thema lockert auf, wenn das Gespräch stockt.
 Am Ende zusammenfassen, was die Runde zusammengetragen hat.
 
 [universal] Fragen zu jedem Thema
-Was fällt Ihnen zu %s als Erstes ein? #einstieg
-Woran denken Sie, wenn Sie das Wort %s hören? #einstieg
-Welches Bild haben Sie vor Augen, wenn Sie an %s denken? #einstieg
-Wer von Ihnen hat mit %s zu tun gehabt? #einstieg
-Wer mag %s, und wer eher nicht? #einstieg
-Welche Farbe passt für Sie zu %s? #einstieg
-Welche Erinnerung verbinden Sie mit %s?
-Was gehört für Sie alles zu %s?
-Was braucht man für %s?
-Wo begegnet einem %s?
-Was mögen Sie an %s?
-Was mögen Sie an %s nicht so gern?
-Was wissen Sie über %s, das nicht jeder weiß?
-Was würden Sie einem Kind über %s erzählen?
-Was hat sich bei %s im Lauf der Zeit verändert?
-Wie war das mit %s früher, wie ist es heute?
-Welche Geschichte können Sie zu %s erzählen?
-Was war Ihr schönstes Erlebnis mit %s?
-Was war Ihr lustigstes Erlebnis mit %s?
-Ist Ihnen mit %s schon einmal etwas schiefgegangen?
-Welche Menschen fallen Ihnen zu %s ein?
-Welche Jahreszeit passt zu %s?
-Welcher Ort passt zu %s?
-Wie war das bei Ihnen zu Hause mit %s? #bio
-Welche Rolle hat %s in Ihrer Kindheit gespielt? #bio
-Wann sind Sie %s zum ersten Mal begegnet? #bio
-Was haben Ihre Eltern oder Großeltern über %s gesagt? #bio
-Wie hat %s Sie durch Ihr Leben begleitet? #bio
-Was bedeutet Ihnen %s heute? #bio
-Was hätten Sie in Sachen %s gern noch erlebt oder gelernt? #bio
-Welches Sprichwort oder welche Redensart passt zu %s? #aktiv
-Welches Lied passt zu %s? #aktiv
-Welche Wörter stecken in %s oder lassen sich damit zusammensetzen? #aktiv
-Was reimt sich auf %s? #aktiv
-Wir sammeln zehn Wörter, die zu %s gehören. #aktiv
-Was ist das Gegenteil von %s, oder was passt gar nicht dazu? #aktiv
-Wie riecht %s? #sinne
-Wie fühlt sich %s an? #sinne
-Wie klingt %s? #sinne
-Wie schmeckt %s, oder wonach schmeckt die Erinnerung daran? #sinne
-Welches Wort beschreibt %s für Sie am besten? #schluss
-Was wünschen Sie sich in Sachen %s? #schluss
-Was nehmen Sie aus unserer Runde über %s mit? #schluss
+%s: Was fällt Ihnen dazu als Erstes ein? #einstieg
+%s: Woran denken Sie, wenn Sie dieses Wort hören? #einstieg
+%s: Welches Bild haben Sie dabei vor Augen? #einstieg
+%s: Wer von Ihnen hatte damit zu tun? #einstieg
+%s: Wer mag das, und wer eher nicht? #einstieg
+%s: Welche Farbe passt für Sie dazu? #einstieg
+%s: Welche Erinnerung verbinden Sie damit?
+%s: Was gehört für Sie alles dazu?
+%s: Was braucht man dafür?
+%s: Wo begegnet einem das?
+%s: Was mögen Sie daran?
+%s: Was mögen Sie daran nicht so gern?
+%s: Was wissen Sie darüber, das nicht jeder weiß?
+%s: Was würden Sie einem Kind darüber erzählen?
+%s: Was hat sich daran im Lauf der Zeit verändert?
+%s: Wie war das früher, wie ist es heute?
+%s: Welche Geschichte können Sie dazu erzählen?
+%s: Was war Ihr schönstes Erlebnis damit?
+%s: Was war Ihr lustigstes Erlebnis damit?
+%s: Ist Ihnen damit schon einmal etwas schiefgegangen?
+%s: Welche Menschen fallen Ihnen dazu ein?
+%s: Welche Jahreszeit passt dazu?
+%s: Welcher Ort passt dazu?
+%s: Wie war das bei Ihnen zu Hause? #bio
+%s: Welche Rolle hat das in Ihrer Kindheit gespielt? #bio
+%s: Wann sind Sie dem zum ersten Mal begegnet? #bio
+%s: Was haben Ihre Eltern oder Großeltern dazu gesagt? #bio
+%s: Wie hat Sie das durch Ihr Leben begleitet? #bio
+%s: Was bedeutet Ihnen das heute? #bio
+%s: Was hätten Sie dabei gern noch erlebt oder gelernt? #bio
+%s: Welches Sprichwort oder welche Redensart passt dazu? #aktiv
+%s: Welches Lied passt dazu? #aktiv
+%s: Welche Wörter lassen sich damit zusammensetzen? #aktiv
+%s: Was reimt sich darauf? #aktiv
+%s: Wir sammeln zehn Wörter, die dazugehören. #aktiv
+%s: Was ist das Gegenteil davon, oder was passt gar nicht dazu? #aktiv
+%s: Wie riecht das? #sinne
+%s: Wie fühlt sich das an? #sinne
+%s: Wie klingt das? #sinne
+%s: Wie schmeckt das, oder wonach schmeckt die Erinnerung daran? #sinne
+%s: Welches Wort beschreibt das für Sie am besten? #schluss
+%s: Was wünschen Sie sich dazu? #schluss
+%s: Was nehmen Sie aus unserer Runde dazu mit? #schluss
 
 [universal-kinder] Fragen zu jedem Thema (für Kinder) #kinder
-Was fällt dir zu %s ein? #einstieg
-Wo hast du %s schon einmal gesehen? #einstieg
-Magst du %s? #einstieg
-Was weißt du über %s?
-Was kann man mit %s machen?
-Welche Farbe hat %s?
-Wie groß ist %s?
-Wo findet man %s?
-Was gehört zu %s dazu?
-Was hast du mit %s schon erlebt?
-Was würdest du gern über %s wissen?
-Was wäre, wenn es %s nicht gäbe?
-Kannst du %s malen? Wie sähe das aus?
-Kannst du %s ohne Worte vormachen? #aktiv
-Was reimt sich auf %s? #aktiv
-Welches Lied passt zu %s? #aktiv
-Wie riecht %s? #sinne
-Wie fühlt sich %s an? #sinne
-Welches Geräusch passt zu %s? #sinne
-Was war heute das Schönste an %s? #schluss
+%s: Was fällt dir dazu ein? #einstieg
+%s: Wo hast du das schon einmal gesehen? #einstieg
+%s: Magst du das? #einstieg
+%s: Was weißt du darüber?
+%s: Was kann man damit machen?
+%s: Welche Farbe hat das?
+%s: Wie groß ist das?
+%s: Wo findet man das?
+%s: Was gehört alles dazu?
+%s: Was hast du damit schon erlebt?
+%s: Was würdest du gern darüber wissen?
+%s: Was wäre, wenn es das nicht gäbe?
+%s: Kannst du das malen? Wie sähe das aus?
+%s: Kannst du das ohne Worte vormachen? #aktiv
+%s: Was reimt sich darauf? #aktiv
+%s: Welches Lied passt dazu? #aktiv
+%s: Wie riecht das? #sinne
+%s: Wie fühlt sich das an? #sinne
+%s: Welches Geräusch passt dazu? #sinne
+%s: Was war heute das Schönste daran? #schluss
