@@ -1,0 +1,38 @@
+[sprichwoerter] Sprichwörter
+Morgenstund hat ... | Gold im Mund #leicht
+Wer anderen eine Grube gräbt, ... | fällt selbst hinein #leicht
+[symbole] Symbole
+🍎 | Apfel
+🍌 | Banane
+🚗 | Auto
+🏠 | Haus
+🐶 | Hund
+🐱 | Katze
+🌷 | Tulpe
+☂️ | Schirm
+⚽ | Ball
+🔑 | Schlüssel
+🕯️ | Kerze
+👓 | Brille
+🎩 | Hut
+[woerter-dinge] Dinge
+Apfel
+Stuhl
+Lampe
+Fenster
+Koffer
+Schlüssel
+Blumentopf
+Regenschirm
+[kategorien] Kategorien
+Stadt
+Beruf
+Blume
+[themen] Themen
+garten | 🌷 Garten | garten, blume, beet
+[thema-garten] Garten
+Hatten Sie einen Garten?
+Was riecht nach Garten? #sinne
+[universal] Universal
+Was fällt Ihnen zu %s ein? #einstieg
+Welche Erinnerung verbinden Sie mit %s?
