@@ -1,0 +1,908 @@
+# Schatzkiste – Quiz, Wahr oder falsch, Schätzfragen, Hauptstädte, Autokennzeichen, Tiere
+# Aufgenommen ist nur, was eindeutig ist und nicht veraltet.
+
+[quiz] Quiz
+Wie viele Tage hat eine Woche? | Sieben #leicht
+Wie viele Monate hat ein Jahr? | Zwölf #leicht
+Wie viele Stunden hat ein Tag? | 24 #leicht
+Wie viele Minuten hat eine Stunde? | 60 #leicht
+Wie viele Jahreszeiten gibt es? | Vier #leicht
+Welcher Monat ist der kürzeste? | Der Februar #leicht
+In welchem Monat beginnt der Frühling? | Im März #leicht #fruehling
+In welchem Monat ist Weihnachten? | Im Dezember #leicht #weihnachten
+Welche Farbe entsteht aus Blau und Gelb? | Grün #leicht
+Welche Farbe entsteht aus Rot und Gelb? | Orange #leicht
+Welche Farbe entsteht aus Rot und Weiß? | Rosa #leicht
+Welche Farben hat die deutsche Fahne? | Schwarz, Rot, Gold #leicht #heimat
+Wie heißt die Hauptstadt von Deutschland? | Berlin #leicht #heimat
+Wie viele Bundesländer hat Deutschland? | Sechzehn #heimat
+Welches ist das größte Bundesland? | Bayern #heimat
+Welches ist das kleinste Bundesland? | Bremen #heimat
+Welcher ist der höchste Berg Deutschlands? | Die Zugspitze #heimat #berge
+An welchem Fluss liegt Köln? | Am Rhein #heimat
+An welchem Fluss liegt Dresden? | An der Elbe #heimat
+An welchem Fluss liegt Frankfurt? | Am Main #heimat
+An welchem Fluss liegt Hamburg? | An der Elbe #heimat
+An welchem Fluss liegt Bremen? | An der Weser #heimat
+An welchem Fluss liegt München? | An der Isar #heimat
+An welchem Fluss liegt Regensburg? | An der Donau #heimat
+Durch welche Stadt fließt die Spree? | Berlin #heimat
+In welcher Stadt steht das Brandenburger Tor? | In Berlin #leicht #heimat
+In welcher Stadt steht die Frauenkirche mit den zwei Zwiebeltürmen? | In München #heimat
+In welcher Stadt steht der Michel? | In Hamburg #heimat
+In welcher Stadt steht das Holstentor? | In Lübeck #heimat
+In welcher Stadt steht der Zwinger? | In Dresden #heimat
+In welcher Stadt stehen die Bremer Stadtmusikanten? | In Bremen #leicht #heimat #maerchen
+In welcher Stadt wird das größte Volksfest der Welt gefeiert, das Oktoberfest? | In München #leicht #feste
+Welche Stadt ist für ihr Marzipan berühmt? | Lübeck #backen
+Welche Stadt ist für ihre Lebkuchen berühmt? | Nürnberg #backen #weihnachten
+Welche Stadt ist für den Christstollen berühmt? | Dresden #backen #weihnachten
+Welche Stadt ist für Printen berühmt? | Aachen #backen
+Woher kommt die Schwarzwälder Kirschtorte? | Aus dem Schwarzwald #leicht #backen
+Welche Insel ist die größte Deutschlands? | Rügen #meer
+Auf welcher Insel stehen die Kreidefelsen? | Auf Rügen #meer
+Welche deutsche Insel liegt mitten in der Nordsee auf rotem Fels? | Helgoland #meer
+An welchem Meer liegt Kiel? | An der Ostsee #meer
+Wie heißt der größte See, an dem Deutschland Anteil hat? | Der Bodensee
+Welches Mittelgebirge hat den Brocken? | Der Harz #berge
+In welchem Gebirge liegt der Feldberg? | Im Schwarzwald #berge
+Welches Land grenzt im Norden an Deutschland? | Dänemark
+Welche Sprache spricht man in Österreich? | Deutsch #leicht
+Wie heißt die Hauptstadt von Österreich? | Wien
+Wie heißt die Hauptstadt der Schweiz? | Bern
+Wie heißt die Hauptstadt von Frankreich? | Paris #leicht
+Wie heißt die Hauptstadt von Italien? | Rom #leicht
+In welcher Stadt steht der Eiffelturm? | In Paris #leicht #reisen
+In welcher Stadt steht der schiefe Turm? | In Pisa #reisen
+In welcher Stadt fährt man mit Gondeln durch die Kanäle? | In Venedig #reisen
+In welcher Stadt steht der Petersdom? | In Rom, genauer im Vatikan #reisen
+In welchem Land stehen die Pyramiden? | In Ägypten #reisen
+In welchem Land steht die Freiheitsstatue? | In den USA, in New York #reisen
+In welchem Land liegt der Gardasee? | In Italien #reisen
+Welches Land hat die Form eines Stiefels? | Italien #reisen
+Aus welchem Land kommen die Tulpen, wie man sagt? | Aus Holland, den Niederlanden #garten
+Welches ist der größte Erdteil? | Asien
+Welches ist das größte Land der Erde? | Russland
+Welcher ist der höchste Berg der Erde? | Der Mount Everest #berge
+Welcher ist der höchste Berg der Alpen? | Der Montblanc #berge
+Welches ist der größte Ozean? | Der Pazifik, der Stille Ozean #meer
+Wie viele Erdteile gibt es? | Sieben: Europa, Asien, Afrika, Nordamerika, Südamerika, Australien, Antarktis
+Um welchen Himmelskörper dreht sich die Erde? | Um die Sonne
+Wie lange braucht die Erde für eine Runde um die Sonne? | Ein Jahr
+Wie lange braucht die Erde für eine Drehung um sich selbst? | Einen Tag, 24 Stunden
+Welcher Planet ist der Sonne am nächsten? | Der Merkur #schwer
+Welchen Planeten nennt man den Roten Planeten? | Den Mars
+Welcher Planet hat die auffälligen Ringe? | Der Saturn
+In welchem Jahr betrat der erste Mensch den Mond? | 1969
+Wie hieß der erste Mensch auf dem Mond? | Neil Armstrong
+Wie hieß der erste Mensch im Weltall? | Juri Gagarin #schwer
+In welcher Himmelsrichtung geht die Sonne auf? | Im Osten #leicht
+In welcher Himmelsrichtung geht die Sonne unter? | Im Westen #leicht
+Was zeigt die Nadel im Kompass? | Nach Norden
+Bei wie viel Grad gefriert Wasser? | Bei null Grad #leicht #winter
+Bei wie viel Grad kocht Wasser? | Bei hundert Grad
+Wie viele Farben hat der Regenbogen? | Sieben #wetter
+Womit misst man die Temperatur? | Mit dem Thermometer #wetter
+Womit misst man den Luftdruck? | Mit dem Barometer #wetter #schwer
+Wie nennt man gefrorenen Tau am Morgen? | Reif, Raureif #winter #wetter
+Was kommt zuerst: Blitz oder Donner? | Der Blitz #wetter
+Wie viele Beine hat eine Spinne? | Acht #tiere
+Wie viele Beine hat ein Insekt? | Sechs #tiere
+Wie viele Mägen hat eine Kuh? | Vier #tiere #bauernhof
+Welches ist das größte Tier der Erde? | Der Blauwal #tiere
+Welches ist das größte Landtier? | Der Elefant #leicht #tiere
+Welches ist das schnellste Landtier? | Der Gepard #tiere
+Welches Tier hat den längsten Hals? | Die Giraffe #leicht #tiere
+Welcher Vogel ist der größte der Welt? | Der Strauß #tiere
+Welcher Vogel legt seine Eier in fremde Nester? | Der Kuckuck #tiere #fruehling
+Welcher Vogel kann rückwärts fliegen? | Der Kolibri #tiere #schwer
+Welcher Vogel klappert mit dem Schnabel und nistet auf dem Dach? | Der Storch #tiere
+Welcher Vogel gilt als Friedenssymbol? | Die Taube
+Welcher Vogel ist das Wappentier Deutschlands? | Der Adler #heimat
+Welches Tier trägt sein Junges im Beutel? | Das Känguru #tiere
+Welches Tier wechselt die Farbe? | Das Chamäleon #tiere
+Welches Tier baut Dämme im Fluss? | Der Biber #tiere
+Welches Tier hält Winterschlaf und trägt Stacheln? | Der Igel #leicht #tiere #herbst
+Welches Tier sammelt Nüsse für den Winter und hat einen buschigen Schwanz? | Das Eichhörnchen #leicht #tiere #herbst #wald
+Welches Tier nennt man Meister Lampe? | Den Hasen #tiere #maerchen
+Welches Tier nennt man Meister Petz? | Den Bären #tiere #maerchen
+Welches Tier nennt man Reineke? | Den Fuchs #tiere #maerchen
+Welches Tier nennt man Isegrim? | Den Wolf #tiere #maerchen #schwer
+Wie heißt das männliche Schwein? | Eber #bauernhof
+Wie heißt das weibliche Pferd? | Stute #bauernhof
+Wie heißt das männliche Huhn? | Hahn #leicht #bauernhof
+Wie heißt die männliche Ente? | Erpel #bauernhof
+Wie heißt die männliche Gans? | Ganter oder Gänserich #bauernhof
+Wie heißt das männliche Reh? | Rehbock #wald
+Wie heißt das weibliche Reh? | Ricke #wald #schwer
+Wie heißt ein kastrierter Hengst? | Wallach #bauernhof #schwer
+Woraus machen Bienen Honig? | Aus Nektar, dem Saft der Blüten #garten
+Wie nennt man die Wohnung der Bienen? | Bienenstock #garten
+Was wird aus der Kaulquappe? | Ein Frosch #tiere
+Was wird aus der Raupe? | Ein Schmetterling #leicht #tiere
+Welcher Baum hat weiße Rinde? | Die Birke #wald
+Welcher Baum trägt Eicheln? | Die Eiche #leicht #wald
+Welcher Baum trägt Kastanien? | Die Kastanie #leicht #herbst
+Welcher Nadelbaum wirft im Herbst seine Nadeln ab? | Die Lärche #wald #schwer
+Aus welchem Baum zapft man in Kanada Sirup? | Aus dem Ahorn #wald
+Welche Blume blüht als erste im Jahr durch den Schnee? | Das Schneeglöckchen #fruehling #garten
+Welche Blume dreht sich nach der Sonne? | Die Sonnenblume #leicht #garten #sommer
+Welche Blume gilt als Zeichen der Liebe? | Die rote Rose #leicht #garten #liebe
+Welche Blume pustet man als Pusteblume? | Den Löwenzahn #leicht #garten
+Welche Pflanze brennt auf der Haut? | Die Brennnessel #garten
+Welches Kraut gehört klassisch auf Kartoffeln mit Quark? | Schnittlauch #kueche
+Welches Gemüse lässt einen beim Schneiden weinen? | Die Zwiebel #leicht #kueche
+Aus welcher Frucht wird Wein gemacht? | Aus Trauben #leicht #herbst
+Aus welchem Getreide wird Weißbrot gebacken? | Aus Weizen #backen
+Aus welcher Pflanze wird Zucker bei uns gewonnen? | Aus der Zuckerrübe #bauernhof
+Woraus wird Butter gemacht? | Aus Sahne, dem Rahm der Milch #leicht #kueche
+Woraus wird Sauerkraut gemacht? | Aus Weißkohl #kueche
+Woraus ist Marzipan? | Aus Mandeln und Zucker #backen
+Was treibt den Hefeteig in die Höhe? | Die Hefe #backen
+Was braucht man für einen Mürbeteig: Mehl, Zucker und …? | Butter und meist ein Ei #backen
+Welches Gewürz gehört in den Lebkuchen: Pfeffer oder Zimt? | Zimt, dazu Nelken, Anis und andere #backen #weihnachten
+Was ist ein Berliner oder Krapfen? | Ein in Fett gebackenes Hefegebäck mit Marmelade #backen #fasching
+Was isst man traditionell an Martini? | Die Martinsgans #herbst #feste
+Was isst man traditionell an Silvester in vielen Gegenden? | Karpfen #feste
+Welches Gericht besteht aus Kartoffeln, die gerieben und gebraten werden? | Kartoffelpuffer, Reibekuchen #kueche
+Was ist Himmel und Erde? | Ein Gericht aus Äpfeln und Kartoffeln #kueche
+Was ist ein Strammer Max? | Ein Brot mit Schinken und Spiegelei #kueche
+Was ist Labskaus? | Ein norddeutsches Seemannsgericht aus Pökelfleisch, Kartoffeln und Roter Bete #kueche #meer
+Was sind Maultaschen? | Gefüllte Nudelteigtaschen aus Schwaben #kueche
+Was ist Muckefuck? | Ersatzkaffee aus Getreide oder Zichorie #kaffee
+Woraus wird Kaffee gemacht? | Aus gerösteten Kaffeebohnen #leicht #kaffee
+Wer erfand den Kaffeefilter aus Papier? | Melitta Bentz aus Dresden #kaffee #schwer
+Wer erfand den Buchdruck mit beweglichen Lettern? | Johannes Gutenberg
+Wer erfand das Auto? | Carl Benz, 1886 #auto
+Wer unternahm die erste lange Autofahrt der Geschichte? | Bertha Benz, 1888 von Mannheim nach Pforzheim #auto
+Wer erfand das Telefon, das sich durchsetzte? | Alexander Graham Bell
+Wer erfand die Glühbirne, die sich durchsetzte? | Thomas Edison
+Wer entdeckte die Röntgenstrahlen? | Wilhelm Conrad Röntgen #gesundheit
+Wer erfand den Dieselmotor? | Rudolf Diesel #auto
+Wer baute die ersten großen Luftschiffe? | Graf Zeppelin
+Wer flog als Erster mit einem Gleitflugzeug? | Otto Lilienthal
+Wer entdeckte Amerika für Europa im Jahr 1492? | Christoph Kolumbus
+Wer übersetzte die Bibel ins Deutsche? | Martin Luther
+Wer schrieb den „Faust“? | Johann Wolfgang von Goethe
+Wer schrieb „Die Glocke“? | Friedrich Schiller
+Wer schrieb „Max und Moritz“? | Wilhelm Busch #leicht
+Wer sammelte die bekanntesten deutschen Märchen? | Die Brüder Grimm #leicht #maerchen
+Wer schrieb „Das doppelte Lottchen“ und „Emil und die Detektive“? | Erich Kästner
+Wer schrieb die Bücher über Winnetou? | Karl May
+Wer schrieb „Heidi“? | Johanna Spyri
+Wer schrieb „Pippi Langstrumpf“? | Astrid Lindgren
+Wer schrieb „Der Struwwelpeter“? | Heinrich Hoffmann
+Wer schrieb „Effi Briest“? | Theodor Fontane #schwer
+Wer schrieb „Die Buddenbrooks“? | Thomas Mann #schwer
+Wer komponierte „Die Zauberflöte“? | Wolfgang Amadeus Mozart #musik
+Wer komponierte die „Ode an die Freude“, die heutige Europahymne? | Ludwig van Beethoven #musik
+Wer komponierte das Weihnachtsoratorium? | Johann Sebastian Bach #musik #weihnachten
+Wer komponierte den Donauwalzer? | Johann Strauss Sohn #musik #tanz
+Wer komponierte „Hänsel und Gretel“ als Oper? | Engelbert Humperdinck #musik #schwer
+Wer komponierte den „Freischütz“? | Carl Maria von Weber #musik #schwer
+Wer malte die Mona Lisa? | Leonardo da Vinci
+Wer malte den „Armen Poeten“ im Dachzimmer? | Carl Spitzweg #schwer
+Wer malte die „Betenden Hände“? | Albrecht Dürer
+Wie viele Saiten hat eine Geige? | Vier #musik
+Wie viele Tasten hat ein Klavier? | 88 #musik #schwer
+Welches Instrument spielt der Organist? | Die Orgel #musik
+Wie viele Linien hat ein Notensystem? | Fünf #musik
+In welchem Takt wird Walzer getanzt? | Im Dreivierteltakt #musik #tanz
+Wie viele Spieler hat eine Fußballmannschaft auf dem Feld? | Elf #sport
+Wie lange dauert ein Fußballspiel ohne Verlängerung? | 90 Minuten #sport
+In welchem Jahr wurde Deutschland zum ersten Mal Fußballweltmeister? | 1954, das Wunder von Bern #sport
+Wer schoss 1954 das Siegtor im Endspiel? | Helmut Rahn #sport
+Wer war 1954 Trainer der deutschen Weltmeister? | Sepp Herberger #sport
+Wie viele Ringe hat das olympische Zeichen? | Fünf #sport
+Wie viele Kegel stehen beim Kegeln? | Neun #sport
+Wie viele Karten hat ein Skatspiel? | 32 #spiele
+Wie viele Felder hat ein Schachbrett? | 64 #spiele
+Wie viele Augen hat ein Würfel zusammen? | 21 #spiele
+Welche Farbe ist beim Skat der höchste Trumpf unter den Buben? | Kreuz #spiele
+Wie viele Steine hat jeder Spieler bei Mühle? | Neun #spiele
+Wie viele Zähne hat ein erwachsener Mensch? | 32 #gesundheit
+Wie viele Sinne hat der Mensch nach alter Zählung? | Fünf: Sehen, Hören, Riechen, Schmecken, Tasten #gesundheit
+Welches Organ pumpt das Blut durch den Körper? | Das Herz #leicht #gesundheit
+Mit welchem Organ atmet der Mensch? | Mit der Lunge #leicht #gesundheit
+Welcher ist der größte Knochen im Körper? | Der Oberschenkelknochen #gesundheit
+Welches Vitamin steckt reichlich in Zitronen? | Vitamin C #gesundheit
+Wie viele Finger hat der Mensch an beiden Händen? | Zehn #leicht
+Welcher Finger trägt bei uns den Ehering? | Der Ringfinger der rechten Hand #hochzeit #liebe
+Wie heißt der 25. Hochzeitstag? | Silberne Hochzeit #hochzeit
+Wie heißt der 50. Hochzeitstag? | Goldene Hochzeit #hochzeit
+Wie heißt der 60. Hochzeitstag? | Diamantene Hochzeit #hochzeit
+Wie nennt man den Abend vor der Hochzeit, an dem Geschirr zerschlagen wird? | Polterabend #hochzeit
+Wie nennt man die Feier, wenn der Dachstuhl steht? | Richtfest #handwerk #feste
+Wie viele Kerzen brennen am vierten Advent am Kranz? | Vier #leicht #weihnachten
+An welchem Tag kommt der Nikolaus? | Am 6. Dezember #leicht #weihnachten
+Wie heißen die Heiligen Drei Könige? | Caspar, Melchior und Balthasar #weihnachten
+An welchem Tag ist Heilige Drei Könige? | Am 6. Januar #weihnachten #winter
+Wie viele Tage nach Ostern ist Pfingsten? | 50 Tage, am siebten Sonntag nach Ostern #ostern #schwer
+An welchem Tag ist Sankt Martin? | Am 11. November #herbst #feste
+An welchem Tag ist Silvester? | Am 31. Dezember #leicht #feste
+Wann beginnt die Karnevalszeit, die fünfte Jahreszeit? | Am 11.11. um 11 Uhr 11 #fasching
+Wie heißt der Tag nach Fastnacht, an dem die Fastenzeit beginnt? | Aschermittwoch #fasching
+Was feiert man an Erntedank? | Dank für die eingebrachte Ernte #herbst #feste
+An welchem Tag ist der Tag der Deutschen Einheit? | Am 3. Oktober #heimat
+In welchem Jahr fiel die Berliner Mauer? | 1989 #heimat
+In welchem Jahr wurde die Mauer gebaut? | 1961 #heimat
+In welchem Jahr wurde Deutschland wiedervereinigt? | 1990 #heimat
+In welchem Jahr wurde die Bundesrepublik gegründet? | 1949 #heimat
+Wer war der erste Bundeskanzler? | Konrad Adenauer #heimat
+Wer war der erste Bundespräsident? | Theodor Heuss #heimat
+Wie hieß das Geld in Deutschland vor dem Euro? | Deutsche Mark, in der DDR Mark der DDR #leicht
+In welchem Jahr kam das Euro-Bargeld? | 2002
+Wie viele Pfennig hatte eine Mark? | Hundert #leicht
+In welchem Jahr wurde die D-Mark eingeführt? | 1948 mit der Währungsreform
+Wie hieß das kleine Auto der fünfziger Jahre mit der Tür vorn? | Isetta, die Knutschkugel #auto
+Welches Auto nannte man Käfer? | Den Volkswagen #leicht #auto
+Welches Auto fuhr man in der DDR am häufigsten? | Den Trabant, den Trabi #auto
+Wie hieß das Motorrad mit Dach von Messerschmitt? | Kabinenroller #auto #schwer
+Welche Farbe haben Postautos und Briefkästen in Deutschland? | Gelb #leicht
+Welche Nummer wählt man für die Feuerwehr? | 112 #leicht
+Wie viele Räder hat ein Dreirad? | Drei #leicht #kindheit
+Wie heißt der Zug, in dem man schlafen kann? | Schlafwagen #eisenbahn
+Wie nannte man früher den Wagen im Zug, in dem es Essen gab? | Speisewagen #eisenbahn
+Womit wurden Lokomotiven früher geheizt? | Mit Kohle #eisenbahn
+Zwischen welchen Städten fuhr 1835 die erste deutsche Eisenbahn? | Zwischen Nürnberg und Fürth #eisenbahn
+Wie hieß diese erste deutsche Lokomotive? | Adler #eisenbahn #schwer
+Was trägt der Schornsteinfeger auf dem Kopf? | Einen Zylinder #beruf
+Womit arbeitet der Schmied am Amboss? | Mit dem Hammer #handwerk
+Was macht ein Böttcher oder Küfer? | Fässer #handwerk #beruf
+Was macht ein Sattler? | Sättel und Lederzeug #handwerk #beruf
+Was macht ein Stellmacher oder Wagner? | Wagen und Räder aus Holz #handwerk #beruf
+Was macht ein Müller? | Er mahlt Getreide zu Mehl #beruf
+Was macht ein Imker? | Er hält Bienen und erntet Honig #beruf #garten
+Was macht ein Köhler? | Holzkohle #beruf #wald #schwer
+Womit schrieb man früher in der ersten Klasse? | Mit dem Griffel auf der Schiefertafel #schule
+Wie hieß die Schreibschrift, die bis 1941 gelehrt wurde? | Sütterlin #schule
+Wie nennt man die große Tüte zum Schulanfang? | Schultüte oder Zuckertüte #leicht #schule
+Womit wurde früher an der Tafel geschrieben? | Mit Kreide #leicht #schule
+Wie nennt man den ersten Buchstabenunterricht mit dem Buch für Leseanfänger? | Die Fibel #schule
+Welches Märchen beginnt mit den Worten „Es war einmal ein Müller, der war arm, aber er hatte eine schöne Tochter“? | Rumpelstilzchen #maerchen #schwer
+Wie viele Zwerge wohnen hinter den sieben Bergen? | Sieben #leicht #maerchen
+Wie lange schlief Dornröschen? | Hundert Jahre #maerchen
+Was verlor Aschenputtel auf der Treppe? | Einen Schuh #leicht #maerchen
+Was sollte Rotkäppchen der Großmutter bringen? | Kuchen und Wein #leicht #maerchen
+Womit bezahlte der Wolf bei den sieben Geißlein seine weiße Pfote? | Er ließ sie sich beim Müller mit Mehl bestreuen #maerchen
+Wer wohnt im Märchen im Knusperhaus? | Die Hexe #leicht #maerchen
+Wer küsste den Frosch nicht, sondern warf ihn an die Wand? | Die Königstochter im Froschkönig #maerchen #schwer
+Wer schüttelt die Betten, damit es schneit? | Frau Holle #leicht #maerchen #winter
+Was spann die Müllerstochter aus Stroh? | Gold #maerchen
+Welche vier Tiere sind die Bremer Stadtmusikanten? | Esel, Hund, Katze und Hahn #maerchen
+Wie heißt der Kater, der Stiefel trägt? | Der gestiefelte Kater #leicht #maerchen
+Wie heißt der Junge, der nicht erwachsen wird? | Peter Pan
+Wie heißt die Holzpuppe, deren Nase beim Lügen wächst? | Pinocchio
+Wie heißen die beiden Lausbuben von Wilhelm Busch? | Max und Moritz #leicht
+Wie hieß der berühmte Baron, der auf einer Kanonenkugel ritt? | Münchhausen
+Wie hieß der Schelm, der den Leuten Streiche spielte und einen Spiegel und eine Eule trug? | Till Eulenspiegel
+Wie hieß der Rattenfänger nach seiner Stadt? | Der Rattenfänger von Hameln #maerchen
+Auf welchem Felsen am Rhein sitzt die Loreley? | Auf dem Loreleyfelsen bei Sankt Goarshausen #heimat #reisen
+Wie heißt der Schatz, der im Rhein versenkt wurde? | Der Nibelungenschatz #heimat #schwer
+Wie hieß der Held, der den Drachen erschlug und in seinem Blut badete? | Siegfried #schwer
+Wie heißen die vier Himmelsrichtungen? | Norden, Osten, Süden, Westen #leicht
+Wie viele Ecken hat ein Dreieck? | Drei #leicht
+Wie viele Seiten hat ein Würfel? | Sechs
+Wie viele Stück sind ein Dutzend? | Zwölf
+Wie viele Gramm hat ein Pfund? | 500
+Wie viele Pfund hat ein Zentner? | 100
+Wie viele Meter hat ein Kilometer? | 1000 #leicht
+Wie viele Zentimeter hat ein Meter? | 100 #leicht
+Wie viele Jahre hat ein Jahrhundert? | 100 #leicht
+Wie viele Jahre hat ein Jahrzehnt? | Zehn #leicht
+Was ist die Hälfte von hundert? | Fünfzig #leicht
+Welche römische Zahl steht für zehn? | X
+Wie viele Buchstaben hat das Alphabet ohne Umlaute? | 26
+Welcher Buchstabe kommt im Deutschen am häufigsten vor? | Das E
+Welcher Tag gilt als Unglückstag? | Freitag, der dreizehnte
+Was bringt nach dem Aberglauben Glück: vier Blätter am …? | Kleeblatt #leicht
+Was soll Unglück bringen, wenn es zerbricht? | Ein Spiegel, sieben Jahre Pech
+Was trägt man an Fasching? | Ein Kostüm, eine Verkleidung #leicht #fasching
+Was sucht man an Ostern? | Ostereier #leicht #ostern
+Was hängt man am Maibaum auf? | Bunte Bänder und einen Kranz #fruehling #feste
+Was pflückt man im Mai, das süß duftet und giftig ist? | Maiglöckchen #fruehling #garten
+Was sammelt man im Herbst im Wald, das einen Hut hat? | Pilze #leicht #herbst #wald
+Was lässt man im Herbst steigen? | Drachen #leicht #herbst #kindheit
+Womit fährt man im Winter den Berg hinunter? | Mit dem Schlitten oder mit Skiern #leicht #winter
+Was streut man bei Glatteis? | Salz, Sand oder Asche #winter
+Was trug man früher mit ins Bett, um es warm zu haben? | Eine Wärmflasche oder einen heißen Ziegelstein #winter #wohnen
+Wo wurde früher die Wäsche gekocht? | Im Waschkessel in der Waschküche #waschtag
+Womit wurde Wäsche glatt gemacht, bevor es das elektrische Bügeleisen gab? | Mit dem Bolzeneisen, dem Kohlebügeleisen oder der Mangel #waschtag
+Was hängte man zum Klopfen über die Stange? | Den Teppich #wohnen
+Wo lagerte man früher Kartoffeln und Eingemachtes? | Im Keller #wohnen #kueche
+Wie machte man Obst und Gemüse früher haltbar? | Durch Einkochen, Einwecken, Trocknen, Einlegen #kueche
+Wie hieß der Mann, der Milch ans Haus brachte? | Milchmann #einkaufen
+Wie hieß der kleine Laden an der Ecke, in dem es alles gab? | Tante-Emma-Laden #leicht #einkaufen
+Womit trug man früher die Einkäufe nach Hause? | Mit dem Einkaufsnetz oder dem Korb #einkaufen
+Was bekam man im Laden früher zum Sammeln und Einkleben? | Rabattmarken #einkaufen
+Wie hieß der Katalog, aus dem man früher bestellte? | Quelle, Neckermann, Otto #einkaufen
+Welches Gerät stand früher in der guten Stube und spielte Schallplatten? | Der Plattenspieler, die Musiktruhe #musik #wohnen
+Wie hieß der erste deutsche Fernsehkommissar mit dem Trenchcoat, gespielt von Erik Ode? | Der Kommissar Keller #kino #schwer
+Wie hieß der Delfin aus der Fernsehserie? | Flipper #kino
+Wie hieß der kluge Collie aus dem Fernsehen? | Lassie #kino
+Wie hieß das Pferd aus der Fernsehserie mit dem Jungen Joey? | Fury #kino
+Wie heißt das Männchen, das abends den Kindern Sand in die Augen streut? | Das Sandmännchen #leicht #kindheit
+Welche Kaiserin spielte Romy Schneider? | Sissi, Kaiserin Elisabeth von Österreich #kino
+In welchem Film sang Heinz Rühmann „Ein Freund, ein guter Freund“? | Die Drei von der Tankstelle #kino #schwer
+In welchem Film spielte Heinz Rühmann einen Schüler mit dem Namen Pfeiffer mit drei F? | Die Feuerzangenbowle #kino
+Wer sang „Lili Marleen“ als Erste auf Schallplatte? | Lale Andersen #musik
+Wer war der „blonde Hans“ aus Hamburg mit dem Schifferklavier? | Hans Albers #kino #musik
+Wer sang „Weiße Rosen aus Athen“? | Nana Mouskouri #musik
+Wer sang „Griechischer Wein“? | Udo Jürgens #musik
+Wer sang „Heimweh“ und „Heimatlos“ und kam aus Wien? | Freddy Quinn #musik
+Wer sang „Ganz Paris träumt von der Liebe“? | Caterina Valente #musik
+Wer war der „König des Rock ’n’ Roll“? | Elvis Presley #musik
+Aus welcher Stadt kamen die Beatles? | Aus Liverpool #musik
+Welcher Tanz kam in den zwanziger Jahren aus Amerika und hat schnelle Beine? | Der Charleston #tanz #schwer
+Welcher Tanz kommt aus Argentinien? | Der Tango #tanz
+Welcher Tanz kommt aus Wien? | Der Walzer #leicht #tanz
+Was trägt der Herr zum Frack um den Hals? | Eine Fliege #mode
+Wie nennt man Strümpfe, die mit einer Naht hinten getragen wurden? | Nahtstrümpfe, Nylons #mode
+Wie hieß der weite Unterrock der fünfziger Jahre? | Petticoat #mode
+Was trug der Herr früher in der Westentasche an einer Kette? | Die Taschenuhr #mode
+Aus welchem Material sind Lederhosen? | Aus Leder, meist vom Hirsch oder von der Ziege #mode
+Welche Wolle kommt vom Schaf mit besonders feinem Haar aus Spanien? | Merinowolle #handarbeit #schwer
+Was braucht man zum Stricken? | Zwei Nadeln und Wolle #leicht #handarbeit
+Was braucht man zum Häkeln? | Eine Häkelnadel und Garn #handarbeit
+Was schützt beim Nähen den Finger? | Der Fingerhut #handarbeit
+
+[quiz-kinder] Quiz für Kinder
+Welche Farbe hat eine Banane? | Gelb
+Welche Farbe hat das Gras? | Grün
+Welche Farbe hat der Himmel bei schönem Wetter? | Blau
+Welche Farbe hat die Feuerwehr? | Rot
+Wie viele Beine hat ein Hund? | Vier
+Wie viele Beine hat ein Vogel? | Zwei
+Wie viele Finger hast du an einer Hand? | Fünf
+Wie viele Räder hat ein Fahrrad? | Zwei
+Wie viele Räder hat ein Auto? | Vier
+Wie viele Tage hat die Woche? | Sieben
+Welcher Tag kommt nach Montag? | Dienstag
+Welcher Tag kommt nach Samstag? | Sonntag
+Welche Jahreszeit kommt nach dem Winter? | Der Frühling
+In welcher Jahreszeit fällt Schnee? | Im Winter
+In welcher Jahreszeit fallen die Blätter? | Im Herbst
+In welcher Jahreszeit kann man baden gehen? | Im Sommer
+Welches Tier macht muh? | Die Kuh
+Welches Tier macht mäh? | Das Schaf
+Welches Tier macht iah? | Der Esel
+Welches Tier macht quak? | Der Frosch oder die Ente
+Welches Tier gibt uns Milch? | Die Kuh
+Welches Tier gibt uns Eier? | Das Huhn
+Welches Tier gibt uns Wolle? | Das Schaf
+Welches Tier hat einen Rüssel? | Der Elefant
+Welches Tier hat Streifen? | Das Zebra oder der Tiger
+Welches Tier hat einen Panzer? | Die Schildkröte
+Welches Tier hat Stacheln? | Der Igel
+Welches Tier kann sprechen lernen? | Der Papagei
+Welches Tier hängt kopfüber und schläft am Tag? | Die Fledermaus
+Welches Tier ist das größte im Meer? | Der Wal
+Wie heißt das Kind vom Hund? | Welpe
+Wie heißt das Kind von der Katze? | Kätzchen
+Wie heißt das Kind von der Kuh? | Kalb
+Wie heißt das Kind vom Huhn? | Küken
+Wo wohnt der Vogel? | Im Nest
+Wo wohnt der Fuchs? | Im Bau
+Wo wohnt die Biene? | Im Bienenstock
+Was frisst der Hase gern? | Möhren, Gras, Klee
+Was frisst die Katze gern? | Mäuse, Fisch, Katzenfutter
+Was braucht eine Pflanze zum Wachsen? | Wasser, Licht und Erde
+Was wächst am Apfelbaum? | Äpfel
+Was wächst unter der Erde: Kartoffel oder Kirsche? | Die Kartoffel
+Was scheint am Tag am Himmel? | Die Sonne
+Was scheint in der Nacht am Himmel? | Der Mond und die Sterne
+Woraus ist ein Schneemann? | Aus Schnee
+Was passiert mit Eis in der Sonne? | Es schmilzt
+Was brauchst du bei Regen? | Einen Schirm, eine Regenjacke, Gummistiefel
+Womit putzt du dir die Zähne? | Mit Zahnbürste und Zahnpasta
+Womit isst du Suppe? | Mit dem Löffel
+Womit schneidet man Brot? | Mit dem Messer
+Womit kann man malen? | Mit Stiften, Pinsel und Farbe, Kreide
+Wer löscht das Feuer? | Die Feuerwehr
+Wer hilft, wenn du krank bist? | Die Ärztin oder der Arzt
+Wer backt das Brot? | Der Bäcker oder die Bäckerin
+Wer bringt die Post? | Die Briefträgerin oder der Briefträger
+Wer fährt den Bus? | Die Busfahrerin oder der Busfahrer
+Bei welcher Farbe der Ampel darfst du gehen? | Bei Grün
+Bei welcher Farbe der Ampel musst du stehen bleiben? | Bei Rot
+Wie viele Ecken hat ein Viereck? | Vier
+Welche Form hat ein Ball? | Rund, eine Kugel
+Wie viele Zwerge hat Schneewittchen? | Sieben
+Wer hat im Märchen eine rote Kappe? | Rotkäppchen
+Wer hat ganz langes Haar und wohnt im Turm? | Rapunzel
+Wer bringt an Weihnachten die Geschenke? | Der Weihnachtsmann oder das Christkind
+Wer versteckt an Ostern die Eier? | Der Osterhase
+Was pustest du am Geburtstag aus? | Die Kerzen
+Was ist kalt und süß und schmilzt schnell? | Eis
+Was ist größer: eine Maus oder ein Elefant? | Der Elefant
+Was ist schneller: ein Auto oder eine Schnecke? | Das Auto
+Was ist schwerer: eine Feder oder ein Stein? | Der Stein
+Mit welchem Körperteil hörst du? | Mit den Ohren
+Mit welchem Körperteil riechst du? | Mit der Nase
+Mit welchem Körperteil siehst du? | Mit den Augen
+Wie viele Augen hast du? | Zwei
+Wie viele Zehen hast du an beiden Füßen? | Zehn
+Welcher Monat kommt nach Dezember? | Der Januar
+Wie viele Monate hat ein Jahr? | Zwölf
+Was ist mehr: fünf oder acht? | Acht
+Was kommt nach der Zahl neun? | Zehn
+Was ist zwei plus zwei? | Vier
+
+[wahrfalsch] Wahr oder falsch?
+Ein Jahr hat 365 Tage, im Schaltjahr 366. | Wahr #leicht
+Der Februar hat immer 28 Tage. | Falsch. Im Schaltjahr hat er 29.
+Die Sonne dreht sich um die Erde. | Falsch. Die Erde dreht sich um die Sonne.
+Der Mond leuchtet von selbst. | Falsch. Er wird von der Sonne angestrahlt.
+Wasser gefriert bei null Grad. | Wahr #leicht
+Spinnen sind Insekten. | Falsch. Sie sind Spinnentiere und haben acht Beine.
+Wale sind Fische. | Falsch. Wale sind Säugetiere.
+Fledermäuse sind Vögel. | Falsch. Sie sind Säugetiere.
+Pinguine können fliegen. | Falsch. Sie können nur schwimmen und watscheln.
+Der Strauß steckt bei Gefahr den Kopf in den Sand. | Falsch. Das ist ein Märchen. Er legt den Kopf flach auf den Boden oder rennt weg.
+Elefanten haben Angst vor Mäusen. | Falsch. Das ist eine Legende.
+Kühe haben vier Mägen. | Wahr
+Bienen sterben, wenn sie einen Menschen gestochen haben. | Wahr. Ihr Stachel bleibt in der Haut stecken.
+Wespen sterben, wenn sie gestochen haben. | Falsch. Sie können mehrmals stechen.
+Der Kuckuck baut kein eigenes Nest. | Wahr
+Schwalben bauen ihr Nest aus Lehm. | Wahr
+Störche fliegen im Winter nach Afrika. | Wahr
+Igel tragen Äpfel auf ihren Stacheln nach Hause. | Falsch. Das ist ein hübsches Märchen.
+Eichhörnchen finden alle ihre vergrabenen Nüsse wieder. | Falsch. Viele vergessen sie, und daraus wachsen neue Bäume.
+Schnecken haben Zähne. | Wahr. Auf ihrer Raspelzunge sitzen Tausende winziger Zähnchen.
+Ein Regenwurm, den man durchschneidet, wird zu zwei Würmern. | Falsch. Höchstens das Vorderteil überlebt.
+Katzen fallen immer auf die Pfoten. | Falsch. Meistens gelingt es ihnen, aber nicht immer.
+Hunde schwitzen über die Zunge. | Wahr, durch Hecheln. Schweißdrüsen haben sie nur an den Pfoten.
+Goldfische haben ein Gedächtnis von nur drei Sekunden. | Falsch. Sie können sich Dinge monatelang merken.
+Das Kamel speichert Wasser in den Höckern. | Falsch. In den Höckern ist Fett.
+Der Eisbär lebt am Südpol. | Falsch. Er lebt in der Arktis am Nordpol.
+Die Tomate ist botanisch eine Frucht. | Wahr. In der Küche gilt sie als Gemüse.
+Die Erdbeere ist botanisch eine Beere. | Falsch. Sie ist eine Sammelnussfrucht. #schwer
+Die Erdnuss ist eine Nuss. | Falsch. Sie ist eine Hülsenfrucht wie die Erbse. #schwer
+Rhabarber ist ein Obst. | Falsch. Er ist ein Gemüse.
+Kartoffeln kamen aus Amerika nach Europa. | Wahr
+Friedrich der Große machte die Kartoffel in Preußen bekannt. | Wahr
+Spinat enthält besonders viel Eisen. | Falsch. Das beruht auf einem alten Irrtum. Er hat nicht mehr als anderes Gemüse.
+Möhren sind gut für die Augen. | Wahr. Sie enthalten Carotin, daraus bildet der Körper Vitamin A.
+Zitronen haben mehr Vitamin C als Paprika. | Falsch. Rote Paprika hat deutlich mehr.
+Honig wird nie schlecht. | Wahr, wenn er trocken und verschlossen lagert.
+Brot ist ein Getreideprodukt. | Wahr #leicht
+Butter wird aus Milch gemacht. | Wahr #leicht
+Champagner darf nur heißen, was aus der Champagne kommt. | Wahr
+Kaffee wächst an Sträuchern. | Wahr #kaffee
+Tee und Kaffee stammen von derselben Pflanze. | Falsch #kaffee
+Zucker macht Kinder zappelig. | Falsch. Das ließ sich in Studien nicht nachweisen.
+Nach dem Essen soll man eine Stunde nicht schwimmen. | Falsch. Mit sehr vollem Magen ist es nur unbequem.
+Lesen bei schlechtem Licht verdirbt die Augen. | Falsch. Es strengt an, schadet aber nicht dauerhaft.
+Man verliert die meiste Körperwärme über den Kopf. | Falsch. Der Kopf verliert nicht mehr als andere unbedeckte Körperteile.
+Wer mit nassen Haaren hinausgeht, bekommt eine Erkältung. | Falsch. Erkältungen kommen von Viren. Auskühlen kann es ihnen aber leichter machen.
+Fingernägel wachsen schneller als Fußnägel. | Wahr
+Der Mensch hat fünf Finger an jeder Hand. | Wahr #leicht
+Das Herz liegt ganz links in der Brust. | Falsch. Es liegt fast in der Mitte, leicht nach links.
+Der Mensch benutzt nur zehn Prozent seines Gehirns. | Falsch. Er benutzt alle Bereiche.
+Haare und Nägel wachsen nach dem Tod weiter. | Falsch. Die Haut zieht sich nur zurück.
+Erwachsene haben weniger Knochen als Babys. | Wahr. Viele Knochen wachsen zusammen.
+Lachen ist gesund. | Wahr. Es entspannt und stärkt die Abwehr.
+Der Rhein fließt in die Nordsee. | Wahr #heimat
+Die Donau fließt in die Ostsee. | Falsch. Sie fließt ins Schwarze Meer. #heimat
+Die Zugspitze liegt in Bayern. | Wahr #heimat
+Hamburg liegt an der Ostsee. | Falsch. Es liegt an der Elbe, rund hundert Kilometer von der Nordsee. #heimat
+Der Bodensee grenzt an drei Länder. | Wahr: Deutschland, Österreich und die Schweiz. #heimat
+Berlin war schon immer die Hauptstadt der Bundesrepublik. | Falsch. Bis 1990 war Bonn Regierungssitz. #heimat
+Der Kölner Dom hat zwei Türme. | Wahr #heimat
+Der Kölner Dom wurde in zwanzig Jahren gebaut. | Falsch. Es dauerte mit langer Pause über 600 Jahre. #heimat
+München ist die Hauptstadt von Bayern. | Wahr #leicht #heimat
+Dresden ist die Hauptstadt von Sachsen. | Wahr #heimat
+Die Schweiz hat eine Küste am Meer. | Falsch
+Österreich grenzt an Italien. | Wahr
+Die Niederlande liegen zum Teil unter dem Meeresspiegel. | Wahr
+Die Chinesische Mauer sieht man mit bloßem Auge vom Mond aus. | Falsch
+Der Mount Everest ist der höchste Berg der Erde. | Wahr
+Die Sahara ist die größte Wüste aus Sand und Stein. | Wahr
+Am Nordpol gibt es Pinguine. | Falsch. Pinguine leben auf der Südhalbkugel.
+In Australien ist Weihnachten im Sommer. | Wahr
+Die Erde ist eine Scheibe. | Falsch #leicht
+Ein Blitz schlägt nie zweimal an derselben Stelle ein. | Falsch. Hohe Türme werden oft getroffen.
+Bei Gewitter ist man im Auto sicher. | Wahr. Das Blech leitet den Blitz außen ab.
+Unter einer Buche ist man bei Gewitter sicher. | Falsch. Bäume soll man bei Gewitter meiden, alle Arten.
+Der Regenbogen hat sieben Farben. | Wahr #wetter
+Schnee ist gefrorener Regen. | Falsch. Schneeflocken entstehen als Kristalle direkt in der Wolke. Gefrorener Regen ist Graupel oder Eisregen. #schwer
+Jede Schneeflocke hat sechs Ecken. | Wahr #winter
+Im Sommer ist die Erde der Sonne näher als im Winter. | Falsch. Die Jahreszeiten kommen von der schiefen Erdachse.
+Der längste Tag des Jahres ist im Juni. | Wahr #sommer
+Die kürzeste Nacht ist im Dezember. | Falsch. Im Dezember ist die längste Nacht. #winter
+Rotkäppchen ist ein Märchen der Brüder Grimm. | Wahr #leicht #maerchen
+Die Brüder Grimm haben ihre Märchen selbst erfunden. | Falsch. Sie haben sie gesammelt und aufgeschrieben. #maerchen
+Im Märchen spinnt Rumpelstilzchen Stroh zu Gold. | Wahr #maerchen
+Schneewittchen aß eine vergiftete Birne. | Falsch. Es war ein Apfel. #leicht #maerchen
+Hänsel und Gretel streuten Brotkrumen, um den Weg zu finden. | Wahr. Die Vögel pickten sie auf. #maerchen
+Dornröschen stach sich an einer Rose. | Falsch. Es war eine Spindel. #maerchen
+Der Wolf fraß bei den sieben Geißlein alle sieben. | Falsch. Das jüngste versteckte sich im Uhrenkasten. #maerchen
+Max und Moritz sind von Wilhelm Busch. | Wahr #leicht
+Goethe und Schiller waren Freunde. | Wahr
+Mozart wurde in Wien geboren. | Falsch. Er wurde in Salzburg geboren. #musik
+Beethoven war am Ende seines Lebens taub. | Wahr #musik
+Bach hatte zwanzig Kinder. | Wahr #musik
+Eine Geige hat sechs Saiten. | Falsch. Sie hat vier. #musik
+Der Walzer steht im Dreivierteltakt. | Wahr #musik #tanz
+Ein Fußballspiel dauert zweimal 45 Minuten. | Wahr #sport
+Beim Skat spielen vier Personen gleichzeitig. | Falsch. Es spielen drei. #spiele
+Ein Schachbrett hat 64 Felder. | Wahr #spiele
+Ein Würfel hat acht Seiten. | Falsch. Er hat sechs.
+Die gegenüberliegenden Seiten eines Würfels ergeben zusammen immer sieben. | Wahr
+Ein Dutzend sind zehn Stück. | Falsch. Es sind zwölf.
+Ein Pfund sind 500 Gramm. | Wahr
+Eine Meile ist kürzer als ein Kilometer. | Falsch. Sie ist länger.
+Die D-Mark gab es von 1948 bis 2001. | Wahr
+Das Fünfmarkstück nannte man Heiermann. | Wahr
+Der VW Käfer hat den Motor hinten. | Wahr #auto
+Das erste Auto fuhr mit Dampf. | Falsch. Der Wagen von Carl Benz hatte einen Benzinmotor. Dampfwagen gab es aber schon vorher. #auto #schwer
+Früher wurde Wäsche im Kessel gekocht. | Wahr #waschtag
+Sütterlin ist eine alte deutsche Schreibschrift. | Wahr #schule
+Der Rohrstock war früher in der Schule erlaubt. | Wahr #schule
+Ein Schornsteinfeger bringt Glück. | So sagt man. Früher schützte sein Fegen das Haus vor Feuer.
+Scherben bringen Glück. | So sagt man, darum der Polterabend. Nur ein zerbrochener Spiegel soll Pech bringen.
+Vierblättrige Kleeblätter sind sehr selten. | Wahr. Etwa eines unter mehreren Tausend.
+Freitag, der dreizehnte, ist nachweislich ein Unglückstag. | Falsch. An diesem Tag passiert nicht mehr als an anderen.
+Am 6. Dezember ist Nikolaus. | Wahr #leicht #weihnachten
+Der Adventskranz hat fünf Kerzen. | Falsch. Er hat vier. #weihnachten
+Ostern ist immer am selben Datum. | Falsch. Es ist am ersten Sonntag nach dem ersten Frühlingsvollmond. #ostern
+Der Tannenbaum als Weihnachtsbaum ist ein uralter Brauch aus der Römerzeit. | Falsch. Er verbreitete sich erst in den letzten Jahrhunderten. #weihnachten
+„Stille Nacht“ wurde zum ersten Mal in Österreich gesungen. | Wahr, 1818 in Oberndorf bei Salzburg. #weihnachten #musik
+Der Muttertag ist immer am zweiten Sonntag im Mai. | Wahr #fruehling
+Karneval, Fasching und Fastnacht meinen dasselbe Fest. | Wahr #fasching
+Das Oktoberfest findet hauptsächlich im September statt. | Wahr #feste
+Erntedank wird im Herbst gefeiert. | Wahr #leicht #herbst
+An Silvester gießt man traditionell Blei. | Wahr. Heute nimmt man Wachs oder Zinn. #feste
+Die Tulpe kommt ursprünglich aus Holland. | Falsch. Sie kam aus Asien über die Türkei nach Holland. #garten
+Rosen haben Dornen. | Botanisch falsch: Es sind Stacheln. Im Alltag sagt jeder Dornen. #garten #schwer
+Maiglöckchen sind giftig. | Wahr #garten
+Bärlauch und Maiglöckchen kann man leicht verwechseln. | Wahr. Bärlauch riecht nach Knoblauch. #garten
+Der Fliegenpilz ist essbar. | Falsch. Er ist giftig. #wald
+Eichen können über 500 Jahre alt werden. | Wahr #wald
+Tannenzapfen hängen nach unten. | Falsch. Bei der Tanne stehen sie aufrecht. Was herunterhängt und am Boden liegt, sind Fichtenzapfen. #wald #schwer
+Die Linde ist der Baum, unter dem früher getanzt wurde. | Wahr #wald #tanz
+Efeu bleibt auch im Winter grün. | Wahr #garten
+
+[schaetzen] Schätzfragen
+Wie hoch ist der Kölner Dom? | 157 Meter #heimat
+Wie hoch ist die Zugspitze? | 2962 Meter #heimat #berge
+Wie hoch ist der Brocken? | 1141 Meter #heimat #berge
+Wie hoch ist der Mount Everest? | Rund 8850 Meter #berge
+Wie hoch ist der Eiffelturm? | Rund 330 Meter #reisen
+Wie hoch ist der Berliner Fernsehturm? | 368 Meter #heimat
+Wie hoch ist das Ulmer Münster, der höchste Kirchturm der Welt? | Gut 161 Meter #heimat
+Wie viele Stufen führen auf den Turm des Ulmer Münsters? | 768 Stufen #heimat
+Wie viele Stufen führen auf den Kölner Dom? | 533 Stufen #heimat
+Wie lang ist der Rhein? | Rund 1230 Kilometer #heimat
+Wie lang ist die Elbe? | Rund 1090 Kilometer #heimat
+Wie lang ist die Donau? | Rund 2850 Kilometer
+Wie lang ist der Nil? | Rund 6650 Kilometer
+Wie tief ist der Bodensee an der tiefsten Stelle? | Rund 250 Meter
+Wie weit ist es von Hamburg nach München auf der Straße? | Rund 780 Kilometer #reisen
+Wie weit ist es von Flensburg bis nach Oberstdorf, vom Norden ganz in den Süden? | Rund 1000 Kilometer auf der Straße #heimat
+Wie weit ist es von Berlin nach Paris in der Luftlinie? | Rund 880 Kilometer #reisen
+Wie weit ist es von der Erde zum Mond? | Rund 384.000 Kilometer
+Wie weit ist es von der Erde zur Sonne? | Rund 150 Millionen Kilometer
+Wie lange braucht das Licht von der Sonne zur Erde? | Gut 8 Minuten
+Wie groß ist der Umfang der Erde am Äquator? | Rund 40.000 Kilometer
+Wie viel Prozent der Erdoberfläche sind von Wasser bedeckt? | Rund 70 Prozent #meer
+Wie lange dauert es von Vollmond zu Vollmond? | Rund 29 einhalb Tage
+Wie heiß ist es auf der Oberfläche der Sonne? | Rund 5500 Grad
+Wie schnell ist der Schall in der Luft? | Rund 340 Meter in der Sekunde, das sind über 1200 Kilometer in der Stunde
+Wie schnell läuft ein Gepard? | Bis zu 100 Kilometer in der Stunde, aber nur kurz #tiere
+Wie schnell läuft ein Hase? | Bis zu 70 Kilometer in der Stunde #tiere
+Wie schnell kriecht eine Weinbergschnecke? | Etwa 3 Meter in der Stunde #tiere #garten
+Wie schnell fliegt eine Brieftaube? | Rund 80 Kilometer in der Stunde #tiere
+Wie schwer wird ein afrikanischer Elefantenbulle? | Bis zu 6 Tonnen #tiere
+Wie schwer wird ein Blauwal? | Bis zu 150 Tonnen und mehr #tiere #meer
+Wie lang wird ein Blauwal? | Bis zu 30 Meter #tiere #meer
+Wie groß wird eine Giraffe? | Bis zu 5 Meter 50 #tiere
+Wie alt kann eine Riesenschildkröte werden? | Über 150 Jahre #tiere
+Wie alt kann ein Pferd werden? | 25 bis 30 Jahre #tiere #bauernhof
+Wie lange trägt eine Elefantenkuh ihr Junges? | Rund 22 Monate #tiere
+Wie lange brütet ein Huhn? | 21 Tage #bauernhof
+Wie viele Eier legt ein Huhn im Jahr? | Eine Legehenne rund 300, ein Huhn auf dem alten Bauernhof 150 bis 200 #bauernhof
+Wie viel Milch gibt eine Kuh am Tag? | Heute 25 bis 30 Liter, früher 8 bis 10 Liter #bauernhof
+Wie viele Bienen leben im Sommer in einem Bienenvolk? | 40.000 bis 60.000 #garten #sommer
+Wie viele Blüten müssen Bienen für ein Glas Honig anfliegen? | Mehrere Millionen #garten
+Wie viele Stacheln hat ein Igel? | 6000 bis 8000 #tiere #herbst
+Wie viele Punkte hat der häufigste Marienkäfer? | Sieben #tiere #garten
+Wie weit kann ein Floh springen? | Rund 30 Zentimeter, das Hundertfache seiner Körperlänge #tiere
+Wie hoch kann ein Känguru springen? | Rund 3 Meter #tiere
+Wie viele Körner hat eine Weizenähre? | 30 bis 50 #bauernhof
+Wie viele Kerne hat eine Sonnenblume? | Oft über 1000 #garten
+Wie alt kann eine Eiche werden? | Über 800 Jahre, einzelne noch mehr #wald
+Wie hoch kann eine Fichte werden? | Über 50 Meter #wald
+Wie viel Wasser trinkt eine große Birke an einem Sommertag? | Mehrere hundert Liter #wald #sommer
+Wie viele Knochen hat ein erwachsener Mensch? | Rund 206 #gesundheit
+Wie oft schlägt das Herz an einem Tag? | Rund 100.000-mal #gesundheit
+Wie viel Blut hat ein erwachsener Mensch? | 5 bis 6 Liter #gesundheit
+Wie oft atmet ein Mensch am Tag? | Rund 20.000-mal #gesundheit
+Wie oft blinzelt ein Mensch in der Minute? | 10- bis 15-mal #gesundheit
+Wie viele Haare hat ein Mensch auf dem Kopf? | Rund 100.000 #gesundheit
+Wie viel wächst ein Haar im Monat? | Etwa einen Zentimeter #gesundheit
+Wie lange schläft der Mensch im Laufe seines Lebens? | Etwa ein Drittel, mit 75 Jahren also rund 25 Jahre #gesundheit
+Wie viele Schritte geht ein Mensch im Leben? | Über 100 Millionen, das reicht mehrmals um die Erde #gesundheit
+Wie viele Brotsorten gibt es in Deutschland? | Über 3000 eingetragene Sorten #backen
+Wie viele Kaffeebohnen braucht man für eine Tasse Kaffee? | Rund 60 bis 70 #kaffee
+Wie viele Liter Kaffee trinkt ein Mensch in Deutschland im Jahr? | Über 160 Liter #kaffee
+Wie viele Eier isst ein Mensch in Deutschland im Jahr? | Über 230 #kueche
+Wie viele Kilo Kartoffeln aß ein Deutscher um 1950 im Jahr? | Rund 190 Kilo, heute weniger als ein Drittel davon #kueche
+Wie viele Kartoffelsorten gibt es weltweit? | Mehrere Tausend #kueche
+Wie viele Erbsen sind in einer Schote? | Meist 5 bis 10 #garten
+Wie viele Kirschen passen in ein Einmachglas von einem Liter? | Etwa 100 bis 120 #kueche
+Wie viele Maschen hat ein gestrickter Socken? | Rund 10.000 bis 15.000 #handarbeit
+Wie viele Meter Wolle braucht man für einen Pullover? | 1000 bis 1500 Meter #handarbeit
+Wie viele Federn stecken in einem Kopfkissen? | Mehrere Zehntausend #wohnen
+Wie viele Streichhölzer sind in einer Schachtel? | Etwa 38 bis 40
+Wie viele Blätter hat ein Abreißkalender? | 365, im Schaltjahr 366
+Wie viele Sekunden hat ein Tag? | 86.400
+Wie viele Stunden hat eine Woche? | 168
+Wie viele Tage hat ein Mensch mit 80 Jahren gelebt? | Rund 29.200 Tage
+Wie viele Wörter spricht ein Mensch am Tag? | Im Durchschnitt rund 16.000
+Wie viele Wörter hat die deutsche Sprache? | Im Duden stehen rund 150.000 Stichwörter, insgesamt sind es Millionen
+Wie viele Buchstaben hat das längste Wort im Duden? | 44 Buchstaben: Aufmerksamkeitsdefizit-Hyperaktivitätsstörung
+Wie viele Märchen stehen in der Sammlung der Brüder Grimm? | 200 Märchen und 10 Kinderlegenden #maerchen
+Wie viele Streiche spielen Max und Moritz? | Sieben
+Wie viele Sinfonien schrieb Beethoven? | Neun #musik
+Wie viele Pfeifen hat eine große Kirchenorgel? | Mehrere Tausend, die größten über 10.000 #musik
+Wie viele Tasten hat ein Klavier? | 88: 52 weiße und 36 schwarze #musik
+Wie viele Musiker spielen in einem großen Sinfonieorchester? | 80 bis 100 #musik
+Wie schwer ist ein Fußball? | 410 bis 450 Gramm #sport
+Wie lang ist ein Fußballfeld? | Meist 105 Meter #sport
+Wie lang ist die Marathonstrecke? | 42,195 Kilometer #sport
+Wie schwer ist eine Kegelkugel? | Knapp 3 Kilo #sport
+Wie schnell fuhr die erste deutsche Eisenbahn 1835? | Rund 30 Kilometer in der Stunde #eisenbahn
+Wie lange dauerte um 1900 eine Schiffsreise von Hamburg nach New York? | Etwa eine Woche bis zehn Tage #reisen #meer
+Wie viele PS hatte der erste VW Käfer in Serie? | Rund 25 PS #auto
+Wie viele Käfer wurden insgesamt gebaut? | Über 21 Millionen #auto
+Was kostete ein Brötchen um 1960? | Etwa 7 bis 10 Pfennig #einkaufen
+Was kostete ein Liter Benzin um 1960? | Etwa 60 Pfennig #auto
+Was kostete eine Kugel Eis um 1960? | Etwa 10 Pfennig #sommer #kindheit
+Was kostete ein Brief im Inland um 1960? | 20 Pfennig
+Was verdiente ein Arbeiter um 1960 im Monat? | Rund 500 Mark brutto #beruf
+Wie viele Stunden arbeitete man um 1955 in der Woche? | Meist 48 Stunden an sechs Tagen #beruf
+Wie viele Kinder hatte eine Familie um 1900 im Durchschnitt? | Vier bis fünf #familie
+Wie viele Einwohner hat Deutschland? | Rund 84 Millionen #heimat
+Wie viele Einwohner hat Berlin? | Rund 3,7 Millionen #heimat
+Wie viele Menschen leben auf der Erde? | Über 8 Milliarden
+Wie viele Sprachen gibt es auf der Welt? | Rund 7000
+Wie viele Länder gibt es auf der Erde? | Rund 195
+Wie viele Schlösser und Burgen gibt es in Deutschland? | Schätzungen sprechen von rund 25.000 #heimat
+Wie viele Brücken hat Hamburg? | Rund 2500, mehr als Venedig #heimat
+Wie viele Kilometer Autobahn hat Deutschland? | Rund 13.000 Kilometer #auto
+Wie viele Schneekristalle bilden eine Schneeflocke? | Oft mehrere Hundert #winter
+Wie kalt war es am kältesten Ort, der je auf der Erde gemessen wurde? | Rund minus 89 Grad, in der Antarktis #winter
+Wie schwer kann ein Kürbis bei Wettbewerben werden? | Über 1000 Kilo #garten #herbst
+Wie viele Nadeln hat ein Weihnachtsbaum von zwei Metern? | Rund 200.000 #weihnachten
+Wie viele Türchen hat ein Adventskalender? | 24 #leicht #weihnachten
+Wie viele Tage dauert die Fastenzeit vor Ostern? | 40 Tage #ostern
+
+[hauptstaedte] Hauptstädte
+Deutschland | Berlin #leicht
+Österreich | Wien #leicht
+Schweiz | Bern
+Frankreich | Paris #leicht
+Italien | Rom #leicht
+Spanien | Madrid
+Portugal | Lissabon
+England, Großbritannien | London #leicht
+Irland | Dublin
+Niederlande | Amsterdam
+Belgien | Brüssel
+Luxemburg | Luxemburg
+Dänemark | Kopenhagen
+Schweden | Stockholm
+Norwegen | Oslo
+Finnland | Helsinki
+Island | Reykjavik #schwer
+Polen | Warschau
+Tschechien | Prag
+Slowakei | Bratislava #schwer
+Ungarn | Budapest
+Rumänien | Bukarest #schwer
+Bulgarien | Sofia #schwer
+Griechenland | Athen
+Türkei | Ankara #schwer
+Russland | Moskau #leicht
+Ukraine | Kiew
+Kroatien | Zagreb #schwer
+Serbien | Belgrad #schwer
+Slowenien | Ljubljana #schwer
+Estland | Tallinn #schwer
+Lettland | Riga #schwer
+Litauen | Vilnius #schwer
+Ägypten | Kairo
+Marokko | Rabat #schwer
+Israel | Jerusalem
+USA | Washington
+Kanada | Ottawa #schwer
+Mexiko | Mexiko-Stadt
+Brasilien | Brasília #schwer
+Argentinien | Buenos Aires
+Kuba | Havanna
+China | Peking
+Japan | Tokio
+Indien | Neu-Delhi
+Australien | Canberra #schwer
+Bayern | München #leicht
+Sachsen | Dresden
+Hessen | Wiesbaden #schwer
+Niedersachsen | Hannover
+Nordrhein-Westfalen | Düsseldorf
+Baden-Württemberg | Stuttgart
+Rheinland-Pfalz | Mainz
+Saarland | Saarbrücken
+Schleswig-Holstein | Kiel
+Mecklenburg-Vorpommern | Schwerin #schwer
+Brandenburg | Potsdam
+Sachsen-Anhalt | Magdeburg
+Thüringen | Erfurt
+
+[kennzeichen] Autokennzeichen
+B | Berlin #leicht
+HH | Hamburg #leicht
+M | München #leicht
+K | Köln #leicht
+F | Frankfurt am Main #leicht
+S | Stuttgart #leicht
+D | Düsseldorf
+H | Hannover
+L | Leipzig
+N | Nürnberg
+HB | Bremen
+DD | Dresden
+E | Essen
+DO | Dortmund
+DU | Duisburg
+BO | Bochum
+W | Wuppertal
+BI | Bielefeld
+BN | Bonn
+MS | Münster
+MA | Mannheim
+KA | Karlsruhe
+A | Augsburg
+WI | Wiesbaden
+MZ | Mainz
+KS | Kassel
+KI | Kiel
+HL | Lübeck (Hansestadt Lübeck)
+HRO | Rostock (Hansestadt Rostock)
+MD | Magdeburg
+EF | Erfurt
+C | Chemnitz
+HAL | Halle an der Saale
+P | Potsdam
+SN | Schwerin
+SB | Saarbrücken
+FR | Freiburg
+HD | Heidelberg
+UL | Ulm
+R | Regensburg
+WÜ | Würzburg
+BA | Bamberg
+PA | Passau
+TR | Trier
+KO | Koblenz
+AC | Aachen
+OL | Oldenburg
+OS | Osnabrück
+BS | Braunschweig
+GÖ | Göttingen
+J | Jena
+G | Gera
+Z | Zwickau
+CB | Cottbus
+FL | Flensburg
+GAP | Garmisch-Partenkirchen #schwer
+KN | Konstanz
+LÖ | Lörrach #schwer
+BGL | Berchtesgadener Land #schwer
+NF | Nordfriesland #schwer
+
+[tierkinder] Tiere
+Wie heißt das Kind vom Pferd? | Fohlen #leicht
+Wie heißt das Kind vom Schwein? | Ferkel #leicht
+Wie heißt das Kind vom Schaf? | Lamm #leicht
+Wie heißt das Kind von der Ziege? | Zicklein, Kitz
+Wie heißt das Kind vom Reh? | Kitz
+Wie heißt das Kind vom Hirsch? | Kalb, Hirschkalb
+Wie heißt das Kind vom Wildschwein? | Frischling
+Wie heißt das Kind vom Fuchs? | Welpe
+Wie heißt das Kind von der Gans? | Gössel, Gänseküken #schwer
+Wie heißt das Kind von der Ente? | Entenküken #leicht
+Wie heißt das Kind vom Frosch? | Kaulquappe
+Wie heißt das Kind vom Schmetterling? | Raupe
+Wie heißt das Kind vom Bären? | Bärenjunges, Welpe
+Wie heißt das Kind vom Löwen? | Löwenjunges, Welpe
+Wie heißt das Kind vom Esel? | Fohlen, Eselfohlen
+Wie heißt das Kind vom Hasen? | Häschen, Junghase
+Wie heißt das Kind von der Kuh, wenn es männlich ist? | Bullenkalb, Stierkalb
+Wie heißt die Mutter vom Ferkel? | Sau #leicht
+Wie heißt die Mutter vom Fohlen? | Stute #leicht
+Wie heißt die Mutter vom Lamm? | Mutterschaf, Aue
+Wie heißt die Mutter vom Frischling? | Bache
+Wie heißt der Vater vom Frischling? | Keiler
+Wie heißt der Vater vom Lamm? | Bock, Widder
+Wie heißt der Vater vom Kalb? | Bulle, Stier #leicht
+Wie heißt der Vater vom Fohlen? | Hengst #leicht
+Wie heißt der Vater vom Küken? | Hahn #leicht
+Wie heißt die Mutter vom Küken? | Henne, Glucke #leicht
+Wie heißt der Vater vom Kätzchen? | Kater #leicht
+Wie heißt die Mutter vom Welpen? | Hündin
+Wie heißt der Vater vom Welpen? | Rüde
+Wie heißt die Mutter vom Fuchswelpen? | Fähe #schwer
+Wie heißt die Mutter vom Rehkitz? | Ricke
+Was macht der Hund? | Er bellt. #leicht
+Was macht die Katze? | Sie miaut und schnurrt. #leicht
+Was macht das Pferd? | Es wiehert. #leicht
+Was macht die Kuh? | Sie muht. #leicht
+Was macht das Schaf? | Es blökt. #leicht
+Was macht die Ziege? | Sie meckert. #leicht
+Was macht das Schwein? | Es grunzt und quiekt. #leicht
+Was macht der Hahn? | Er kräht. #leicht
+Was macht die Henne? | Sie gackert. #leicht
+Was macht die Ente? | Sie quakt, schnattert. #leicht
+Was macht die Gans? | Sie schnattert. #leicht
+Was macht die Taube? | Sie gurrt.
+Was macht der Frosch? | Er quakt. #leicht
+Was macht die Biene? | Sie summt. #leicht
+Was macht die Grille? | Sie zirpt.
+Was macht der Esel? | Er schreit iah. #leicht
+Was macht der Löwe? | Er brüllt. #leicht
+Was macht der Wolf? | Er heult. #leicht
+Was macht der Hirsch im Herbst? | Er röhrt.
+Was macht die Eule? | Sie ruft schuhu.
+Was macht der Storch? | Er klappert. #leicht
+Was macht der Specht? | Er klopft, er trommelt. #leicht
+Was macht der Spatz? | Er tschilpt.
+Was macht die Schlange? | Sie zischt.
+Was macht die Maus? | Sie piepst, fiept. #leicht
+Was macht der Elefant? | Er trompetet.
+Was macht die Lerche? | Sie trillert, sie jubiliert.
+Was macht der Rabe? | Er krächzt.
+Wo wohnt der Fuchs? | Im Bau #leicht
+Wo wohnt das Eichhörnchen? | Im Kobel #schwer
+Wo wohnt der Vogel? | Im Nest #leicht
+Wo wohnt der Adler? | Im Horst
+Wo wohnt die Biene? | Im Bienenstock #leicht
+Wo wohnt die Ameise? | Im Ameisenhaufen #leicht
+Wo wohnt der Biber? | In der Biberburg
+Wo wohnt der Hase? | In der Sasse, einer Mulde im Feld #schwer
+Wo wohnt das Kaninchen? | Im Bau unter der Erde
+Wo wohnt der Maulwurf? | In Gängen unter der Erde #leicht
+Wo wohnt das Pferd? | Im Stall #leicht
+Wo wohnt das Schwein auf dem Hof? | Im Koben, im Schweinestall
+Wo wohnt die Taube? | Im Taubenschlag
+Wo wohnt der Hofhund? | In der Hundehütte #leicht
+Wo wohnt der Bär im Winter? | In der Höhle
+Wo wohnt die Schwalbe? | Im Lehmnest unter dem Dach
+Wo wohnt der Storch? | Im Horst auf dem Dach oder Schornstein
+Wo wohnt die Spinne? | Im Netz #leicht
+Wo wohnt die Schnecke? | In ihrem Haus #leicht
+Wo wohnt die Wespe? | Im Wespennest aus Papier
+Wie heißt eine Gruppe Wölfe? | Rudel
+Wie heißt eine Gruppe Kühe? | Herde #leicht
+Wie heißt eine Gruppe Bienen? | Schwarm, Volk
+Wie heißt eine Gruppe Vögel am Himmel? | Schwarm, Zug
+Wie heißt eine Gruppe Wildschweine? | Rotte #schwer
+Wie heißt eine Gruppe Rehe im Winter? | Sprung #schwer
+Wie heißt eine Gruppe Fische? | Schwarm
+Wie heißt eine Gruppe junger Hunde von einer Mutter? | Wurf
+Was frisst der Igel? | Käfer, Würmer, Schnecken
+Was frisst die Schwalbe? | Mücken und Fliegen im Flug
+Was frisst der Storch? | Frösche, Mäuse, Würmer
+Was frisst das Eichhörnchen? | Nüsse, Samen, Zapfen
+Was frisst die Kuh? | Gras und Heu #leicht
+Was frisst der Maulwurf? | Regenwürmer und Larven
+Was frisst der Specht? | Insekten und Larven aus dem Holz
+Was frisst der Fuchs? | Mäuse vor allem, manchmal auch ein Huhn
+Was frisst der Marienkäfer? | Blattläuse #garten
+Was frisst die Raupe? | Blätter #garten
+Was trägt das Schaf? | Wolle #leicht
+Was trägt der Hirsch auf dem Kopf? | Ein Geweih #leicht
+Was trägt die Kuh auf dem Kopf? | Hörner #leicht
+Was trägt der Hahn auf dem Kopf? | Einen Kamm #leicht
+Was trägt der Pfau? | Ein Rad aus Schwanzfedern
+Was trägt das Kamel auf dem Rücken? | Höcker #leicht

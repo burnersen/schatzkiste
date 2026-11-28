@@ -361,7 +361,6 @@ Was liegt höher: München oder Hamburg? | München, es liegt rund 520 Meter üb
 Was ist größer: Bayern oder Niedersachsen? | Bayern, es ist das größte Bundesland.
 Was ist größer: Frankreich oder Deutschland? | Frankreich
 Was ist größer: Afrika oder Europa? | Afrika, etwa dreimal so groß.
-Was ist tiefer: der Bodensee oder die Ostsee? | Der Bodensee ist an der tiefsten Stelle rund 250 Meter tief, die Ostsee im Durchschnitt nur etwa 50 Meter. An ihrer tiefsten Stelle ist die Ostsee aber tiefer. #schwer
 Was wird älter: ein Hund oder eine Katze? | Meist die Katze
 Was wird älter: ein Pferd oder eine Kuh? | Das Pferd, es kann 30 Jahre alt werden.
 Was wird älter: eine Eiche oder eine Birke? | Die Eiche, sie kann viele hundert Jahre alt werden.
@@ -376,7 +375,6 @@ Was hat mehr Karten: ein Skatblatt oder ein Romméblatt? | Das Romméblatt. Skat
 Was hat mehr Felder: ein Schachbrett oder ein Mühlebrett? | Das Schachbrett mit 64 Feldern. Mühle hat 24 Punkte.
 Was dauert länger: eine Halbzeit beim Fußball oder eine Schulstunde? | Sie sind gleich lang: 45 Minuten.
 Was dauert länger: der Februar im Schaltjahr oder vier Wochen? | Der Februar im Schaltjahr mit 29 Tagen
-Was ist länger: der längste Tag im Juni oder die längste Nacht im Dezember? | Beide sind bei uns etwa gleich lang, gut 16 Stunden. #schwer
 Was ist kälter: der Nordpol oder der Südpol? | Der Südpol
 Was ist süßer: Zucker oder Honig? | Honig schmeckt etwas süßer.
 Was hat mehr Kalorien: Butter oder Margarine? | Beide haben fast gleich viele.
@@ -391,7 +389,6 @@ Was ist größer: die Sonne oder die Erde? | Die Sonne. Die Erde würde über ei
 Was ist weiter weg: der Mond oder die Sonne? | Die Sonne, etwa 400-mal so weit.
 Was hat mehr Buchstaben: das Alphabet oder ein Skatblatt Karten? | Das Skatblatt hat 32 Karten, das Alphabet 26 Buchstaben.
 Was hat mehr Tage: der Juli oder der August? | Beide haben 31 Tage.
-Was hat mehr Strophen im Gesangbuch: ein Lied oder ein Gedicht? | Das lässt sich nicht sagen. Schöne Gelegenheit zum Streiten.
 Was ist höher: der Kölner Dom oder das Ulmer Münster? | Das Ulmer Münster. Mit gut 161 Metern hat es den höchsten Kirchturm der Welt.
 Was ist höher: der Eiffelturm oder der Berliner Fernsehturm? | Der Berliner Fernsehturm mit 368 Metern. Der Eiffelturm misst rund 330 Meter.
 Was ist länger: die Elbe oder die Weser? | Die Elbe
