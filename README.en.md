@@ -4,7 +4,7 @@
 
 **A toolbox for activities, memory training and conversation rounds** with seniors, people with dementia, children and families. Free, no ads, no trackers. Open it in the browser, add it to the home screen, and it keeps working offline.
 
-At the moment the app and its content are **German only**: 99 exercises and tools, 8,080 entries, 63 conversation themes and a biography section. The code is prepared for further languages: every interface text goes through a translation function, and content lives in one set of text files per language.
+At the moment the app and its content are **German only**: 99 exercises and tools, 13,191 entries, 121 conversation themes and a biography section. The code is prepared for further languages: every interface text goes through a translation function, and content lives in one set of text files per language.
 
 To add a language:
 

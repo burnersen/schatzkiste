@@ -58,7 +58,6 @@ Welcher Sommer war Ihr schönster? #schluss
 [thema-herbst] Herbst
 Mögen Sie den Herbst, oder macht er Sie wehmütig? #einstieg
 Was wird im Herbst geerntet?
-Was haben Sie im Herbst gesammelt?
 Was kann man aus Kastanien und Eicheln basteln?
 Was gehört zu einem Herbstspaziergang?
 Welche Arbeiten standen im Herbst an, in Haus und Garten?
@@ -76,7 +75,6 @@ Sind Sie ein Wintermensch? #einstieg
 Wie hat man sich früher im Winter warm gehalten?
 Was haben Sie im Winter angezogen?
 Was haben Kinder im Schnee gespielt?
-Was hat man an langen Winterabenden gemacht?
 Was kommt im Winter auf den Tisch?
 Welche Tiere sieht man im Winter, und welche schlafen?
 Wo sind Sie gerodelt oder Schlittschuh gelaufen? #bio
@@ -156,7 +154,6 @@ Auf wie vielen Hochzeiten waren Sie in Ihrem Leben? #einstieg
 Was gehört zu einer Hochzeit unbedingt dazu? #einstieg
 Welche Hochzeitsbräuche kennen Sie?
 Was trug die Braut, was der Bräutigam?
-Was gab es beim Hochzeitsessen?
 Welche Musik wurde gespielt?
 Was bekam ein Brautpaar geschenkt?
 Was bedeuten silberne, goldene und diamantene Hochzeit?
@@ -252,7 +249,6 @@ Welche Bauernregeln kennen Sie?
 Was zieht man bei welchem Wetter an?
 Was macht man bei Gewitter?
 Was ist ein Regenbogen, und was sagt man über ihn?
-Hatten Sie als Kind Angst vor Gewitter? #bio
 Wann sind Sie einmal richtig nass geworden? #bio
 Hatten Sie ein Wetterhäuschen oder einen Laubfrosch im Glas? #bio
 Wir machen Regen mit den Fingern: tröpfeln, prasseln, donnern. | Ein Regenmacher, eine Sprühflasche mit Wasser, ein Schirm #sinne

@@ -680,18 +680,14 @@ ein Stück Hefe | 0,30
 ein Päckchen Pudding | 0,70
 
 [pantomime] Begriffe für Pantomime
-Kartoffeln schälen
 Teig kneten
-Kaffee mahlen
 Suppe kosten
 Strümpfe stopfen
-Einen Faden einfädeln
 Rasen mähen
 Blumen gießen
 Einen Brief schreiben
 Die Zeitung lesen
 Am Klavier spielen
-Geige spielen
 Einen Chor dirigieren
 Einen Schneemann bauen
 Fahrrad fahren
@@ -736,7 +732,6 @@ Einen Brief einwerfen
 Im Regen den Schirm aufspannen
 Auf dem Eis ausrutschen
 Einen schweren Eimer tragen
-Teppich klopfen
 Sekt einschenken und anstoßen
 Eine Torte anschneiden
 Pfannkuchen wenden
@@ -744,7 +739,6 @@ Pfannkuchen wenden
 [pantomime-kinder] Begriffe für Kinder
 Schaukeln
 Rutschen
-Roller fahren
 Seifenblasen pusten
 Einen Ball fangen
 Ein Eis schlecken

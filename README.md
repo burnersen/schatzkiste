@@ -37,8 +37,8 @@
 ## Was drin ist
 
 - **99 Übungen und Werkzeuge** in acht Schubladen.
-- **8.080 Einträge** in 167 Sammlungen, nichts doppelt. Dazu Aufgaben, die jedes Mal neu erzeugt werden: Kopfrechnen, Zahlenreihen, Rechenketten, Einkaufen, Geld zählen, Uhr lesen, Suchbilder, Muster, Buchstabensalat.
-- **63 Themenwelten** für Gesprächsrunden und ein **Lebensbuch** mit 18 Lebensphasen.
+- **13.191 Einträge** in 231 Sammlungen, nichts doppelt. Dazu Aufgaben, die jedes Mal neu erzeugt werden: Kopfrechnen, Zahlenreihen, Rechenketten, Einkaufen, Geld zählen, Uhr lesen, Suchbilder, Muster, Buchstabensalat.
+- **121 Themenwelten** für Gesprächsrunden und ein **Lebensbuch** mit 24 Lebensphasen.
 
 | Schublade | Beispiele |
 |---|---|
@@ -54,7 +54,7 @@
 ## So geht's
 
 - **Für wen?** Oben auf der Startseite: Senioren, Mit Demenz, Kinder oder Alle. Der Schalter stellt Auswahl und Schwierigkeit um. Für Menschen mit Demenz gibt es keine Sanduhr und keine Punkte, Kinder bekommen eigene Sammlungen.
-- **Jede Übung sieht gleich aus:** der Inhalt so groß wie möglich, unten Zurück, Lösung, Weiter. Antippen, Wischen, Leertaste, Pfeiltasten oder ein Präsentations-Klicker gehen auch.
+- **Jede Übung sieht gleich aus:** der Inhalt so groß wie möglich, unten Zurück, Lösung, Weiter (am Handy im Querformat stehen die Knöpfe rechts). Lange Texte bleiben lesbar und lassen sich blättern. Antippen, Wischen, Leertaste, Pfeiltasten oder ein Präsentations-Klicker gehen auch.
 - **Nichts wiederholt sich,** bis alles einmal dran war.
 - **Vollbild für die Runde:** der Knopf mit den vier Ecken oder die Taste F. Der Bildschirm bleibt an.
 - **Anpassen** (Regler-Knopf): Stufe leicht, mittel, schwer, Sanduhr mit Gong und was die Übung sonst mitbringt.

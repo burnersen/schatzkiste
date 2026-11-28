@@ -1,0 +1,186 @@
+# Schatzkiste – Erweiterung 1.1: Geschichten, Gespräch und Bewegung
+
+[merkgeschichten] Merkgeschichten
+Am Samstag backte Oma Else einen Apfelkuchen mit sechs Äpfeln aus dem eigenen Garten. Um drei Uhr kamen ihre beiden Enkel Paul und Marie zum Kaffee. Paul aß drei Stücke, und den Rest nahm die Nachbarin Frau Kern mit. | An welchem Tag wurde gebacken? = Am Samstag; Wie viele Äpfel kamen in den Kuchen? = Sechs; Wie hießen die Enkel? = Paul und Marie; Wie viele Stücke aß Paul? = Drei; Wer bekam den Rest? = Frau Kern
+Der Briefträger Herr Sommer fuhr jeden Morgen um sieben mit seinem gelben Fahrrad los. An diesem Mittwoch brachte er der Bäckerin ein Paket aus Hamburg. Zum Dank bekam er zwei Mohnbrötchen. | Wie hieß der Briefträger? = Herr Sommer; Welche Farbe hatte sein Fahrrad? = Gelb; Woher kam das Paket? = Aus Hamburg; Was bekam er zum Dank? = Zwei Mohnbrötchen
+Im Juli fuhr Familie Winkler mit dem Zug an die Ostsee. Die Fahrt dauerte fünf Stunden. Der kleine Jakob hatte seinen blauen Eimer dabei und fand am ersten Tag eine große Muschel. | In welchem Monat verreiste die Familie? = Im Juli; Wohin ging die Reise? = An die Ostsee; Wie lange dauerte die Fahrt? = Fünf Stunden; Welche Farbe hatte der Eimer? = Blau; Was fand Jakob? = Eine große Muschel
+Schuster Brandt hatte seine Werkstatt neben der Kirche. Am Freitag brachte ihm die Lehrerin ein Paar braune Stiefel, deren Absätze schief waren. Am Montag konnte sie die Stiefel abholen und zahlte vier Mark. | Wo lag die Werkstatt? = Neben der Kirche; Wer brachte die Stiefel? = Die Lehrerin; Welche Farbe hatten die Stiefel? = Braun; Wann waren sie fertig? = Am Montag; Was kostete die Reparatur? = Vier Mark
+Kater Moritz lag am liebsten auf der warmen Ofenbank. Eines Abends sprang er auf den Küchentisch und stahl ein Stück Leberwurst. Die Bäuerin schimpfte, aber der Großvater lachte und gab ihm noch ein Schälchen Milch. | Wie hieß der Kater? = Moritz; Wo lag er am liebsten? = Auf der Ofenbank; Was stahl er? = Ein Stück Leberwurst; Wer lachte darüber? = Der Großvater; Was bekam der Kater noch? = Ein Schälchen Milch
+Zum Schützenfest im August trug Lotte ihr grünes Kleid mit den weißen Punkten. Sie tanzte den ersten Walzer mit Heinrich, dem Sohn des Schmieds. Um Mitternacht brachte er sie nach Hause und schenkte ihr ein Lebkuchenherz. | Welches Fest wurde gefeiert? = Das Schützenfest; Wie sah Lottes Kleid aus? = Grün mit weißen Punkten; Mit wem tanzte sie? = Mit Heinrich; Was war sein Vater von Beruf? = Schmied; Was schenkte er ihr? = Ein Lebkuchenherz
+Am ersten Schultag regnete es. Der kleine Fritz trug einen neuen Ranzen aus Leder und eine Schultüte mit einem Griffelkasten und zwei Apfelsinen darin. Seine Lehrerin hieß Fräulein Berger. | Wie war das Wetter? = Es regnete; Woraus war der Ranzen? = Aus Leder; Was war in der Schultüte? = Ein Griffelkasten und zwei Apfelsinen; Wie hieß die Lehrerin? = Fräulein Berger
+Bauer Lorenz spannte früh um fünf seine zwei Pferde Hans und Liese an. Bis zum Mittag hatte er den Acker am Waldrand gepflügt. Seine Frau brachte ihm Brot, Speck und eine Kanne Kaffee aufs Feld. | Wann spannte der Bauer an? = Um fünf Uhr früh; Wie hießen die Pferde? = Hans und Liese; Wo lag der Acker? = Am Waldrand; Was brachte seine Frau? = Brot, Speck und eine Kanne Kaffee
+
+[fehlergeschichten] Fehlergeschichten
+Am Morgen ging die Sonne im Westen auf, und der Hahn bellte laut auf dem Misthaufen. | Die Sonne geht im Osten auf, und der Hahn kräht.
+Die Großmutter setzte ihre Brille auf die Ohren, nahm die Stricknadeln und häkelte ein Paar Socken. | Die Brille sitzt auf der Nase, und mit Stricknadeln wird gestrickt.
+Im Winter fuhren die Kinder mit dem Schlitten den Berg hinauf und pflückten unterwegs reife Kirschen. | Mit dem Schlitten fährt man bergab, und Kirschen gibt es im Sommer.
+Der Briefträger klingelte und brachte frische Brötchen, der Bäcker steckte die Zeitung in den Briefkasten. | Der Briefträger bringt die Post, der Bäcker die Brötchen.
+Zum Kaffee gab es Sahnetorte mit Senf, und alle tranken aus ihren Tellern. | Zur Torte gehört kein Senf, und getrunken wird aus Tassen.
+Der Schornsteinfeger kam ganz in Weiß und fegte den Keller, damit das Haus Glück hat. | Er trägt Schwarz und fegt den Schornstein.
+An Ostern stellte der Nikolaus den Kindern bunte Eier in die Stiefel. | Die Eier bringt der Osterhase, der Nikolaus kommt im Dezember.
+Die Mutter hängte die nasse Wäsche in den Backofen und schob den Kuchen auf die Leine. | Die Wäsche gehört auf die Leine, der Kuchen in den Ofen.
+Der Zug fuhr pünktlich vom Hafen ab, und der Kapitän knipste die Fahrkarten. | Züge fahren vom Bahnhof ab, die Fahrkarten prüft der Schaffner.
+Die Woche hat acht Tage, und nach dem Sonntag kommt der Samstag. | Die Woche hat sieben Tage, nach dem Sonntag kommt der Montag.
+Im Herbst bauten die Schwalben ihre Nester im Schnee und zogen dann nach Norden. | Schwalben bauen im Frühjahr und ziehen im Herbst nach Süden.
+Der Zahnarzt schnitt dem Kunden die Haare, und der Friseur zog ihm einen Backenzahn. | Es ist umgekehrt: Der Friseur schneidet Haare, der Zahnarzt zieht Zähne.
+
+[mitmachgeschichten] Mitmachgeschichten
+Die Eisenbahnfahrt. Wir kaufen eine Fahrkarte (die Hand ausstrecken) und steigen ein (zwei Schritte stampfen). Der Schaffner pfeift (pfeifen oder pusten), der Zug fährt los (mit den Armen Räder drehen, erst langsam, dann schneller). Wir schauen aus dem Fenster (die Hand über die Augen) und winken den Kühen (winken). Es geht in einen Tunnel (die Augen zuhalten) und wieder heraus (Augen auf). Der Zug bremst (langsamer drehen) und hält (beide Hände auf die Knie). Alle aussteigen (zwei Schritte stampfen)! | Fahrkarte: Hand ausstrecken. Einsteigen und aussteigen: stampfen. Pfiff: pfeifen. Fahren: Arme wie Räder drehen. Fenster: Hand über die Augen. Kühe: winken. Tunnel: Augen zuhalten. Halt: Hände auf die Knie.
+Der Wochenmarkt. Wir nehmen den Korb (einen Arm anwinkeln) und gehen los (auf der Stelle gehen). Am Obststand pflücken wir uns Äpfel aus der Kiste (greifen und in den Korb legen). Die Marktfrau wiegt (beide Hände wie Waagschalen auf und ab). Wir bezahlen (Münzen in die Hand zählen). Am Blumenstand riechen wir an den Rosen (tief einatmen). Der Korb wird schwer (die Schulter sinken lassen). Zu Hause stellen wir ihn ab (Arme ausschütteln) und setzen Kaffee auf (eine Kurbel drehen). | Korb: Arm anwinkeln. Gehen: auf der Stelle gehen. Äpfel: greifen. Wiegen: Hände auf und ab. Bezahlen: Münzen zählen. Rosen: tief einatmen. Abstellen: Arme ausschütteln. Kaffee mahlen: kurbeln.
+Der Schneetag. Es schneit (die Finger von oben nach unten rieseln lassen). Wir ziehen die Mütze auf (über den Kopf streichen) und die Handschuhe an (Finger einzeln streichen). Draußen ist es kalt (die Arme reiben). Wir rollen eine große Kugel (mit beiden Armen rollen) und noch eine kleine (kleiner rollen). Der Schneemann bekommt eine Möhre als Nase (auf die Nase tippen). Dann eine Schneeballschlacht (werfen)! Zum Schluss klopfen wir den Schnee ab (Arme und Beine abklopfen) und trinken heißen Kakao (pusten und schlürfen). | Schnee: Finger rieseln. Mütze: über den Kopf streichen. Kalt: Arme reiben. Kugel: rollen. Nase: antippen. Schneeball: werfen. Abklopfen: Arme und Beine klopfen. Kakao: pusten.
+
+[gespraechskarten] Gesprächskarten
+Was war heute Morgen Ihr erster Gedanke?
+Welche Kleinigkeit macht Ihnen den Tag schöner?
+Was können Sie besser als die meisten?
+Wem würden Sie gern einmal Danke sagen?
+Welches Wetter macht Ihnen gute Laune?
+Was würden Sie gern noch einmal riechen, hören oder schmecken?
+Welcher Mensch bringt Sie zum Lachen?
+Was war das beste Geschenk, das Sie je bekommen haben?
+Was war das beste Geschenk, das Sie je gemacht haben?
+Womit kann man Ihnen eine Freude machen?
+Welchen Ort würden Sie einem Fremden hier in der Gegend zeigen?
+Was ist Ihr Lieblingswort?
+Bei welcher Musik können Sie nicht stillsitzen?
+Was haben Sie immer in der Tasche?
+
+[erinnerung] Erinnerungskarten
+Wie sah euer Küchentisch aus, und wer saß wo?
+Welches Lied habt ihr auf Ausflügen gesungen?
+Was hast du dir vom ersten Taschengeld gekauft?
+Wie hieß der Laden, in dem ihr eingekauft habt?
+Womit habt ihr im Winter geheizt?
+Wer kam bei euch sonntags zu Besuch?
+Welches Fahrrad hattest du, und wer hat dir das Fahren beigebracht?
+Was hing bei euch über dem Sofa?
+Welche Süßigkeit gab es beim Kaufmann aus dem großen Glas?
+Wie hat es am Waschtag im Haus gerochen?
+Welches Spiel habt ihr abends in der Familie gespielt?
+Wie war das, wenn der Kohlenmann oder der Milchmann kam?
+
+[satzanfaenge] Satzanfänge
+Wenn ich an meine Mutter denke, sehe ich …
+In unserer Küche roch es immer nach …
+Mein Lieblingsplatz als Kind war …
+Ich habe nie verstanden, warum …
+Früher dachte ich, alte Leute …
+Ein Sonntag ist für mich schön, wenn …
+Am meisten gelacht habe ich, als …
+Was ich immer einmal sagen wollte: …
+Das Beste am heutigen Tag ist …
+
+[waswaerewenn] Was wäre, wenn …?
+Was wäre, wenn Sie eine Woche lang in Ihrem Kinderzimmer wohnen dürften?
+Was wäre, wenn es jeden Tag Sonntag wäre?
+Was wäre, wenn Sie einen Laden aufmachen würden? Was gäbe es dort?
+Was wäre, wenn Sie ein Jahr lang irgendwo anders leben könnten?
+Was wäre, wenn Blumen sprechen könnten?
+Was wäre, wenn Sie die Zeit einmal anhalten könnten?
+
+[waswaerewenn-kinder] Was wäre, wenn …? (Kinder)
+Was wäre, wenn es Schokolade regnen würde?
+Was wäre, wenn dein Kuscheltier lebendig würde?
+Was wäre, wenn du so klein wie eine Maus wärst?
+Was wäre, wenn du einen Tag lang bestimmen dürftest?
+Was wäre, wenn Tiere in die Schule gingen?
+Was wäre, wenn du auf dem Mond wohnen würdest?
+
+[entwederoder] Entweder oder
+Bratkartoffeln oder Klöße?
+Sessel oder Sofa?
+Brief oder Anruf?
+Zug oder Auto?
+Karten spielen oder Kreuzworträtsel?
+Früh aufstehen oder lange schlafen?
+Stadt oder Dorf?
+
+[alltag] Was tun, wenn …?
+Was tun, wenn überraschend Besuch kommt und nichts im Haus ist? | Kaffee kochen, Kekse oder Brot auf den Tisch, schnell einen Pfannkuchen backen
+Was tun, wenn ein Knopf abgeht und man unterwegs ist? | Sicherheitsnadel nehmen, Jacke offen lassen, zu Hause annähen
+Was tun, wenn es bei einem Ausflug zu regnen beginnt? | Unterstellen, einkehren, den Schirm aufspannen, das Beste daraus machen
+
+[geschichtenanfaenge] Geschichtenanfänge
+In der Nacht vor dem Dorffest verschwand die große Trommel der Blaskapelle.
+Als der Bäcker am Morgen den Ofen öffnete, lag darin ein Brot, das er nicht gebacken hatte.
+Auf dem Flohmarkt entdeckte Herr Kramer eine Taschenuhr, die rückwärts lief.
+Die alte Kuckucksuhr schwieg seit Jahren, bis sie an einem Dienstag plötzlich dreizehnmal rief.
+Im Zug setzte sich eine Dame mit einem Vogelkäfig neben mich und sagte: „Sie müssen mir helfen.“
+Am Tag, als der Zirkus ins Dorf kam, fehlte am Abend ein Elefant.
+Tante Hedwig hatte nie über ihre Reise nach Italien gesprochen, bis die Postkarte kam.
+Der Schlüssel passte in kein Schloss im ganzen Haus, und doch hing er seit jeher am Brett.
+
+[sitzgymnastik] Sitzgymnastik
+Mit den Fingern auf den Oberschenkeln Klavier spielen, von links nach rechts
+Die Hände falten und die Arme weit nach vorn strecken
+Die Füße abwechselnd auf die Fersen und auf die Zehen stellen
+Einen großen Kreis mit beiden Armen in die Luft malen
+Die Knie abwechselnd anheben, wie beim Marschieren
+Die Arme zur Seite strecken und wie ein Vogel langsam auf und ab bewegen
+Mit einer Hand zur Decke greifen und Äpfel pflücken, dann mit der anderen
+Den Oberkörper langsam nach rechts und nach links drehen und über die Schulter schauen
+Die Hände zu Fäusten ballen und wieder weit öffnen
+Tief einatmen und die Schultern heben, ausatmen und fallen lassen
+
+[fingeruebungen] Fingerübungen
+Mit jedem Finger einzeln auf den Tisch klopfen, vom Daumen zum kleinen Finger #leicht
+Die Fingerspitzen beider Hände aneinanderlegen und fest drücken #leicht
+Die Daumen umeinander kreisen lassen, erst vorwärts, dann rückwärts #leicht
+Eine Hand macht eine Faust, die andere liegt flach, dann wechseln
+Mit dem Daumen jedem Finger der Hand einmal zunicken
+Rechts den Daumen zeigen, links den kleinen Finger, dann gleichzeitig wechseln #schwer
+
+[bewegung-kinder] Bewegungskarten
+Hüpfe wie ein Frosch von einer Wand zur anderen
+Stampfe wie ein Elefant und schwinge den Rüssel
+Schleiche so leise wie eine Katze
+Flattere wie ein Schmetterling durch den Raum
+Steh auf einem Bein wie ein Storch und zähle bis fünf
+Roll dich ein wie ein Igel und streck dich wieder aus
+Laufe rückwärts bis zur Tür
+Dreh dich dreimal im Kreis und bleib stehen wie ein Baum
+Klatsche über dem Kopf und dann unter einem Knie
+Mach dich so groß wie ein Riese und so klein wie ein Zwerg
+
+[ballrunde] Ballrunde
+Wer den Ball hat, nennt etwas, das im Kühlschrank liegt.
+Wer den Ball hat, nennt einen Vornamen mit dem nächsten Buchstaben im Alphabet.
+Wer den Ball hat, nennt etwas Rotes.
+Wer den Ball hat, sagt, was er heute gefrühstückt hat.
+Wer den Ball hat, sagt dem Nächsten etwas Nettes.
+
+[pantomime] Pantomime
+Kartoffeln schälen
+Einen Brief schreiben und zukleben
+Kaffee mahlen
+Teppich klopfen
+Einen Faden einfädeln
+Sense dengeln und mähen
+Schuhe binden
+Einen Hut aufsetzen und grüßen
+Geige spielen
+
+[pantomime-kinder] Pantomime für Kinder
+Eis schlecken
+Einen Ball werfen
+Seil springen
+Eine Katze streicheln
+Roller fahren
+Einen Schneemann bauen
+Kuchen essen
+
+[teekessel] Teekesselchen
+Mit mir sperrt man die Tür ab. Ich bin ein Zeichen in den Noten. | Schlüssel
+Auf mir wächst das Getreide. In mir spielt die Fußballmannschaft. | Feld
+Ich bin ein Möbelstück im Flur. Ich bin die Kleidung, die man ablegt. | Garderobe
+Ich bin ein Vogel am See. Ich hebe schwere Lasten auf der Baustelle. | Kran, Kranich
+Ich bin ein Geldstück früherer Zeit. Ich bin eine Krone auf dem Zahn. | Krone
+Ich hänge im Stall am Pferd. Ich stehe auf dem Tisch mit Tassen und Tellern. | Geschirr
+Mit mir schlägt man Sahne. Mit mir fegt man die Stube. | Besen
+Ich fließe aus dem Hahn. Ich fließe durch die Leitung und mache Licht. | Strom
+Ich wachse im Mund. Ich sitze am Rad der Uhr. | Zahn
+Ich bin ein Spielstein beim Würfeln. Ich bin eine Person im Roman. | Figur
+Ich trage Wasser über das Tal. Ich verbinde zwei Zähne. | Brücke
+Ich gehe am Himmel auf. Ich bin ein Gebäck mit Zimt. | Stern
+Mich trägt die Braut am Finger. Ich bin der Platz, auf dem Boxer kämpfen. | Ring
+Ich bin der Sitz beim Reiten. Ich bin ein Einschnitt zwischen zwei Bergen. | Sattel

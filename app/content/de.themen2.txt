@@ -131,7 +131,6 @@ Was bedeutete „anschreiben lassen“?
 Wer kam mit Waren an die Haustür?
 Wurden Sie als Kind zum Einkaufen geschickt? Was sollten Sie holen? #bio
 Was bekamen Sie beim Kaufmann zugesteckt? #bio
-Haben Sie Rabattmarken geklebt? #bio
 Wann waren Sie zum ersten Mal in einem Selbstbedienungsladen? #bio
 Wir wiegen ab und zählen altes Geld. | Eine Küchenwaage, Tüten, alte Münzen, ein Einkaufsnetz #sinne
 Wir spielen Kaufladen: Eine verkauft, die anderen kaufen ein und rechnen. #aktiv
@@ -212,7 +211,6 @@ Was verdiente man, und was konnte man davon kaufen?
 Welche Berufe waren für Frauen üblich, welche für Männer?
 Was gehört zu einem guten Chef?
 Was macht man am Feierabend?
-Was haben Sie von Ihrem ersten Lohn gekauft? #bio
 Was haben Sie an Ihrer Arbeit geliebt? #bio
 Wir zeigen eine typische Handbewegung aus dem Beruf, die anderen raten. | Gegenstände aus Berufen: Maßband, Kelle, Stempel, Stethoskop #sinne
 Wir sammeln Berufe von A bis Z. #aktiv
@@ -257,7 +255,6 @@ Wer mogelt beim Spielen?
 Mit wem haben Sie abends gespielt? #bio
 Hatten Sie eine Skatrunde oder ein Rommékränzchen? #bio
 Welches Spiel haben Sie Ihren Kindern beigebracht? #bio
-Haben Sie einmal etwas gewonnen? #bio
 Wir mischen Karten und würfeln. | Ein Kartenspiel, Würfel, Spielfiguren, ein Mühlebrett #sinne
 Wir würfeln reihum. Wer eine Sechs hat, nennt ein Spiel. #aktiv
 Warum tut Spielen in jedem Alter gut? #schluss
@@ -286,7 +283,6 @@ Welche Kosenamen gibt es?
 Was hält eine Liebe jung?
 Welche berühmten Liebespaare kennen Sie?
 Was war das Schönste, das jemand aus Liebe für Sie getan hat? #bio
-Welches Lied war „Ihr“ Lied? #bio
 Wir riechen an einer Rose und betrachten alte Liebespostkarten. | Eine Rose, Parfüm oder Kölnisch Wasser, alte Postkarten #sinne
 Wir ergänzen Zwillinge: Romeo und …, Hänsel und … #aktiv
 Was ist das Wichtigste in der Liebe? #schluss
@@ -348,7 +344,6 @@ Welche Sendungen liefen im Radio?
 Welche Fernsehsendung hat die ganze Familie gesehen?
 Welche Schauspielerinnen und Schauspieler kennen Sie von früher?
 Was war ein Straßenfeger?
-Wann waren Sie zum ersten Mal im Kino? #bio
 Mit wem sind Sie ins Kino gegangen? #bio
 Welche Sendung durften Sie als Kind nicht sehen? #bio
 Wir betrachten Bilder von Filmstars. | Alte Filmprogramme, Starpostkarten, Illustrierte #sinne
@@ -364,7 +359,6 @@ Was gehört in einen Koffer?
 Was nahm man als Proviant mit?
 Was schrieb man auf eine Postkarte?
 Was brachte man als Andenken mit?
-Wann haben Sie zum ersten Mal das Meer oder die Berge gesehen? #bio
 Was ist Ihnen unterwegs Lustiges passiert? #bio
 Wir betrachten Postkarten und Landkarten. | Alte Postkarten, eine Landkarte, ein Koffer zum Packen #sinne
 Wir packen einen Koffer: „Ich packe meinen Koffer und nehme mit …“ #aktiv
@@ -477,8 +471,6 @@ Welche Kräuter und Tees helfen wobei?
 Wann kam der Doktor ins Haus?
 Welche Ratschläge der Großmutter kennen Sie?
 Womit hat Ihre Mutter Sie gepflegt, wenn Sie krank waren? #bio
-Welche Kinderkrankheiten hatten Sie? #bio
-Mussten Sie Lebertran nehmen? #bio
 Was hat Ihnen immer geholfen? #bio
 Wir riechen an Tees und Salben. | Kamille, Pfefferminz, Salbei, Fenchel, eine Dose Hautcreme, Franzbranntwein #sinne
 Wir klopfen uns von oben bis unten ab und atmen tief durch. #aktiv
@@ -494,7 +486,6 @@ Wer verwaltete in der Familie das Geld?
 Welche Sprichwörter über Geld kennen Sie?
 Was kann man mit Geld nicht kaufen?
 Bekamen Sie Taschengeld? #bio
-Worauf haben Sie lange gespart? #bio
 Wie haben Sie die Umstellung des Geldes erlebt? #bio
 Wir fühlen und zählen alte Münzen. | Alte Münzen und Scheine, eine Spardose, ein Portemonnaie #sinne
 Wir rechnen: Was kosten drei Brötchen zu je zehn Pfennig und ein Liter Milch für fünfzig? #aktiv
@@ -511,7 +502,6 @@ Wer sammelte Briefmarken?
 Von wem haben Sie die schönsten Briefe bekommen? #bio
 Haben Sie Liebesbriefe geschrieben oder aufgehoben? #bio
 Hatten Sie eine Brieffreundin oder einen Brieffreund? #bio
-Wann hatten Sie Ihr erstes Telefon? #bio
 Wir betrachten alte Briefe, Marken und Postkarten. | Alte Postkarten, Briefmarken, ein Füller, Briefpapier #sinne
 Wir schreiben gemeinsam eine Postkarte: Jede und jeder sagt einen Satz. #aktiv
 Wem würden Sie heute gern schreiben? #schluss
@@ -540,7 +530,6 @@ Was tun Freunde füreinander?
 Was kann eine Freundschaft zerstören, und wie versöhnt man sich?
 Welche Sprichwörter über Freundschaft kennen Sie?
 Wer war die Freundin oder der Freund Ihrer Kindheit? #bio
-Welche Freundschaft hat am längsten gehalten? #bio
 Wer hat Ihnen in der Not geholfen? #bio
 Mit welchen Nachbarn haben Sie gern über den Zaun geredet? #bio
 Wir reichen uns die Hände im Kreis. | Fotos von Freunden, ein Poesiealbum #sinne
