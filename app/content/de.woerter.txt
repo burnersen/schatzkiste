@@ -1,0 +1,797 @@
+# Schatzkiste – Wortlisten: Dinge und Natur (für Geschichten, Merklisten, Buchstabensalat, Wortkette), Symbole, Koffer, Wer und Wo, Preise
+
+[symbole] Symbole für Merkspiele und Suchbilder
+🍎 | Apfel
+🍌 | Banane
+🍒 | Kirschen
+🍓 | Erdbeere
+🍋 | Zitrone
+🍇 | Trauben
+🍐 | Birne
+🥕 | Möhre
+🍅 | Tomate
+🥔 | Kartoffel
+🧀 | Käse
+🍞 | Brot
+🥚 | Ei
+🍰 | Torte
+☕ | Kaffee
+🚗 | Auto
+🚲 | Fahrrad
+🚂 | Lokomotive
+✈️ | Flugzeug
+⛵ | Segelboot
+🏠 | Haus
+⛪ | Kirche
+🌳 | Baum
+🌲 | Tanne
+🌷 | Tulpe
+🌹 | Rose
+🌻 | Sonnenblume
+🍄 | Pilz
+☀️ | Sonne
+🌙 | Mond
+⭐ | Stern
+☁️ | Wolke
+🌈 | Regenbogen
+☂️ | Schirm
+❄️ | Schneeflocke
+🔥 | Feuer
+🐶 | Hund
+🐱 | Katze
+🐭 | Maus
+🐰 | Hase
+🐴 | Pferd
+🐮 | Kuh
+🐷 | Schwein
+🐔 | Huhn
+🦆 | Ente
+🐟 | Fisch
+🐝 | Biene
+🦋 | Schmetterling
+🐌 | Schnecke
+🐘 | Elefant
+⚽ | Ball
+🎈 | Luftballon
+🎁 | Geschenk
+🔑 | Schlüssel
+🕯️ | Kerze
+👓 | Brille
+🎩 | Hut
+👞 | Schuh
+🧦 | Socken
+🧤 | Handschuhe
+👑 | Krone
+💍 | Ring
+⏰ | Wecker
+📖 | Buch
+✂️ | Schere
+🔨 | Hammer
+🪑 | Stuhl
+🛏️ | Bett
+🔔 | Glocke
+🎻 | Geige
+🥁 | Trommel
+🎺 | Trompete
+📻 | Radio
+☎️ | Telefon
+✉️ | Brief
+💡 | Glühbirne
+🧹 | Besen
+🪣 | Eimer
+🧺 | Korb
+🍴 | Besteck
+
+[woerter-dinge] Dinge
+Apfel #leicht
+Ball #leicht
+Bank
+Besen #leicht
+Bett #leicht
+Bild
+Brief
+Brille #leicht
+Brot #leicht
+Brunnen
+Buch #leicht
+Bürste
+Decke
+Dose
+Eimer #leicht
+Fahne
+Fahrrad
+Fass
+Fenster
+Flasche #leicht
+Gabel #leicht
+Geige
+Glas #leicht
+Glocke #leicht
+Hammer #leicht
+Handtuch
+Haus #leicht
+Hemd #leicht
+Hose #leicht
+Hut #leicht
+Jacke
+Kamm #leicht
+Kanne #leicht
+Karte
+Kerze #leicht
+Kette
+Kissen
+Kiste #leicht
+Kleid #leicht
+Knopf #leicht
+Koffer
+Korb #leicht
+Krone
+Krug
+Kuchen #leicht
+Lampe #leicht
+Leiter
+Löffel #leicht
+Mantel
+Messer #leicht
+Mütze
+Nadel #leicht
+Nagel
+Ofen #leicht
+Pfanne
+Pfeife
+Pinsel
+Puppe #leicht
+Rad #leicht
+Radio
+Ring #leicht
+Rucksack
+Säge
+Schal #leicht
+Schaukel
+Schere #leicht
+Schirm #leicht
+Schlitten
+Schloss
+Schlüssel
+Schrank
+Schuh #leicht
+Schüssel
+Seife #leicht
+Seil #leicht
+Sessel
+Sieb
+Sofa #leicht
+Spiegel
+Stiefel
+Stuhl #leicht
+Tasche #leicht
+Tasse #leicht
+Teller #leicht
+Teppich
+Tisch #leicht
+Topf #leicht
+Treppe
+Trommel
+Truhe
+Tür #leicht
+Uhr #leicht
+Vase #leicht
+Wagen #leicht
+Wecker
+Zange
+Zaun #leicht
+Zeitung
+Zelt #leicht
+Zucker
+Bügeleisen #schwer
+Blumentopf #schwer
+Bratpfanne #schwer
+Briefkasten #schwer
+Einkaufsnetz #schwer
+Fingerhut #schwer
+Gartenschlauch #schwer
+Gießkanne #schwer
+Kaffeemühle #schwer
+Kinderwagen #schwer
+Kleiderbügel #schwer
+Kochlöffel #schwer
+Nähmaschine #schwer
+Regenschirm #schwer
+Schaukelstuhl #schwer
+Schneebesen #schwer
+Schubkarre #schwer
+Taschenlampe #schwer
+Taschentuch #schwer
+Taschenuhr #schwer
+Wäscheklammer #schwer
+Waschbrett #schwer
+Wollknäuel #schwer
+Zahnbürste #schwer
+Kuckucksuhr #schwer
+Plattenspieler #schwer
+Schreibmaschine #schwer
+Federbett #schwer
+Petroleumlampe #schwer
+Kohlenschaufel #schwer
+Akkordeon #schwer
+Anker
+Angel
+Kompass
+Laterne
+Fernglas
+Würfel
+Kreisel
+Drachen
+Murmel
+Roller
+Trompete
+Flöte
+Gitarre
+Klavier
+Postkarte
+Briefmarke
+Fotoalbum
+Tagebuch
+Kalender
+Sparbuch
+Geldbörse
+Fahrkarte
+Kochbuch
+Rezept
+Marmelade
+Honig
+Butter
+Käse
+Wurst
+Suppe
+Braten
+Pudding
+Torte
+Brezel
+Bonbon
+Schokolade
+Kaffee
+Tee
+Milch
+Saft
+Wein
+Bier
+
+[woerter-natur] Natur und Leben
+Sonne #leicht
+Mond #leicht
+Stern #leicht
+Wolke #leicht
+Regen #leicht
+Schnee #leicht
+Wind #leicht
+Nebel
+Blitz
+Donner
+Regenbogen #schwer
+Berg #leicht
+Tal #leicht
+Wald #leicht
+Wiese #leicht
+Feld #leicht
+Fluss
+Bach #leicht
+See #leicht
+Meer #leicht
+Insel
+Strand
+Hügel
+Höhle
+Quelle
+Garten #leicht
+Baum #leicht
+Blume #leicht
+Rose #leicht
+Tulpe
+Nelke
+Veilchen
+Flieder
+Efeu
+Moos #leicht
+Farn
+Pilz #leicht
+Eiche
+Birke
+Tanne #leicht
+Linde
+Weide
+Kastanie #schwer
+Haselnuss #schwer
+Brombeere #schwer
+Löwenzahn #schwer
+Gänseblümchen #schwer
+Schneeglöckchen #schwer
+Sonnenblume #schwer
+Kirsche
+Birne #leicht
+Pflaume
+Erdbeere
+Kartoffel
+Möhre
+Zwiebel
+Gurke
+Kürbis
+Kohl #leicht
+Hund #leicht
+Katze #leicht
+Maus #leicht
+Pferd #leicht
+Kuh #leicht
+Schaf #leicht
+Ziege
+Schwein
+Huhn #leicht
+Hahn #leicht
+Gans #leicht
+Ente #leicht
+Esel #leicht
+Hase #leicht
+Igel #leicht
+Fuchs
+Reh #leicht
+Hirsch
+Dachs
+Eule #leicht
+Storch
+Schwalbe
+Amsel
+Spatz
+Kuckuck
+Taube
+Adler
+Biene
+Hummel
+Ameise
+Käfer
+Spinne
+Frosch
+Schnecke
+Forelle
+Hecht
+Eichhörnchen #schwer
+Schmetterling #schwer
+Marienkäfer #schwer
+Maulwurf #schwer
+Fledermaus #schwer
+Nachtigall #schwer
+Regenwurm #schwer
+Bäcker
+Bauer
+Schmied
+Müller
+Schneider
+Schuster
+Lehrer
+Pfarrer
+Förster
+Jäger
+Fischer
+Gärtner
+Matrose
+Briefträger #schwer
+Schornsteinfeger #schwer
+Großmutter #schwer
+Nachbarin #schwer
+Hochzeit
+Taufe
+Jahrmarkt
+Erntefest
+Sonntag
+Feierabend #schwer
+Frühling
+Sommer
+Herbst
+Winter
+Morgen
+Mittag
+Abend
+Nacht #leicht
+Heimat
+Reise
+Ausflug
+Picknick
+Wanderung
+Schule
+Kirche
+Bahnhof
+Marktplatz #schwer
+Rathaus
+Mühle
+Scheune
+Brücke
+Turm #leicht
+Dorf #leicht
+Stadt #leicht
+Straße
+Gasthaus
+
+[koffer] Dinge für den Koffer
+eine Zahnbürste
+ein Handtuch
+einen Regenschirm
+ein Paar Socken
+einen Schlafanzug
+einen Sonnenhut
+eine Badehose
+ein Buch
+eine Brille
+einen Kamm
+ein Stück Seife
+ein Paar Hausschuhe
+eine Strickjacke
+ein Kopfkissen
+einen Wecker
+eine Taschenlampe
+eine Landkarte
+einen Fotoapparat
+ein Fernglas
+eine Thermoskanne
+ein Butterbrot
+eine Tafel Schokolade
+einen Apfel
+eine Tüte Bonbons
+ein Kartenspiel
+ein Strickzeug
+einen Wanderstock
+ein Paar Gummistiefel
+eine Sonnenbrille
+ein Taschenmesser
+eine Decke
+einen Schal
+ein Paar Handschuhe
+eine Mütze
+ein Abendkleid
+eine Krawatte
+ein Paar Tanzschuhe
+ein Nachthemd
+einen Bademantel
+eine Flasche Parfüm
+einen Rasierpinsel
+einen Handspiegel
+eine Nagelschere
+ein Päckchen Pflaster
+eine Wärmflasche
+ein Kreuzworträtsel
+einen Bleistift
+ein Notizbuch
+eine Postkarte
+ein Portemonnaie
+einen Reisepass
+eine Fahrkarte
+einen Haustürschlüssel
+ein Foto von der Familie
+einen Teddybären
+eine Mundharmonika
+ein Gesangbuch
+eine Dose Kekse
+ein Glas Marmelade
+eine Wurst
+ein Stück Käse
+eine Flasche Saft
+eine Angel
+einen Ball
+einen Drachen
+ein Schlauchboot
+eine Luftmatratze
+ein Zelt
+einen Kochtopf
+ein Feuerzeug
+eine Kerze
+ein Seil
+einen Kompass
+eine Trillerpfeife
+ein Vogelbuch
+eine Lupe
+einen Malkasten
+ein Kissen für den Rücken
+einen Klappstuhl
+einen Strohhut
+
+[wer] Wer? (für die 3 Wörter Geschichte)
+der Briefträger
+die Bäckersfrau
+ein Schornsteinfeger
+die Nachbarin
+der Dorfpolizist
+eine junge Lehrerin
+der alte Förster
+die Großmutter
+ein Wandergeselle
+der Pfarrer
+die Marktfrau
+ein Zirkusdirektor
+der Kapitän
+eine Schneiderin
+der Bürgermeister
+die Kaffeehausmusikerin
+ein Schäfer
+der Milchmann
+die Tanzlehrerin
+ein Fotograf
+der Bahnhofsvorsteher
+eine Opernsängerin
+der Schuster
+die Hebamme
+ein Leuchtturmwärter
+der Gärtner
+die Köchin
+ein Handlungsreisender
+der Nachtwächter
+eine Braut
+der Bräutigam
+die Zwillinge
+ein Dackel
+die Katze der Nachbarn
+ein entlaufener Papagei
+der Hahn vom Bauernhof
+ein Pferd ohne Reiter
+die ganze Schulklasse
+der Kegelclub
+ein Urlauber aus der Stadt
+die Feuerwehrkapelle
+ein Schlafwandler
+der Lottogewinner
+eine Detektivin
+der Zauberkünstler
+die Tante aus Amerika
+ein Seemann auf Landgang
+der Frisör
+die Wirtin
+ein Liebespaar
+
+[wo] Wo? (für die 3 Wörter Geschichte)
+auf dem Marktplatz
+im Tanzsaal
+am Bahnhof
+auf dem Dachboden
+im Schrebergarten
+in der Dorfkirche
+auf dem Jahrmarkt
+im Kino
+in der Waschküche
+auf dem Bauernhof
+im Kaufhaus
+am Strand
+auf dem Schiff
+im Zug
+in der Berghütte
+im Wald
+am See
+im Wirtshaus
+in der Backstube
+auf dem Friedhof
+im Schloss
+auf dem Fußballplatz
+in der Schule
+im Wartezimmer
+auf der Post
+im Schwimmbad
+auf dem Heuboden
+im Keller
+im Treppenhaus
+auf dem Balkon
+in der Küche
+im Café
+auf der Parkbank
+im Zirkuszelt
+auf dem Campingplatz
+an der Bushaltestelle
+im Theater
+im Zoo
+auf dem Leuchtturm
+in der Gärtnerei
+auf dem Weihnachtsmarkt
+im Frisörsalon
+in der Werkstatt
+auf dem Feld
+an der Tankstelle
+im Hotel
+auf der Hochzeit
+beim Klassentreffen
+auf der Alm
+im Hafen
+
+[wer-kinder] Wer? (für Kinder)
+Ein freches Eichhörnchen
+Eine müde Eule
+Ein kleiner Roboter
+Eine Piratin
+Ein Ritter ohne Pferd
+Eine Maus mit Mütze
+Ein schüchterner Riese
+Eine Hexe, die nicht zaubern kann
+Ein Astronaut
+Eine singende Giraffe
+Ein Dino
+Eine Feuerwehrfrau
+Ein Bäcker
+Eine Meerjungfrau
+Ein Zwerg
+Ein Pinguin
+Eine Ballerina
+Ein Clown
+Ein Detektiv
+Eine Schildkröte
+
+[wo-kinder] Wo? (für Kinder)
+auf dem Spielplatz
+im Kindergarten
+im Zirkus
+auf einem Piratenschiff
+im Zoo
+in einer Höhle
+auf dem Bauernhof
+im Baumhaus
+in der Schule
+auf einer einsamen Insel
+im Schwimmbad
+auf dem Jahrmarkt
+im Schloss
+auf einer Wolke
+im Dschungel
+im Zug
+unter dem Bett
+im Schnee
+am Strand
+in der Bäckerei
+
+[preise] Waren mit Preisen (für „Einkaufen“)
+ein Brot | 3,20
+sechs Brötchen | 2,40
+ein Stück Butter | 2,30
+ein Liter Milch | 1,20
+zehn Eier | 2,90
+ein Pfund Kaffee | 6,50
+ein Päckchen Tee | 2,60
+ein Kilo Äpfel | 2,80
+ein Kilo Kartoffeln | 1,90
+ein Bund Möhren | 1,50
+ein Kopfsalat | 1,40
+eine Gurke | 0,90
+ein Pfund Tomaten | 2,20
+ein Kilo Zucker | 1,30
+ein Kilo Mehl | 1,10
+ein Glas Marmelade | 2,70
+ein Glas Honig | 5,50
+ein Stück Käse | 3,60
+ein Ring Fleischwurst | 3,40
+ein Pfund Hackfleisch | 4,80
+ein Hähnchen | 6,90
+ein Stück Kuchen | 2,50
+eine Tafel Schokolade | 1,60
+eine Tüte Bonbons | 1,80
+eine Flasche Saft | 2,10
+ein Kasten Wasser | 5,40
+eine Flasche Wein | 6,80
+ein Blumenstrauß | 7,50
+eine Zeitung | 2,40
+eine Illustrierte | 3,80
+eine Briefmarke | 1,00
+eine Postkarte | 1,20
+ein Stück Seife | 1,70
+eine Tube Zahnpasta | 2,30
+ein Päckchen Taschentücher | 0,80
+eine Packung Waschpulver | 5,90
+eine Kerze | 2,00
+ein Knäuel Wolle | 4,20
+eine Rolle Garn | 1,90
+ein Paar Socken | 5,00
+ein Bund Petersilie | 1,00
+ein Glas Gurken | 1,90
+eine Dose Erbsen | 1,40
+ein Becher Sahne | 1,10
+ein Becher Quark | 1,50
+ein Päckchen Nudeln | 1,60
+ein Pfund Reis | 1,80
+eine Flasche Öl | 3,90
+ein Stück Hefe | 0,30
+ein Päckchen Pudding | 0,70
+
+[pantomime] Begriffe für Pantomime
+Fenster putzen
+Wäsche aufhängen
+Kartoffeln schälen
+Teig kneten
+Kaffee mahlen
+Suppe kosten
+Strümpfe stopfen
+Einen Faden einfädeln
+Holz hacken
+Rasen mähen
+Blumen gießen
+Einen Brief schreiben
+Die Zeitung lesen
+Walzer tanzen
+Am Klavier spielen
+Geige spielen
+Einen Chor dirigieren
+Kegeln
+Angeln
+Schlittschuh laufen
+Einen Schneemann bauen
+Fahrrad fahren
+Auto fahren
+Im Zug aus dem Fenster winken
+Einen Koffer packen
+Ein Foto machen
+Sich die Schuhe binden
+Einen Hut aufsetzen
+Sich rasieren
+Die Haare kämmen
+Zähne putzen
+Sich schminken
+Eine Krawatte binden
+Ein Baby wiegen
+Einen Kinderwagen schieben
+Seil springen
+Einen Drachen steigen lassen
+Karten spielen
+Stricken
+Bügeln
+Staub wischen
+Den Tisch decken
+Eine Flasche öffnen
+Eine Kerze anzünden
+Den Ofen heizen
+Einen Nagel einschlagen
+Sägen
+Eine Wand streichen
+Einen Apfel pflücken
+Heu wenden
+Eine Kuh melken
+Ein Pferd reiten
+Hühner füttern
+Schwimmen
+Rudern
+Bergsteigen
+Marschieren
+Ein Geschenk auspacken
+Die Uhr aufziehen
+Telefonieren mit der Wählscheibe
+Schreibmaschine schreiben
+In der Kirche singen
+Einen Brief einwerfen
+Im Regen den Schirm aufspannen
+Auf dem Eis ausrutschen
+Einen schweren Eimer tragen
+Teppich klopfen
+Sekt einschenken und anstoßen
+Eine Torte anschneiden
+Pfannkuchen wenden
+
+[pantomime-kinder] Begriffe für Kinder
+Zähne putzen
+Schaukeln
+Rutschen
+Roller fahren
+Seifenblasen pusten
+Einen Ball fangen
+Ein Eis schlecken
+Einen Turm bauen
+Malen
+Schlafen
+Hüpfen wie ein Frosch
+Schleichen wie eine Katze
+Fliegen wie ein Vogel
+Stampfen wie ein Elefant
+Watscheln wie ein Pinguin
+Schwimmen wie ein Fisch
+Sich die Schuhe anziehen
+Einen Schneeball werfen
+Trommeln
+Winken
+Sich verstecken
+Ein Buch anschauen
+Kuchen backen
+Blumen pflücken
+Auf einem Bein stehen
+Einen Drachen steigen lassen
+Fahrrad fahren
+Eine Kerze auspusten
+Gähnen und sich strecken
+Im Regen in Pfützen springen

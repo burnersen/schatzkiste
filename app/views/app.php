@@ -15,7 +15,7 @@ $skContent = [];
 foreach (skContentLangs() as $l) $skContent[$l] = $skInline ? '' : skContentUrl($l);
 $skScripts = [];
 foreach (skUiLangs() as $l) if ($l !== 'de') $skScripts[] = 'i18n-' . $l . '.js';
-array_push($skScripts, 'core.js', 'store.js', 'content.js', 'look.js', 'ui.js', 'gen.js', 'views.js', 'tools.js', 'runde.js', 'edit.js', 'sync.js', 'modules.js', 'app.js');
+array_push($skScripts, 'core.js', 'store.js', 'content.js', 'look.js', 'ui.js', 'gen.js', 'tools.js', 'runde.js', 'edit.js', 'sync.js', 'modules.js', 'app.js');
 ?><!DOCTYPE html>
 <html lang="<?= skLang() ?>" data-v="<?= h(SK_VERSION) ?>" data-content="<?= h(json_encode($skContent, JSON_UNESCAPED_SLASHES)) ?>" data-langs="<?= h(json_encode(skUiLangs())) ?>"<?= $skInline ? ' data-offline="1"' : '' ?>>
 <head>

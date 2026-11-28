@@ -1,0 +1,517 @@
+# Schatzkiste – Sprichwörter, verdrehte Sprichwörter, Zwillingswörter, Vergleiche, Bauernregeln
+# Text | Lösung | Hinweis #schlagworte
+
+[sprichwoerter] Sprichwörter
+Der Krug geht so lange zum Brunnen, ... | bis er bricht
+Die Katze lässt ... | das Mausen nicht
+Ein gutes Gewissen ist ... | ein sanftes Ruhekissen
+Eine Hand wäscht ... | die andere #leicht
+Eine Schwalbe macht ... | noch keinen Sommer #leicht
+Ein Spatz in der Hand ist besser ... | als eine Taube auf dem Dach
+Wer die Wahl hat, ... | hat die Qual #leicht
+Aus den Augen, ... | aus dem Sinn #leicht
+Ausnahmen bestätigen ... | die Regel
+Bellende Hunde ... | beißen nicht
+Bescheidenheit ist ... | eine Zier
+Blut ist dicker ... | als Wasser
+Das Auge isst ... | mit
+Das Hemd ist mir näher ... | als der Rock
+Dem Glücklichen schlägt ... | keine Stunde
+Den Seinen gibt's der Herr ... | im Schlaf
+Der Appetit kommt ... | beim Essen #leicht
+Der Fisch stinkt ... | vom Kopf her
+Der Mensch denkt, ... | Gott lenkt
+Der Mensch lebt nicht ... | vom Brot allein
+Der Prophet gilt nichts ... | im eigenen Land
+Der Teufel steckt ... | im Detail
+Der Zweck heiligt ... | die Mittel
+Die Axt im Haus ... | erspart den Zimmermann
+Die Hoffnung stirbt ... | zuletzt
+Die Ratten verlassen ... | das sinkende Schiff
+Durch Schaden ... | wird man klug #leicht
+Ehrlich währt ... | am längsten #leicht
+Eigenlob ... | stinkt #leicht
+Ein Narr fragt mehr, ... | als zehn Weise beantworten können #schwer
+Einmal ist ... | keinmal
+Ein Unglück kommt selten ... | allein #leicht
+Ein voller Bauch ... | studiert nicht gern
+Es ist noch nicht aller Tage ... | Abend
+Früh übt sich, ... | was ein Meister werden will
+Geld allein macht ... | nicht glücklich #leicht
+Geld regiert ... | die Welt
+Gelegenheit macht ... | Diebe
+Gottes Mühlen mahlen langsam, ... | aber trefflich fein #schwer
+Glück und Glas, ... | wie leicht bricht das
+Hast du was, ... | bist du was
+Hilf dir selbst, ... | so hilft dir Gott
+Hinterher ist man immer ... | klüger
+Humor ist, ... | wenn man trotzdem lacht
+Im Wein liegt ... | die Wahrheit
+In der Not frisst der Teufel ... | Fliegen
+Je später der Abend, ... | desto schöner die Gäste
+Jeder ist seines Glückes ... | Schmied #leicht
+Jeder kehre ... | vor seiner eigenen Tür
+Jedes Ding hat ... | zwei Seiten
+Jung gefreit, ... | hat nie gereut
+Keine Antwort ist ... | auch eine Antwort
+Keine Regel ... | ohne Ausnahme
+Kinder und Narren ... | sagen die Wahrheit
+Kleine Geschenke erhalten ... | die Freundschaft
+Kommt Zeit, ... | kommt Rat #leicht
+Lachen ist ... | die beste Medizin #leicht
+Lehrjahre sind ... | keine Herrenjahre
+Liebe macht ... | blind #leicht
+Lieber ein Ende mit Schrecken ... | als ein Schrecken ohne Ende
+Mit Speck fängt man ... | Mäuse
+Morgen, morgen, nur nicht heute, ... | sagen alle faulen Leute
+Müßiggang ist ... | aller Laster Anfang
+Nach dem Essen sollst du ruhn ... | oder tausend Schritte tun
+Nachts sind alle Katzen ... | grau
+Neue Besen kehren gut, ... | aber die alten kennen die Ecken
+Nichts wird so heiß gegessen, ... | wie es gekocht wird
+Niemand kann ... | zwei Herren dienen
+Not kennt ... | kein Gebot
+Ohne Moos ... | nichts los
+Papier ist ... | geduldig
+Pech in der Liebe, ... | Glück im Spiel
+Quäle nie ein Tier zum Scherz, ... | denn es fühlt wie du den Schmerz
+Rache ist ... | süß
+Rast ich, ... | so rost ich
+Schlafende Hunde ... | soll man nicht wecken
+Schuster, bleib ... | bei deinem Leisten
+Sicher ist ... | sicher
+Stille Wasser sind ... | tief #leicht
+Trautes Heim, ... | Glück allein
+Träume sind ... | Schäume
+Übermut tut ... | selten gut
+Undank ist ... | der Welt Lohn
+Unverhofft kommt ... | oft
+Unrecht Gut ... | gedeihet nicht
+Vertrauen ist gut, ... | Kontrolle ist besser
+Viel Feind, ... | viel Ehr
+Viele Wege führen ... | nach Rom #leicht
+Vom Regen ... | in die Traufe
+Von nichts kommt ... | nichts #leicht
+Vorbeugen ist besser ... | als heilen
+Vorfreude ist ... | die schönste Freude #leicht
+Was der Bauer nicht kennt, ... | das frisst er nicht
+Was dich nicht umbringt, ... | macht dich stark
+Was man nicht im Kopf hat, ... | muss man in den Beinen haben
+Was sich liebt, ... | das neckt sich #leicht
+Wenn zwei sich streiten, ... | freut sich der Dritte #leicht
+Wer austeilt, ... | muss auch einstecken können
+Wer einmal lügt, dem glaubt man nicht, ... | und wenn er auch die Wahrheit spricht
+Wer gut schmiert, ... | der gut fährt
+Wer hoch steigt, ... | fällt tief
+Wer nicht arbeitet, ... | soll auch nicht essen
+Wer nichts wird, ... | wird Wirt
+Wer sich entschuldigt, ... | klagt sich an
+Wer schreibt, ... | der bleibt
+Wer viel fragt, ... | geht viel irr
+Wie der Herr, ... | so's Gescherr
+Wie der Vater, ... | so der Sohn #leicht
+Wie du mir, ... | so ich dir #leicht
+Wie gewonnen, ... | so zerronnen
+Wie man in den Wald hineinruft, ... | so schallt es heraus
+Wo gehobelt wird, ... | da fallen Späne
+Wo kein Kläger, ... | da kein Richter
+Wo Rauch ist, ... | da ist auch Feuer
+Zu viele Köche ... | verderben den Brei
+Alter schützt ... | vor Torheit nicht
+Alles Gute kommt ... | von oben
+Aller guten Dinge ... | sind drei #leicht
+Alles hat ein Ende, ... | nur die Wurst hat zwei #leicht
+Allzu viel ist ... | ungesund
+Am Abend wird der Faule ... | fleißig
+Arbeit schändet ... | nicht
+Auf einen groben Klotz gehört ... | ein grober Keil
+Auf Regen folgt ... | Sonnenschein #leicht
+Aufgeschoben ist ... | nicht aufgehoben
+Borgen bringt ... | Sorgen
+Das Glück ist ... | mit den Tüchtigen
+Das letzte Hemd hat ... | keine Taschen
+Der Lauscher an der Wand ... | hört seine eigene Schand
+Die Sonne bringt es ... | an den Tag
+Dummheit und Stolz ... | wachsen auf einem Holz
+Ein Mann, ... | ein Wort
+Einigkeit macht ... | stark
+Ende gut, ... | alles gut #leicht
+Erst die Arbeit, ... | dann das Vergnügen #leicht
+Es fällt kein Meister ... | vom Himmel
+Fünf sind geladen, zehn sind gekommen, ... | gieß Wasser zur Suppe, heiß alle willkommen #schwer
+Guter Rat ist ... | teuer
+Jedem Tierchen ... | sein Pläsierchen
+Jeder Topf findet ... | seinen Deckel #leicht
+Kleine Kinder, kleine Sorgen, ... | große Kinder, große Sorgen
+Lange Rede, ... | kurzer Sinn
+Man soll das Eisen schmieden, ... | solange es heiß ist
+Man soll den Tag nicht vor dem Abend ... | loben
+Man soll die Rechnung nicht ... | ohne den Wirt machen
+Mit Geduld und Spucke ... | fängt man eine Mucke
+Müßiggang ist aller Laster ... | Anfang
+Salz und Brot ... | macht Wangen rot
+Schönheit liegt ... | im Auge des Betrachters
+Sauer macht ... | lustig #leicht
+Selbst ist ... | der Mann
+Sport ist ... | Mord
+Wer den Schaden hat, ... | braucht für den Spott nicht zu sorgen
+Wer ernten will, ... | muss säen
+Wer lang hat, ... | lässt lang hängen
+Wer nicht kommt zur rechten Zeit, ... | der muss nehmen, was übrig bleibt
+Wer sich in Gefahr begibt, ... | kommt darin um
+Wo man singt, da lass dich ruhig nieder, ... | böse Menschen haben keine Lieder
+Zeit ist Geld, ... | aber Geld ist nicht alles #schwer
+
+[verdreht] Verdrehte Sprichwörter #schwer
+Morgenstund fällt selbst hinein | Morgenstund hat Gold im Mund. Wer andern eine Grube gräbt, fällt selbst hinein.
+Viele Köche lernt Hans nimmermehr | Viele Köche verderben den Brei. Was Hänschen nicht lernt, lernt Hans nimmermehr.
+Der Apfel fällt nicht vom Himmel | Der Apfel fällt nicht weit vom Stamm. Es ist noch kein Meister vom Himmel gefallen.
+Lügen haben Gold im Mund | Lügen haben kurze Beine. Morgenstund hat Gold im Mund.
+Hunde, die bellen, verderben den Brei | Hunde, die bellen, beißen nicht. Viele Köche verderben den Brei.
+Steter Tropfen macht den Meister | Steter Tropfen höhlt den Stein. Übung macht den Meister.
+Wer rastet, hat die Qual | Wer rastet, der rostet. Wer die Wahl hat, hat die Qual.
+Ohne Fleiß lacht am besten | Ohne Fleiß kein Preis. Wer zuletzt lacht, lacht am besten.
+Reden ist Silber, alles gut | Reden ist Silber, Schweigen ist Gold. Ende gut, alles gut.
+Kleider machen noch keinen Sommer | Kleider machen Leute. Eine Schwalbe macht noch keinen Sommer.
+Wer im Glashaus sitzt, den beißen die Hunde | Wer im Glashaus sitzt, soll nicht mit Steinen werfen. Den Letzten beißen die Hunde.
+Eile mit Gold im Mund | Eile mit Weile. Morgenstund hat Gold im Mund.
+Stille Wasser sind grau | Stille Wasser sind tief. Nachts sind alle Katzen grau.
+Wo ein Wille ist, da fallen Späne | Wo ein Wille ist, ist auch ein Weg. Wo gehobelt wird, da fallen Späne.
+Der frühe Vogel sagt B | Der frühe Vogel fängt den Wurm. Wer A sagt, muss auch B sagen.
+Einem geschenkten Gaul beißt man nicht | Einem geschenkten Gaul schaut man nicht ins Maul. Hunde, die bellen, beißen nicht.
+Scherben bringen Sorgen | Scherben bringen Glück. Borgen bringt Sorgen.
+Aller Anfang hält besser | Aller Anfang ist schwer. Doppelt genäht hält besser.
+Hochmut kommt in der Kürze | Hochmut kommt vor dem Fall. In der Kürze liegt die Würze.
+Not macht Leute | Not macht erfinderisch. Kleider machen Leute.
+Wer nicht wagt, der rostet | Wer nicht wagt, der nicht gewinnt. Wer rastet, der rostet.
+Probieren geht über die Mäuse | Probieren geht über Studieren. Mit Speck fängt man Mäuse.
+Wenn die Katze aus dem Haus ist, freut sich der Dritte | Wenn die Katze aus dem Haus ist, tanzen die Mäuse auf dem Tisch. Wenn zwei sich streiten, freut sich der Dritte.
+Alte Liebe höhlt den Stein | Alte Liebe rostet nicht. Steter Tropfen höhlt den Stein.
+Liebe geht durch die Hintertür | Liebe geht durch den Magen. (Die Hintertür gehört zu keinem Sprichwort, sie ist frei erfunden.)
+Der Klügere kehrt gut | Der Klügere gibt nach. Neue Besen kehren gut.
+Was lange währt, hat Gold im Mund | Was lange währt, wird endlich gut. Morgenstund hat Gold im Mund.
+Geteiltes Leid ist aller Laster Anfang | Geteiltes Leid ist halbes Leid. Müßiggang ist aller Laster Anfang.
+Wer Wind sät, der bleibt | Wer Wind sät, wird Sturm ernten. Wer schreibt, der bleibt.
+Unkraut macht auch Mist | Unkraut vergeht nicht. Kleinvieh macht auch Mist.
+Lachen ist die Mutter der Porzellankiste | Lachen ist die beste Medizin. Vorsicht ist die Mutter der Porzellankiste.
+Viele Hände führen nach Rom | Viele Hände machen bald ein Ende. Viele Wege führen nach Rom.
+Die Zeit heilt den Meister | Die Zeit heilt alle Wunden. Übung macht den Meister.
+Wer suchet, der fällt selbst hinein | Wer suchet, der findet. Wer andern eine Grube gräbt, fällt selbst hinein.
+Auf Regen folgt die Traufe | Auf Regen folgt Sonnenschein. Vom Regen in die Traufe.
+Eigener Herd stinkt | Eigener Herd ist Goldes wert. Eigenlob stinkt.
+Jeder Topf findet seinen Schmied | Jeder Topf findet seinen Deckel. Jeder ist seines Glückes Schmied.
+Sauer macht blind | Sauer macht lustig. Liebe macht blind.
+Der Appetit kommt zuletzt | Der Appetit kommt beim Essen. Die Hoffnung stirbt zuletzt.
+Ehrlich währt nicht weit vom Stamm | Ehrlich währt am längsten. Der Apfel fällt nicht weit vom Stamm.
+
+[zwillinge] Zwillingswörter
+Salz und ... | Pfeffer #leicht
+Messer und ... | Gabel #leicht
+Hänsel und ... | Gretel #leicht
+Max und ... | Moritz #leicht
+Pech und ... | Schwefel
+Kaffee und ... | Kuchen #leicht
+Sonne und ... | Mond #leicht
+Tag und ... | Nacht #leicht
+Himmel und ... | Hölle
+Katz und ... | Maus #leicht
+Hund und ... | Katze #leicht
+Mann und ... | Maus
+Haus und ... | Hof #leicht
+Kind und ... | Kegel
+Wind und ... | Wetter
+Blitz und ... | Donner #leicht
+Feuer und ... | Flamme
+Gift und ... | Galle
+Lust und ... | Laune
+Hab und ... | Gut
+Dick und ... | Doof
+Tom und ... | Jerry
+Romeo und ... | Julia #leicht
+Adam und ... | Eva #leicht
+Kain und ... | Abel
+Ernie und ... | Bert
+Schneeweißchen und ... | Rosenrot
+Braut und ... | Bräutigam #leicht
+Nadel und ... | Faden #leicht
+Topf und ... | Deckel #leicht
+Tisch und ... | Stuhl #leicht
+Hammer und ... | Nagel
+Pinsel und ... | Farbe
+Schloss und ... | Riegel
+Schlüssel und ... | Schloss
+Tasse und ... | Untertasse
+Brot und ... | Butter #leicht
+Milch und ... | Honig
+Essig und ... | Öl
+Pfeil und ... | Bogen
+Kimme und ... | Korn
+Stock und ... | Hut
+Mantel und ... | Degen
+Schuhe und ... | Strümpfe
+Hemd und ... | Hose #leicht
+Schlips und ... | Kragen
+Samt und ... | Seide
+Gold und ... | Silber #leicht
+Berg und ... | Tal #leicht
+Wald und ... | Wiese
+Stadt und ... | Land
+Ebbe und ... | Flut #leicht
+Regen und ... | Sonnenschein
+Sturm und ... | Drang
+Dichter und ... | Denker
+Kraut und ... | Rüben
+Äpfel und ... | Birnen #leicht
+Ross und ... | Reiter
+Schaufel und ... | Besen
+Eimer und ... | Lappen
+Bürste und ... | Kamm #leicht
+Seife und ... | Wasser
+Rasierpinsel und ... | Seife
+Zahnbürste und ... | Zahnpasta #leicht
+Brief und ... | Siegel
+Papier und ... | Stift #leicht
+Soll und ... | Haben
+Angebot und ... | Nachfrage
+Rede und ... | Antwort
+Frage und ... | Antwort #leicht
+Leib und ... | Seele
+Herz und ... | Nieren
+Haut und ... | Haar
+Hand und ... | Fuß #leicht
+Kopf und ... | Kragen
+Mund und ... | Nase
+Fleisch und ... | Blut
+Mark und ... | Bein
+Freud und ... | Leid
+Glück und ... | Segen
+Angst und ... | Bange
+Schimpf und ... | Schande
+Lug und ... | Trug
+Saus und ... | Braus
+Rat und ... | Tat
+Grund und ... | Boden
+Art und ... | Weise
+Zeit und ... | Raum
+Ruhe und ... | Frieden
+Friede, Freude, ... | Eierkuchen
+Krethi und ... | Plethi #schwer
+Hinz und ... | Kunz
+Jubel, Trubel, ... | Heiterkeit
+Sack und ... | Pack
+Schritt und ... | Tritt
+Dach und ... | Fach
+Tür und ... | Tor
+Stein und ... | Bein
+Bausch und ... | Bogen #schwer
+Fug und ... | Recht #schwer
+Biegen und ... | Brechen
+Hegen und ... | Pflegen
+Schalten und ... | Walten
+Tun und ... | Lassen
+Kommen und ... | Gehen
+Singen und ... | Klingen
+Essen und ... | Trinken #leicht
+Geben und ... | Nehmen
+Leben und ... | leben lassen
+kurz und ... | bündig
+klipp und ... | klar
+fix und ... | fertig #leicht
+ganz und ... | gar
+gut und ... | gerne
+kreuz und ... | quer
+hin und ... | her #leicht
+auf und ... | ab #leicht
+drunter und ... | drüber
+dies und ... | das
+ab und ... | zu
+null und ... | nichtig
+schlicht und ... | einfach
+frank und ... | frei
+recht und ... | billig
+alt und ... | jung #leicht
+arm und ... | reich #leicht
+groß und ... | klein #leicht
+dick und ... | dünn #leicht
+hoch und ... | heilig
+klein, aber ... | fein
+kurz und ... | gut
+Zucker und ... | Zimt
+Erbsen und ... | Möhren
+Kartoffeln und ... | Quark
+Strumpf und ... | Schuh
+Wasser und ... | Brot
+Wein, Weib und ... | Gesang
+Sonne, Mond und ... | Sterne #leicht
+Schere, Stein, ... | Papier
+Heinrich und ... | Kunigunde #schwer
+Winnetou und ... | Old Shatterhand
+Pat und ... | Patachon #schwer
+Stan Laurel und ... | Oliver Hardy
+Asterix und ... | Obelix
+Tristan und ... | Isolde #schwer
+Don Camillo und ... | Peppone
+Don Quijote und ... | Sancho Pansa #schwer
+David und ... | Goliath
+Josef und ... | Maria
+Castor und ... | Pollux #schwer
+
+[vergleiche] Vergleiche
+stark wie ... | ein Bär #leicht
+schlau wie ... | ein Fuchs #leicht
+arm wie ... | eine Kirchenmaus #leicht
+stur wie ... | ein Esel #leicht
+fleißig wie ... | eine Biene #leicht
+flink wie ... | ein Wiesel
+stolz wie ... | ein Pfau
+stumm wie ... | ein Fisch #leicht
+schlank wie ... | eine Tanne
+langsam wie ... | eine Schnecke #leicht
+hungrig wie ... | ein Wolf #leicht
+treu wie ... | ein Hund
+frech wie ... | Oskar
+dumm wie ... | Bohnenstroh
+schwarz wie ... | die Nacht #leicht
+weiß wie ... | Schnee #leicht
+rot wie ... | eine Tomate #leicht
+grün wie ... | Gras
+blau wie ... | der Himmel #leicht
+gelb wie ... | eine Zitrone
+kalt wie ... | Eis #leicht
+süß wie ... | Honig #leicht
+sauer wie ... | eine Zitrone
+bitter wie ... | Galle
+hart wie ... | Stein #leicht
+weich wie ... | Butter #leicht
+leicht wie ... | eine Feder #leicht
+schwer wie ... | Blei
+glatt wie ... | ein Aal
+scharf wie ... | ein Messer
+spitz wie ... | eine Nadel
+rund wie ... | eine Kugel
+platt wie ... | eine Flunder
+dünn wie ... | ein Strich
+alt wie ... | Methusalem
+munter wie ... | ein Fisch im Wasser
+gesund wie ... | ein Fisch im Wasser
+schnell wie ... | der Blitz #leicht
+klar wie ... | Kloßbrühe
+dunkel wie ... | im Kohlenkeller
+still wie ... | ein Mäuschen #leicht
+müde wie ... | ein Hund
+schlafen wie ... | ein Murmeltier #leicht
+essen wie ... | ein Scheunendrescher
+trinken wie ... | ein Loch
+schwimmen wie ... | ein Fisch
+singen wie ... | eine Lerche
+schimpfen wie ... | ein Rohrspatz
+rauchen wie ... | ein Schlot
+schwitzen wie ... | ein Affe
+frieren wie ... | ein Schneider
+zittern wie ... | Espenlaub
+lügen wie ... | gedruckt
+arbeiten wie ... | ein Pferd
+passen wie ... | die Faust aufs Auge
+stehen wie ... | eine Eins
+reden wie ... | ein Wasserfall
+laufen wie ... | am Schnürchen
+strahlen wie ... | ein Honigkuchenpferd
+sich freuen wie ... | ein Schneekönig
+aussehen wie ... | aus dem Ei gepellt
+sich benehmen wie ... | ein Elefant im Porzellanladen
+dastehen wie ... | ein begossener Pudel
+sich fühlen wie ... | das fünfte Rad am Wagen
+schmecken wie ... | bei Muttern
+kommen wie ... | gerufen
+leben wie ... | Gott in Frankreich
+gehen wie ... | auf Eiern
+sich vermehren wie ... | die Kaninchen
+sitzen wie ... | auf heißen Kohlen
+aufpassen wie ... | ein Luchs
+schreien wie ... | am Spieß
+Augen wie ... | ein Adler
+ein Gedächtnis wie ... | ein Elefant
+ein Gedächtnis wie ... | ein Sieb
+eine Haut wie ... | Pfirsich
+Hände wie ... | Schaufeln
+Nerven wie ... | Drahtseile
+ein Herz aus ... | Gold #leicht
+Haare wie ... | Stroh
+Lippen rot wie ... | Blut
+ein Kerl wie ... | ein Baum
+sanft wie ... | ein Lamm
+wild wie ... | ein Stier
+giftig wie ... | eine Schlange
+eitel wie ... | ein Gockel
+geschwätzig wie ... | eine Elster
+scheu wie ... | ein Reh
+störrisch wie ... | ein Maultier
+bekannt wie ... | ein bunter Hund
+pünktlich wie ... | die Maurer
+voll wie ... | eine Haubitze #schwer
+sicher wie ... | das Amen in der Kirche
+so sicher wie ... | in Abrahams Schoß #schwer
+verschwiegen wie ... | ein Grab
+
+[bauernregeln] Bauernregeln
+Ist der Januar hell und weiß, ... | wird der Sommer sicher heiß #m1
+Januar muss vor Kälte knacken, ... | wenn die Ernte gut soll sacken #m1
+Wächst das Gras im Januar, ... | wächst es schlecht das ganze Jahr #m1
+Ist der Januar feucht und lau, ... | wird das Frühjahr trocken und rau #m1
+Wenn's an Lichtmess stürmt und schneit, ... | ist der Frühling nicht mehr weit | Lichtmess ist am 2. Februar. #m2
+Ist's an Lichtmess hell und rein, ... | wird's ein langer Winter sein #m2
+Im Februar Schnee und Eis ... | macht den Sommer heiß #m2
+Wenn im Februar die Mücken geigen, ... | müssen sie im Märzen schweigen #m2
+Märzenschnee ... | tut den Saaten weh #m3
+Im Märzen der Bauer ... | die Rösslein einspannt | Das ist zugleich der Anfang eines Volksliedes. #m3 #leicht
+Ein feuchter März ... | ist des Bauern Schmerz #m3
+Wenn im März viel Winde wehn, ... | wird's im Maien warm und schön #m3
+April, April, ... | der macht, was er will #m4 #leicht
+Aprilwetter und Kartenglück ... | wechseln jeden Augenblick #m4
+Ist der April auch noch so gut, ... | er schickt dem Schäfer Schnee auf den Hut #m4
+Regen im April ... | jeder Bauer will #m4
+Mairegen bringt ... | Segen #m5 #leicht
+Ist der Mai kühl und nass, ... | füllt's dem Bauern Scheun und Fass #m5 #leicht
+Vor Nachtfrost bist du sicher nicht, ... | bis Sophie vorüber ist | Die kalte Sophie am 15. Mai ist die letzte der Eisheiligen. #m5
+Pankraz, Servaz, Bonifaz ... | machen erst dem Sommer Platz | Das sind drei der Eisheiligen, vom 12. bis 14. Mai. #m5
+Ein Bienenschwarm im Mai ... | ist wert ein Fuder Heu #m5
+Menschensinn und Juniwind ... | ändern sich oft sehr geschwind #m6
+Regnet's am Siebenschläfertag, ... | es sieben Wochen regnen mag | Siebenschläfer ist am 27. Juni. #m6
+Wenn kalt und nass der Juni war, ... | verdirbt er meist das ganze Jahr #m6
+Juni trocken mehr als nass, ... | füllt mit gutem Wein das Fass #m6
+Im Juli muss vor Hitze braten, ... | was im September soll geraten #m7
+Juli schön und klar ... | gibt ein gutes Bauernjahr #m7
+Bringt der Juli heiße Glut, ... | gerät auch der September gut #m7
+Fängt der August mit Hitze an, ... | bleibt lang die Schlittenbahn #m8
+Was die Hundstage gießen, ... | muss die Traube büßen #m8
+Ist's in der ersten Augustwoche heiß, ... | bleibt der Winter lange weiß #m8
+August ohne Feuer ... | macht das Brot teuer #m8
+Septemberregen ... | kommt der Saat gelegen #m9
+Ist der September lind, ... | ist der Winter ein Kind #m9
+Donnert's im September noch, ... | wird der Schnee um Weihnacht hoch #m9
+Viel Nebel im September über Tal und Höh, ... | bringt im Winter tiefen Schnee #m9
+Ist der Oktober warm und fein, ... | kommt ein scharfer Winter drein #m10
+Oktober rau, ... | Januar flau #m10
+Bringt der Oktober viel Frost und Wind, ... | so sind der Januar und Februar gelind #m10
+Fällt das Laub im Oktober schnell, ... | ist der Winter bald zur Stell #m10
+Sankt Martin kommt nach alten Sitten ... | gern auf einem Schimmel geritten | Gemeint ist: Um den 11. November fällt oft der erste Schnee. #m11
+Wenn im November die Wasser steigen, ... | wird sich im Sommer viel Regen zeigen #m11
+Ist der November kalt und klar, ... | wird trüb und mild der Januar #m11
+Hat Martini einen weißen Bart, ... | wird der Winter lang und hart #m11
+Grüne Weihnacht, ... | weiße Ostern #m12 #leicht
+Dezember kalt mit Schnee, ... | gibt Korn auf jeder Höh #m12
+Ist's um Weihnachten feucht und nass, ... | gibt's leere Speicher und leeres Fass #m12
+Fließt im Dezember noch der Birkensaft, ... | dann kriegt der Winter keine Kraft #m12
+Abendrot, Schönwetterbot, ... | Morgenrot mit Regen droht #leicht
+Wenn der Hahn kräht auf dem Mist, ... | ändert sich das Wetter, oder es bleibt, wie es ist #leicht
+Wenn die Schwalben niedrig fliegen, ... | werden wir bald Regen kriegen #leicht
+Regenbogen am Morgen ... | macht dem Schäfer Sorgen
+Ist der Nussbaum früchteschwer, ... | kommt ein harter Winter her
+Viel Schnee im Winter, ... | viel Heu im Sommer
+Nordwind ist ... | ein rauer Vetter
+Je tiefer der Schnee, ... | desto höher der Klee
+Hängt der Frosch im Glas ganz oben, ... | ist das Wetter sehr zu loben
+Stellt sich im Mai Gewitter ein, ... | so wird das Jahr recht fruchtbar sein #m5
+Kräht der Hahn am Abend, ... | so regnet's am nächsten Tag
+Spinnen am Abend, ... | erquickend und labend
+Spinnen am Morgen, ... | Kummer und Sorgen
