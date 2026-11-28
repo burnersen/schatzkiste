@@ -230,3 +230,181 @@ und "Runde würfeln", das eine ausgewogene Stunde vorschlägt.
 
 Inhalte wachsen in jeder Stufe mit. Ziel für Version 1.0: mindestens 300 Sprichwörter und Redewendungen,
 150 Schätzfragen und Rätsel, 80 Reimfamilien, 300 Gesprächs und Erinnerungskarten, 500 Wörter für die Geschichten.
+
+---
+
+# Erweiterung vom 28.11.2026: mehr Übungen, mehr Material, Biografie, Kinder, Haus-Server
+
+## 9. Fachlicher Unterbau
+
+Die Übungen folgen dem, was sich in der Praxis bewährt hat:
+
+- **Ganzheitliches Gedächtnistraining** mit seinen Trainingszielen: Wahrnehmung, Konzentration, Merkfähigkeit,
+  Wortfindung, Formulierung, assoziatives Denken, logisches Denken, Strukturieren, Urteilsfähigkeit,
+  Fantasie und Kreativität, Denkflexibilität. Jede Übung bekommt ihre Ziele als Schlagwort, man kann danach filtern.
+- **10 Minuten Aktivierung:** kurze Einheiten, die das Langzeitgedächtnis über Vertrautes ansprechen
+  (Sprichwörter, Lieder, Gedichte, Gegenstände von früher).
+- **Biografiearbeit und Erinnerungspflege:** offene Fragen ohne Richtig und Falsch, entlang der Lebensphasen.
+- **Bewegung plus Denken** (wie im MAKS Ansatz): jede Stunde mischt Kopf, Körper, Gespräch und Gemeinschaft.
+
+Grundsatz bei Demenz: **fehlerfrei**. Niemand wird abgefragt, es gibt keine Punkte und kein "Falsch",
+die Lösung ist immer nur ein Angebot.
+
+## 10. Für wen: ein Schalter statt drei Apps
+
+Oben auf der Startseite: **Senioren · Mit Demenz · Kinder · Alle**. Der Schalter stellt um:
+
+| | Senioren | Mit Demenz | Kinder |
+|---|---|---|---|
+| Stufe | mittel bis schwer | leicht | leicht bis mittel |
+| Inhalte | alles | Vertrautes, Kurzes, Altbekanntes | eigene kindgerechte Sammlungen |
+| Tempo | Sanduhr möglich | keine Sanduhr, keine Punkte | Sanduhr und Punkte möglich |
+| Ansprache | Sie oder ihr (einstellbar) | Sie oder ihr | du |
+
+Wichtig: Senioren bekommen keine Kindertexte. Wo es passt, teilen sich beide dieselbe Übung mit eigener Sammlung
+(Tierkinder, Reime, Märchen, Rechnen). Jeder Eintrag trägt dafür `#senioren`, `#demenz` oder `#kinder`.
+
+## 11. Weitere Übungen
+
+Zusätzlich zu Abschnitt 4. Alles lässt sich mit den vorhandenen Darstellungen umsetzen.
+
+**Langzeitgedächtnis und Vertrautes**
+- Gedichte ergänzen (Goethe, Schiller, Busch, Morgenstern, Ringelnatz, alle gemeinfrei)
+- Märchen raten (drei Hinweise, vom schweren zum leichten) und Märchen-Sätze ("Spieglein, Spieglein ...")
+- Bauernregeln und Wetterregeln ergänzen
+- Abzählreime, Kinderreime, Tischsprüche, Zungenbrecher
+- Volksmund und alte Wörter (Was ist ein Trottoir, ein Backfisch, ein Schlüpfer?)
+- Dinge von früher (Wozu brauchte man ein Waschbrett, eine Kaffeemühle, einen Kohlenkasten?)
+- Alte Maße und Geld (Pfund, Schock, Dutzend, Groschen, Rechnen mit Mark und Pfennig)
+- Vornamen von früher, Berufe von früher, ausgestorbene Berufe
+
+**Wortfindung und Sprache**
+- Nennt fünf ... (fünf Blumen, fünf Dinge im Kühlschrank), 200 Kategorien
+- Silbenrätsel, Wortanfänge (Wörter mit Sonnen...), Wortenden (Wörter auf ...ung)
+- Sätze bilden (aus drei Anfangsbuchstaben: M S K wird "Meine Schwester kocht")
+- Vergleiche ergänzen (stark wie ..., schlau wie ..., arm wie ...)
+- Tiere: Tierkinder, Tierlaute, Tierfamilien, Wer wohnt wo?
+- Berufe raten (Wer benutzt Hobel und Leim?), Werkzeug zu Beruf
+- Was koche ich? (Zutaten stehen da, Gericht ist gesucht), Küchen-ABC
+- Was macht man damit? Was gehört zusammen? (Nadel und Faden, Topf und Deckel)
+- Hauptstädte, Länder und Spezialitäten, Flüsse und Städte, Autokennzeichen
+
+**Logik, Ordnen, Urteilen**
+- Reihenfolgen ordnen (Kaffee kochen in sechs Schritten, Monate, vom Samen zum Brot)
+- Was passt nicht? Was ist größer, schwerer, älter?
+- Fehlergeschichte (kurzer Text mit eingebauten Fehlern, wer merkt es?)
+- Alltagsfragen (Was tun, wenn der Strom ausfällt?), Früher oder heute?
+- Uhr lesen (gezeichnete Uhr, wie spät ist es? Und: Stellt die Uhr auf halb vier)
+- Geld zählen (Münzen und Scheine als Bild)
+- Muster fortsetzen (Farben und Formen)
+
+**Wahrnehmung und Konzentration**
+- Symbol suchen (Wie viele Äpfel sind im Feld?), Stufe über Feldgröße
+- Bilderrätsel mit Symbolen (Regen plus Schirm ergibt Regenschirm)
+- Buchstaben zählen (Wie oft kommt das E im Satz vor?)
+- Zwei Bilder, ein Unterschied (Symbolfelder)
+- Merkgeschichte (kurze Geschichte vorlesen, danach Fragen dazu)
+- Wörter rückwärts, Monate rückwärts, Zählen in Schritten
+
+**Bewegung, Sinne, Gemeinschaft**
+- Mitmachgeschichten (bei jedem "Regen" trommeln alle auf die Knie)
+- Klatschrhythmen zum Nachmachen, Überkreuz-Übungen, Rechts und Links
+- Sinneskarten (Was riecht nach Weihnachten? Wie fühlt sich Moos an?) mit Tipp, was man mitbringen kann
+- Ballrunde (Wer den Ball hat, nennt ...), Begrüßungs und Abschlussrituale
+- Gute Wünsche und Trinksprüche, Kompliment-Runde, Dankbarkeitsrunde
+
+Bewusst nicht dabei: Geräusche raten und Fotos von früher. Beides braucht Ton und Bilddateien mit sauberen Rechten.
+Das lässt sich später nachrüsten, eigene Bilder kann man dann selbst einfügen.
+
+## 12. Gesprächsrunden und Biografie
+
+Ein eigener Bereich **Gesprächsrunde**, gleichwertig neben dem Gedächtnistraining.
+
+**Themenwelten.** Jeder Eintrag der ganzen App trägt Themen als Schlagwort. Wählt man ein Thema, etwa "Garten",
+baut die App eine komplette Runde aus allem, was dazu da ist:
+
+1. Einstieg: ein Impuls, ein Sprichwort oder ein Rätsel zum Thema
+2. Erzählfragen: offen, vom Leichten zum Persönlichen
+3. Biografische Fragen: Wie war das bei Ihnen?
+4. Aktivierung: Wortsammlung, Quiz, Bewegung, Lied zum Thema
+5. Sinnesimpuls: was man mitbringen und herumreichen kann
+6. Abschluss: guter Wunsch, Lied oder Spruch
+
+Geplant sind rund 60 fertige Themenwelten: Jahreszeiten und Monate, Feste (Weihnachten, Ostern, Erntedank,
+Geburtstag, Hochzeit), Garten, Küche und Backen, Waschtag, Schule, Handwerk, Landwirtschaft, Einkaufen früher,
+Reisen, Tiere, Wald, Meer, Wetter, Mode, Tanz und Musik, Kino und Radio, Auto und Eisenbahn, Sport, Heimat, Familie ...
+
+**Lebensbuch.** Die Biografie entlang der Lebensphasen, je Phase 25 bis 40 Fragen:
+Elternhaus, Kindheit und Spiele, Schulzeit, Jugend und Tanz, Lehre und Beruf, Liebe und Hochzeit, Familie und Kinder,
+Wohnen und Haushalt, Essen und Trinken, Feste und Bräuche, Freizeit und Vereine, Reisen, Tiere, Glaube und Werte,
+Heimat, Wandel der Technik, Stolz und Lebensweisheit.
+
+**Behutsame Themen** (Krieg, Flucht, Verlust, Krankheit) sind eigens markiert und von Haus aus ausgeschaltet.
+Wer sie einschaltet, bekommt einen kurzen Hinweis zur Gesprächsführung.
+
+**Jedes beliebige Thema.** Man tippt ein Wort ein, zum Beispiel "Fahrrad". Die App sucht alles Passende
+und ergänzt es mit rund 80 Universalfragen, die mit jedem Wort funktionieren ("Was fällt Ihnen zu Fahrrad zuerst ein?",
+"Welche Erinnerung verbinden Sie damit?", "Wie war das früher, wie ist es heute?"). Dazu ABC-Sammlung,
+Reimwörter und Wortfeld zum Thema. So entsteht zu wirklich jedem Wort eine Runde, die sich speichern lässt.
+
+**Hilfen für die Leitung**, klein unter der Karte, abschaltbar: Nachfragen zum Vertiefen, Tipp für stille Teilnehmer.
+
+**Keine Daten über Teilnehmer.** Die App speichert keine Lebensgeschichten einzelner Menschen. Das sind in der Pflege
+besonders geschützte Daten und gehören in die Dokumentation des Hauses, nicht in eine Beschäftigungs-App.
+
+## 13. Material: Umfang und Güte
+
+Ziel sind **über 6.000 Einträge** in der deutschen Fassung. Richtwerte:
+
+| Sammlung | Einträge |
+|---|---|
+| Sprichwörter, Redewendungen, Vergleiche, Zwillingswörter | 900 |
+| Biografie und Gesprächsfragen (Lebensbuch, Themenwelten, Universalfragen) | 1.500 |
+| Quiz, Wahr oder falsch, Schätzfragen | 800 |
+| Rätsel, Scherzfragen, Logik, Was passt nicht?, Reihenfolgen | 500 |
+| Wortspiele (Reimfamilien, Brückenwörter, Gegensätze, Oberbegriffe, Teekesselchen, Kategorien) | 900 |
+| Vertrautes (Gedichte, Lieder, Märchen, Bauernregeln, Dinge und Wörter von früher) | 600 |
+| Bewegung, Sinne, Mitmachgeschichten, Rituale | 300 |
+| Wörter für Geschichten, Merklisten, Pantomime | 800 |
+| Kinder (eigene Sammlungen) | 600 |
+
+Rechnen, Zahlenreihen, Uhr, Geld, Symbolfelder und Buchstabensalat werden erzeugt und sind damit unbegrenzt.
+
+Regeln für das Material:
+
+- **Nichts doppelt.** Ein Prüfskript vergleicht alle Einträge über alle Sammlungen hinweg, auch bei anderer
+  Schreibweise oder Satzstellung, und läuft bei jedem Push. Der Editor warnt auch bei eigenen Einträgen.
+- **Fakten geprüft.** Quiz und Schätzfragen werden recherchiert und nur aufgenommen, wenn die Antwort eindeutig
+  und haltbar ist (keine Rekorde, die nächstes Jahr veralten).
+- **Rechte sauber.** Nur gemeinfreie Lieder und Gedichte, keine Schlagertexte, keine fremden Sammlungen abgeschrieben.
+  Fragen, Rätsel und Karten schreibe ich selbst. So darf das ganze Paket frei weitergegeben werden.
+- **Am Ende steht die ehrliche Zahl** in der App und im README, nicht der Richtwert.
+
+## 14. Server: vom Koffer zum Haus
+
+Zwei Stufen, beide freiwillig, die App läuft auch ganz ohne.
+
+- **Koffer-Code (für eine Person):** Sicherung hochladen, auf dem zweiten Gerät mit dem Code abholen. Kein Konto.
+- **Haus (für eine Einrichtung oder Firma):** Die Leitung meldet sich mit einem Passwort an und pflegt das **Hauspaket**:
+  eigene Sammlungen, eigene Themenwelten, fertige Stundenpläne, Voreinstellungen (Schrift, Farben, Zielgruppe).
+  Mitarbeitende tippen einmal den Haus-Code ein, bekommen das Paket aufs Gerät und danach jede Änderung von selbst,
+  sobald Netz da ist. Offline läuft alles weiter. Eigenes der Mitarbeitenden bleibt daneben erhalten,
+  auf Wunsch können sie Vorschläge ans Haus schicken.
+- **Weitergabe an andere Einrichtungen:** jede Sammlung, jede Themenwelt und jeder Stundenplan lässt sich als
+  Paket-Datei exportieren. Wer die App selbst hosten will, lädt eine einzige Installer-Datei hoch.
+- **Technik:** PHP und SQLite, eine Datenbankdatei außerhalb des Web-Zugriffs, Passwort gehasht, Bremse gegen
+  Ausprobieren von Codes, keine Cookies für Besucher, keine Daten über Teilnehmer.
+
+## 15. Geänderter Fahrplan
+
+Auf Wunsch wird alles in einem Zug gebaut, in dieser Reihenfolge und mit Zwischenständen auf GitHub:
+
+1. Grundgerüst, PWA, Schrift, Speicher, Export und Import, Sprachgerüst, Zielgruppen-Schalter
+2. Alle Darstellungen und der Editor
+3. Alle Übungen aus Abschnitt 4 und 11
+4. Gesprächsrunde, Themenwelten, Lebensbuch, beliebiges Thema
+5. Stunde planen, Suche, Drucken
+6. Server mit Koffer-Code und Haus
+7. Material auffüllen und prüfen, Tests, README, Release 1.0
+
+Englisch bleibt vorbereitet, wird aber nicht gefüllt.
