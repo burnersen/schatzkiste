@@ -38,7 +38,14 @@
             }
             if (!cur) continue;
             const [body, tags] = cut(line);
-            if (body) cur.items.push(mkItem(cur.id, body, tags));
+            if (!body) continue;
+            /* Jeder Eintrag braucht eine eigene Kennung, sonst klappt das Ziehen ohne Wiederholung nicht. Texte, die sich nur in
+               Emojis oder Satzzeichen unterscheiden (Bilderrätsel, Symbole), bekommen ihre Kennung aus dem vollen Text. */
+            const it = mkItem(cur.id, body, tags);
+            if (!cur.ids) cur.ids = new Set(cur.items.map(x => x.id));
+            if (cur.ids.has(it.id)) { const base = SK.hash(cur.id + '|' + it.x); it.id = base; for (let i = 2; cur.ids.has(it.id); i++) it.id = base + '-' + i; }
+            cur.ids.add(it.id);
+            cur.items.push(it);
         }
     };
 
@@ -101,17 +108,22 @@
     SK.draw = (key, items) => {
         if (!items.length) return null;
         const ids = new Set(items.map(it => it.id));
-        let seen = (piles[key] || []).filter(id => ids.has(id));
-        if (seen.length >= items.length) seen = seen.slice(-1);   // neue Runde, nur nicht gleich das Letzte noch einmal
-        const seenSet = new Set(seen);
-        const left = items.filter(it => !seenSet.has(it.id));
+        let seen = [...new Set((piles[key] || []).filter(id => ids.has(id)))];
+        let seenSet = new Set(seen), left = items.filter(it => !seenSet.has(it.id));
+        SK.draw.wrapped = false;
+        if (!left.length) {   // neue Runde, nur nicht gleich das Letzte noch einmal
+            const last = seen[seen.length - 1];
+            seen = [];
+            left = items.filter(it => it.id !== last);
+            SK.draw.wrapped = true;
+        }
         const it = SK.pick(left.length ? left : items);
-        seen.push(it.id);
+        seen = seen.filter(id => id !== it.id); seen.push(it.id);
         piles[key] = seen.slice(-4000);
         savePiles();
         return it;
     };
-    SK.pileInfo = (key, items) => { const ids = new Set(items.map(it => it.id)); return { seen: (piles[key] || []).filter(id => ids.has(id)).length, total: items.length }; };
+    SK.pileInfo = (key, items) => { const ids = new Set(items.map(it => it.id)); return { seen: new Set((piles[key] || []).filter(id => ids.has(id))).size, total: ids.size }; };
     SK.pileReset = key => { delete piles[key]; savePiles(); };
     SK.pilesClear = () => { piles = {}; SK.ls.del('pile'); };
 

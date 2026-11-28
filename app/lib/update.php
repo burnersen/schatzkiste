@@ -31,7 +31,9 @@ function skUpdCheck(): array {
     skUpdState(['at' => time()] + skUpdState());
     $j = json_decode(skHttpGet($url, 1 << 20), true);
     if (!is_array($j) || empty($j['tag_name'])) throw new RuntimeException('bad answer');
-    $info = ['v' => preg_replace('~^(?:schatzkiste-|v)~i', '', (string)$j['tag_name']), 'url' => '', 'sha' => ''];
+    $notes = (string)($j['body'] ?? '');
+    $info = ['v' => preg_replace('~^(?:schatzkiste-|v)~i', '', (string)$j['tag_name']), 'page' => (string)($j['html_url'] ?? ''),
+             'notes' => function_exists('mb_substr') ? mb_substr($notes, 0, 3000) : substr($notes, 0, 3000), 'url' => '', 'sha' => ''];
     foreach ((array)($j['assets'] ?? []) as $a) {
         if (is_array($a) && ($a['name'] ?? '') === 'schatzkiste-install.php') {
             $info['url'] = (string)($a['browser_download_url'] ?? '');
@@ -154,4 +156,75 @@ function skAutoUpdate(): void {
         flock($lock, LOCK_UN);
         fclose($lock);
     }
+}
+
+/* ---------- Update von Hand (Fenster „Update“ in der App) ---------- */
+
+/** Zuletzt gesehene Release-Angaben, null = noch nie nachgesehen */
+function skUpdInfo(): ?array {
+    $i = skUpdState()['info'] ?? null;
+    return is_array($i) && isset($i['v']) ? $i : null;
+}
+function skUpdNewer(?array $i): bool { return $i !== null && version_compare((string)$i['v'], SK_VERSION, '>'); }
+
+/** Version, zu der man zurückkann ('' = keine) */
+function skUpdPrev(): string {
+    $f = SK_DATA_DIR . '/update-prev.txt';
+    if (!is_file($f)) return '';
+    $fp = @fopen($f, 'rb');
+    $head = $fp ? (string)fgets($fp, 100) : '';
+    if ($fp) fclose($fp);
+    return preg_match('~^#Schatzkiste ([0-9][0-9A-Za-z.\-]*)~', $head, $m) ? $m[1] : '';
+}
+
+/** Zurück zur Version vor dem letzten Update */
+function skUpdRollback(): string {
+    $v = skUpdPrev();
+    $files = $v !== '' ? skPayloadParse((string)file_get_contents(SK_DATA_DIR . '/update-prev.txt')) : null;
+    if (!$files) throw new RuntimeException('no previous version');
+    if (($w = skUpdWritable()) !== '') throw new RuntimeException('not writable: ' . $w);
+    skPayloadInstall($files);
+    @unlink(SK_DATA_DIR . '/update-prev.txt');
+    return $v;
+}
+
+/** Einen Eintrag in data/config.php setzen, der Kopf mit den Erklärungen bleibt stehen */
+function skConfigSet(string $key, $value): void {
+    $file = SK_DATA_DIR . '/config.php';
+    $cfg = skConfig();
+    if (empty($cfg['writable'])) throw new RuntimeException('config not writable');
+    $c = is_file($file) ? @include $file : [];
+    if (!is_array($c)) $c = [];
+    $c[$key] = $value;
+    $head = '';
+    foreach (explode("\n", is_file($file) ? (string)file_get_contents($file) : '') as $line) if (strpos($line, '//') === 0) $head .= $line . "\n";
+    $php = "<?php\n" . $head . 'return ' . var_export($c, true) . ";\n";
+    if (@file_put_contents($file . '.tmp', $php, LOCK_EX) === false || !@rename($file . '.tmp', $file)) { @unlink($file . '.tmp'); throw new RuntimeException('config not writable'); }
+    @chmod($file, 0600);
+    if (function_exists('opcache_invalidate')) @opcache_invalidate($file, true);
+    skConfig(true);
+}
+
+/** Fehler der Update-Funktionen als verständlicher Satz */
+function skUpdMsg(Throwable $e): string {
+    $m = $e->getMessage();
+    if ($m === 'updates off') return 'Updates sind auf diesem Server abgeschaltet (data/config.php).';
+    if ($m === 'no verifiable installer') return 'Zu dieser Version gibt es keinen prüfbaren Installer. Bitte von Hand aktualisieren.';
+    if (strpos($m, 'not writable: ') === 0) return 'PHP darf die Datei ' . substr($m, 14) . ' nicht überschreiben. Bitte die Schreibrechte im Ordner der Schatzkiste prüfen.';
+    if ($m === 'checksum mismatch') return 'Die Prüfsumme der heruntergeladenen Datei stimmt nicht. Es wurde nichts verändert.';
+    if ($m === 'unusable installer' || $m === 'bad answer' || $m === 'bad version') return 'Die Antwort von GitHub ist unbrauchbar. Es wurde nichts verändert.';
+    if ($m === 'cannot save current version') return 'Die laufende Version ließ sich nicht sichern. Bitte die Schreibrechte von data/ prüfen.';
+    if (strpos($m, 'cannot write ') === 0) return 'Die Datei ' . substr($m, 13) . ' ließ sich nicht schreiben. PHP braucht Schreibrechte im Ordner der Schatzkiste.';
+    if ($m === 'no previous version') return 'Es gibt keine vorige Version.';
+    if ($m === 'config not writable') return 'data/config.php ließ sich nicht schreiben.';
+    if ($m === 'already newest') return 'Das ist schon die neueste Version.';
+    return 'GitHub ist gerade nicht erreichbar (' . $m . ').';
+}
+
+/** Stand für das Fenster „Update“ */
+function skUpdStatus(bool $admin, string $err = ''): array {
+    $info = skUpdInfo();
+    $cfg = skConfig();
+    return ['have' => SK_VERSION, 'info' => $info, 'newer' => skUpdNewer($info), 'at' => (int)(skUpdState()['at'] ?? 0), 'auto' => !empty($cfg['auto_update']),
+            'off' => skUpdUrl() === '', 'prev' => $admin ? skUpdPrev() : '', 'locked' => skUpdWritable(), 'admin' => $admin, 'error' => $err];
 }

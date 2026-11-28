@@ -96,6 +96,17 @@ for (const lvl of [1, 2, 3]) {
     }
 }
 
+/* Ziehen ohne Wiederholung: jede Zahl genau einmal pro Durchgang, jeder Eintrag einer Sammlung hat seine eigene Kennung */
+{
+    const c = ctx('zahl'), got = [];
+    for (let i = 0; i < 10; i++) got.push(SK.gen.zahl(c).q);
+    ok(new Set(got).size === 10, 'Zahl ziehen: zehn Mal gezogen, keine doppelt (' + got.join(',') + ')');
+    const nxt = SK.gen.zahl(c).q;
+    ok(nxt !== got[9] && SK.draw.wrapped, 'Zahl ziehen: neue Runde beginnt nicht mit der letzten Zahl');
+    for (const id of SK.colIds()) { const col = SK.col(id); if (col && new Set(col.items.map(x => x.id)).size !== col.items.length) ok(false, 'Doppelte Kennungen in ' + id); }
+    n++;
+}
+
 /* Drucken: Auswahl, Suche und das PDF. Ohne Browser gibt es keine Zeichenfläche, Emojis fallen hier also weg (lost zählt sie). */
 SK.DRAWERS = { wort: { e: '', name: 'Wörter und Sprache' }, runde: { e: '', name: 'Gesprächsrunde und Biografie' }, wissen: { e: '', name: 'Wissen und Raten' } };
 SK.builtinMods = [{ id: 'sprichwoerter', d: 'wort', name: 'Sprichwörter ergänzen', src: 'sprichwoerter' }, { id: 'quiz', d: 'wissen', name: 'Quiz', src: 'quiz' }];

@@ -19,8 +19,8 @@
     font-size: min(calc(17px * var(--scale)), 5.6vw);   /* am Handy wächst die Schrift nur so weit, dass die Bedienung noch passt */
 }
 @media (min-width: 900px) { :root { font-size: min(calc(18px * var(--scale)), 3.2vw); } }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; height: 100%; }
+* { box-sizing: border-box; touch-action: manipulation; }
+html { -webkit-text-size-adjust: 100%; height: 100%; touch-action: manipulation; }
 body { margin: 0; min-height: 100%; background: var(--bg); color: var(--text-bg); font-family: var(--font); font-weight: var(--fw); line-height: 1.4; overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
 :root[data-caps] body { text-transform: uppercase; }
 :root[data-caps] input, :root[data-caps] textarea { text-transform: none; }
@@ -38,6 +38,8 @@ a { color: inherit; text-decoration: none; }
 .emo { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; text-transform: none; }
 .hint { color: var(--mut-bg); font-size: .92rem; }
 .error { color: var(--danger); font-weight: 700; }
+.upnew { font-weight: 700; font-size: 1.15em; margin-bottom: .2em; }
+.notes { white-space: pre-line; max-height: 14em; overflow: auto; padding: .6em .8em; border-radius: 10px; background: rgba(127,127,127,.14); font-size: .92em; }
 .grow { flex: 1; }
 
 /* Knöpfe */

@@ -38,6 +38,9 @@ const device = () => {
     const a = device();
     let r = await a.call('state');
     ok(r.j.setup === true && r.j.me === null, 'am Anfang: einrichten nötig, niemand angemeldet');
+    r = await a.call('upd');
+    ok(r.status === 200 && r.j.have && r.j.admin === false, 'Update: ohne Konten darf jeder den Stand sehen');
+    ok((await a.call('upd_rollback')).status === 403 && (await a.call('upd_auto', { on: false })).status === 403, 'Update: ohne Konto kein Zurück und keine Automatik');
     ok(!fs.readdirSync(path.join(tmp, 'data')).some(f => f.endsWith('.sqlite')), 'ohne Konto entsteht keine Datenbank');
     r = await a.call('state', {}, { 'X-SK': undefined });
     r = await fetch(base + '?action=api', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{"do":"state"}' });
@@ -50,6 +53,11 @@ const device = () => {
     ok(r.status === 200, 'erstes Konto wird angelegt');
     r = await a.call('state'); a.csrf = r.j.me && r.j.me.csrf;
     ok(r.j.me && r.j.me.admin && r.j.me.editor && r.j.setup === false, 'erstes Konto ist Administrator');
+    ok((await device().call('upd')).status === 403, 'Update: mit Konten nicht mehr ohne Anmeldung');
+    r = await a.call('upd_auto', { on: true });
+    ok(r.status === 200 && r.j.admin === true && r.j.auto === true, 'Update: Administrator schaltet die Automatik ein');
+    r = await a.call('upd_auto', { on: false });
+    ok(r.status === 200 && r.j.auto === false && /'auto_update' => false/.test(fs.readFileSync(path.join(tmp, 'data', 'config.php'), 'utf8')), 'Update: und wieder aus, steht in data/config.php');
     r = await device().call('setup', { name: 'Zweiter', pass: 'ganz-geheim-2', pass2: 'ganz-geheim-2' });
     ok(r.status === 403, 'ein zweites Einrichten ist nicht möglich');
 

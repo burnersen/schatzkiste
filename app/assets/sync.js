@@ -23,7 +23,8 @@
         if (SK.offline) return;
         try {
             const j = await api('state');
-            S.setup = j.setup; S.me = j.me; csrf = j.me ? j.me.csrf : '';
+            S.setup = j.setup; S.me = j.me; csrf = j.me ? j.me.csrf : ''; S.upd = j.upd || '';
+            if (S.upd && SK.ls.get('updSeen', '') !== S.upd) { SK.ls.set('updSeen', S.upd); SK.toast(t('Schatzkiste %s ist da: Menü → Update', S.upd), 6000); }
             SK.ls.set('acct', !!j.me);
             if (!j.me && (db.meta.rev || db.meta.hrev || Object.keys(db.house).length)) leave(true);
         } catch (e) { /* kein Netz: bleibt, wie es war */ }
@@ -131,9 +132,65 @@
         try { draw((await api('users')).users); } catch (e) { fail(e); }
     };
 
+    /* ---------- Update: nachsehen, einspielen, zurück (Administrator; solange es kein Konto gibt, auch ohne Anmeldung) ---------- */
+    S.canUpdate = () => !SK.offline && (S.me ? !!S.me.admin : S.setup);
+    /* Release-Hinweise von GitHub (Markdown) als schlichter Text */
+    const plain = x => String(x || '').replace(/^\*\*Full Changelog\*\*.*$/gm, '').replace(/ by @[\w-]+ in https?:\/\/\S+/g, '').replace(/^#+\s*/gm, '')
+        .replace(/^\s*[*-]\s+/gm, '• ').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
+    S.updOpen = () => {
+        const body = h('div', { class: 'form' }, h('p', { class: 'hint', text: t('Einen Moment …') }));
+        const s = ui.sheet(t('Update'), body);
+        let st = null, busy = false;
+        const when = ts => new Date(ts * 1000).toLocaleString(SK.loc('_locale'), { dateStyle: 'short', timeStyle: 'short' });
+        const load = async (what, data) => {
+            if (busy) return;
+            busy = true;
+            try { st = await api(what || 'upd', data); } catch (e) { SK.toast(e.message); }
+            busy = false;
+            if (st) draw();
+        };
+        /* Nach Update oder Rückkehr neu laden, damit Seite und Dateien zusammenpassen (der Service Worker holt sich die neuen Dateien) */
+        const reload = async msg => {
+            SK.toast(msg, 6000);
+            try {
+                const sw = navigator.serviceWorker, r = sw && await sw.getRegistration();
+                if (r) await Promise.race([new Promise(ok => sw.addEventListener('controllerchange', ok, { once: true })), r.update().then(() => new Promise(ok => setTimeout(ok, 8000)))]);
+            } catch (e) {}
+            location.reload();
+        };
+        const run = async (what, title, text, yes, done) => {
+            if (!await ui.confirm(title, text, yes)) return;
+            body.replaceChildren(h('p', { class: 'hint', text: t('Wird eingespielt, bitte warten …') }));
+            try { const r = await api(what); s.close(); reload(done(r.v)); } catch (e) { SK.toast(e.message, 6000); load(); }
+        };
+        const install = () => run('upd_install', t('Auf Schatzkiste %s aktualisieren?', st.info.v),
+            st.admin ? t('Die laufende Version wird vorher gesichert, zurück geht es jederzeit hier. Alle Inhalte und Einstellungen bleiben, wie sie sind.') : t('Alle Inhalte und Einstellungen bleiben, wie sie sind.'),
+            t('Jetzt aktualisieren'), v => t('Schatzkiste %s ist installiert.', v));
+        const rollback = () => run('upd_rollback', t('Zurück zu Schatzkiste %s?', st.prev), t('Die Programmdateien von vor dem letzten Update kommen zurück. Alle Inhalte und Einstellungen bleiben, wie sie sind.'),
+            t('Zurück'), v => t('Schatzkiste %s ist wieder da.', v));
+        const draw = () => {
+            const notes = st.newer ? plain(st.info.notes) : '';
+            body.replaceChildren(
+                h('p', {}, h('b', { text: t('Installiert ist Schatzkiste %s.', st.have) })),
+                st.error ? h('p', { class: 'error', text: st.error }) : null,
+                st.newer ? h('p', { class: 'upnew', text: '✨ ' + t('Neu: Schatzkiste %s', st.info.v) }) : null,
+                notes ? h('div', { class: 'notes', text: notes }) : null,
+                st.newer && st.info.page ? h('p', { class: 'hint' }, h('a', { href: st.info.page, target: '_blank', rel: 'noopener', text: t('Alles dazu auf GitHub') })) : null,
+                st.newer ? (st.locked ? h('p', { class: 'error', text: t('PHP darf die Datei %s nicht überschreiben. Bitte von Hand aktualisieren oder die Schreibrechte ändern.', st.locked) }) : ui.btn(t('Jetzt aktualisieren'), install, 'primary')) : null,
+                !st.newer && st.at > 0 && !st.error && st.info ? h('p', { class: 'hint', text: t('Das ist die neueste Version (nachgesehen %s).', when(st.at)) }) : null,
+                st.off ? null : ui.btn(t('Jetzt nach Updates suchen'), () => { body.prepend(h('p', { class: 'hint', text: t('Einen Moment …') })); load('upd_check'); }),
+                st.off || !st.admin ? null : ui.check(t('Neue Versionen automatisch einspielen'), !!st.auto, v => load('upd_auto', { on: v })),
+                h('p', { class: 'hint', text: st.off ? t('Updates sind auf diesem Server abgeschaltet (data/config.php).')
+                    : t('Dafür fragt der Server bei GitHub nach, wo Schatzkiste veröffentlicht wird. Persönliches geht dabei nicht raus.') + (st.auto ? ' ' + t('Neue Versionen spielt er von selbst ein, höchstens alle 15 Minuten wird nachgesehen.') : '') }),
+                st.prev ? ui.btn(t('Zurück zu Schatzkiste %s', st.prev), rollback) : null,
+                !st.admin ? h('p', { class: 'hint', text: t('Zurückgehen und die Automatik umstellen kann der Administrator. Das erste Konto, das unter „Konto und Abgleich“ angelegt wird, ist Administrator.') }) : null);
+        };
+        load();
+    };
+
     S.start = async () => {
         if (SK.offline) return;
-        if (SK.ls.get('acct', false)) { await S.check(); S.run(); }
+        if (SK.ls.get('acct', false)) { await S.check(); S.run(); } else S.check();
         document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.me) S.soon(); });
         window.addEventListener('online', () => { if (S.me) S.soon(); });
         setInterval(() => { if (S.me && document.visibilityState === 'visible') S.run(); }, 5 * 60 * 1000);

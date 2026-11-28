@@ -20,7 +20,7 @@ array_push($skScripts, 'core.js', 'store.js', 'content.js', 'look.js', 'ui.js', 
 <html lang="<?= skLang() ?>" data-v="<?= h(SK_VERSION) ?>" data-content="<?= h(json_encode($skContent, JSON_UNESCAPED_SLASHES)) ?>" data-langs="<?= h(json_encode(skUiLangs())) ?>"<?= $skInline ? ' data-offline="1"' : '' ?>>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="description" content="<?= h(skT('Schatzkiste: Werkzeugkasten für Beschäftigung, Gedächtnistraining und Gesprächsrunden mit Senioren, Menschen mit Demenz und Kindern. Groß, gut lesbar, kostenlos, ohne Werbung und auch offline als App.', 'Schatzkiste: a toolbox for activities, memory training and conversation rounds with seniors, people with dementia and children. Big, easy to read, free, ad-free and works offline as an app.')) ?>">
 <meta name="theme-color" content="#0f766e">
 <meta name="color-scheme" content="light dark">

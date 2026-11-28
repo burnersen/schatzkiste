@@ -5,6 +5,19 @@
     const SK = window.SK, t = SK.t, h = SK.h, $ = SK.$;
     const ui = SK.ui = {};
 
+    /* ---------- Kein Heranzoomen: schnelles Tippen bleibt Tippen, auch auf älteren iPads. Zwei Finger zoomen ebenfalls nicht. ---------- */
+    (() => {
+        let last = 0, sx = 0, sy = 0;
+        const typing = el => el && el.closest && el.closest('input, textarea, select, [contenteditable]');
+        document.addEventListener('touchstart', e => { if (e.touches.length > 1) e.preventDefault(); sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: false });
+        document.addEventListener('touchend', e => {
+            const now = Date.now(), c = e.changedTouches[0], tap = Math.abs(c.clientX - sx) < 12 && Math.abs(c.clientY - sy) < 12;
+            if (tap && now - last < 380 && e.cancelable && !typing(e.target)) { e.preventDefault(); const el = document.elementFromPoint(c.clientX, c.clientY) || e.target; if (el.click) el.click(); else el.dispatchEvent(new MouseEvent('click', { bubbles: true })); }
+            last = tap ? now : 0;
+        }, { passive: false });
+        for (const ev of ['gesturestart', 'gesturechange', 'dblclick']) document.addEventListener(ev, e => { if (!typing(e.target)) e.preventDefault(); }, { passive: false });
+    })();
+
     const ICONS = {
         back: 'M15 5l-7 7 7 7', menu: 'M4 7h16M4 12h16M4 17h16', close: 'M6 6l12 12M18 6L6 18', gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5',
         edit: 'M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4', full: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', star: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9L3.5 9.7l5.9-.8z',
@@ -200,6 +213,9 @@
 
     /* ---------- Der Rahmen einer Übung ---------- */
     const AUD_LVL = { demenz: 1, kinder: 1, senioren: 2, alle: 2 };
+    let gens = SK.ls.get('gens', {});
+    const saveGens = SK.debounce(() => SK.ls.set('gens', gens), 400);
+    SK.gensClear = () => { gens = {}; SK.ls.del('gens'); };
 
     SK.stage = (app, mod, arg) => {
         SK.recent.add(mod.id);
@@ -255,7 +271,7 @@
             else if (o.type === 'range') body.append(ui.range('', o.min, o.max, o.step || 1, cur, v => SK.opt(mod.id, o.k, undefined, v)));
             else body.append(ui.seg(o.choices.map(([v, l]) => [v, t(l)]), cur, v => SK.opt(mod.id, o.k, undefined, v)));
         }
-        if (!mod.render) body.append(ui.btn(t('Von vorn beginnen (alles wieder im Topf)'), () => { SK.pileReset(mod.id); SK.toast(t('Alles ist wieder im Topf.')); }));
+        if (!mod.render) body.append(ui.btn(t('Von vorn beginnen (alles wieder im Topf)'), () => { SK.pileReset(mod.id); for (const k in gens) if (k.startsWith(mod.id + ':')) delete gens[k]; saveGens(); SK.toast(t('Alles ist wieder im Topf.')); }));
         ui.sheet(t('Anpassen') + ': ' + t(mod.name), body, { onclose: done });
     };
 
@@ -328,7 +344,7 @@
         const next = () => {
             if (pos < hist.length - 1) { pos++; return show(); }
             let it = null;
-            if (mod.make) it = mod.make(ctx, lvl);
+            if (mod.make) it = mod.make.uniq ? fresh() : mod.make(ctx, lvl);
             else {
                 const items = SK.items(SK.modSrc(mod), { lvl: mod.lvl === false ? 0 : lvl, tag: mod.tag });
                 const d = SK.draw(mod.id, items);
@@ -338,6 +354,23 @@
             hist.push(it); pos = hist.length - 1;
             if (hist.length > 200) { hist.shift(); pos--; }
             show();
+        };
+        /* Neu erzeugte Aufgaben ohne Wiederholung: Das Gerät merkt sich je Übung und Stufe, was schon dran war.
+           Gibt es keine neue mehr (etwa bei der Uhr auf Stufe leicht), geht es mit einem Hinweis von vorn los. */
+        const fresh = () => {
+            const key = mod.id + ':' + lvl, mem = gens[key] || [], seen = new Set(mem);
+            let it = null, sig = '';
+            for (let i = 0; i < 300; i++) {
+                it = mod.make(ctx, lvl);
+                if (!it) return null;
+                sig = it.sig || JSON.stringify([it.head, it.q, it.a, it.label]);
+                if (!seen.has(sig)) break;
+                if (i === 299) { mem.length = 0; SK.toast(t('Alle Aufgaben dieser Stufe waren schon dran. Es geht von vorn los.')); }
+            }
+            mem.push(sig);
+            gens[key] = mem.slice(-3000);
+            saveGens();
+            return it;
         };
         const prev = () => { if (pos > 0) { pos--; show(); } };
         const solve = () => {
@@ -463,6 +496,7 @@
             row('💾', t('Sicherung'), () => SK.backup(), t('Alles Eigene als Datei speichern oder einspielen')),
             row('👤', t('Konto und Abgleich'), () => SK.sync.open(), SK.sync.label()),
             row('⚙️', t('Einstellungen'), () => SK.settings()),
+            SK.sync.canUpdate() ? row('🔄', t('Update'), () => SK.sync.updOpen(), SK.sync.upd ? '✨ ' + t('Neu: Schatzkiste %s', SK.sync.upd) : t('Installiert ist Schatzkiste %s.', SK.v)) : null,
             row('ℹ️', t('Über Schatzkiste'), () => SK.about()));
         const s = ui.sheet(t('Menü'), body);
     };
@@ -478,7 +512,7 @@
             SK.uiLangs.length > 1 ? h('h3', { text: t('Sprache') }) : null,
             SK.uiLangs.length > 1 ? ui.seg(SK.uiLangs.map(l => [l, ((window.SK_I18N || {})[l] || {})._name || 'Deutsch']), SK.lang, v => { SK.set.lang = v; SK.saveSet(); location.reload(); }) : null,
             h('h3', { text: t('Zurücksetzen') }),
-            ui.btn(t('Alle Ziehstapel leeren (alles wieder im Topf)'), () => { SK.pilesClear(); SK.toast(t('Alles ist wieder im Topf.')); }));
+            ui.btn(t('Alle Ziehstapel leeren (alles wieder im Topf)'), () => { SK.pilesClear(); SK.gensClear(); SK.toast(t('Alles ist wieder im Topf.')); }));
         ui.sheet(t('Einstellungen'), body);
     };
 

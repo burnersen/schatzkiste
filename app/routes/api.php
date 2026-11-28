@@ -29,7 +29,8 @@ $me = skCurrentUser();
 
 /** Was die App über das Konto wissen muss */
 function skMeOut(?array $me): array {
-    return ['setup' => !skHasUsers(), 'me' => $me ? ['id' => $me['id'], 'name' => $me['name'], 'admin' => $me['is_admin'], 'editor' => $me['editor'], 'csrf' => $me['csrf']] : null, 'v' => SK_VERSION];
+    return ['setup' => !skHasUsers(), 'me' => $me ? ['id' => $me['id'], 'name' => $me['name'], 'admin' => $me['is_admin'], 'editor' => $me['editor'], 'csrf' => $me['csrf']] : null, 'v' => SK_VERSION,
+            'upd' => (!$me || $me['is_admin']) && (!$me ? !skHasUsers() : true) && skUpdNewer(skUpdInfo()) ? skUpdInfo()['v'] : ''];
 }
 
 /** Ein Dokument lesen: [rev, data] */
@@ -66,6 +67,36 @@ if ($do === 'login') {
     $e = skLogin($str('name'), $str('pass'));
     if ($e !== '') skErr($e, 401);
     skOut(['ok' => true]);
+}
+
+/* ---------- Update. Der Administrator darf alles. Solange es noch gar kein Konto gibt, darf jeder nachsehen und die neueste
+   offizielle Version einspielen (das täte das automatische Update ohnehin), aber nicht zurückgehen oder die Automatik umstellen. ---------- */
+if (strpos($do, 'upd') === 0) {
+    $admin = $me && $me['is_admin'] && hash_equals($me['csrf'], (string)($_SERVER['HTTP_X_SK_CSRF'] ?? ''));
+    if (!$admin && skHasUsers()) skErr('Das darf nur der Administrator.', 403);
+    if (!$admin && !in_array($do, ['upd', 'upd_check', 'upd_install'], true)) skErr('Dafür braucht es ein Konto als Administrator.', 403);
+    $err = '';
+    try {
+        if ($do === 'upd_auto') skConfigSet('auto_update', !empty($in['on']));
+        elseif ($do === 'upd_check') skUpdCheck();
+        elseif ($do === 'upd_install' || $do === 'upd_rollback') {
+            $lock = @fopen(SK_DATA_DIR . '/update.lock', 'c');
+            if ($lock) flock($lock, LOCK_EX);
+            try {
+                if ($do === 'upd_install') {
+                    $info = skUpdCheck();
+                    if (!skUpdNewer($info)) throw new RuntimeException('already newest');
+                    skUpdInstall($info);
+                    $v = $info['v'];
+                } else $v = skUpdRollback();
+            } finally { if ($lock) { flock($lock, LOCK_UN); fclose($lock); } }
+            skOut(['ok' => true, 'v' => $v]);
+        } elseif ($do !== 'upd') skErr('Unbekannte Aktion.', 400);
+    } catch (RuntimeException $e) {
+        if ($do === 'upd_install' || $do === 'upd_rollback') skErr(skUpdMsg($e), 500);
+        $err = skUpdMsg($e);
+    }
+    skOut(skUpdStatus($admin, $err));
 }
 
 /* ---------- ab hier nur angemeldet ---------- */

@@ -112,6 +112,7 @@
             const l = namesOf();
             if (!l || !l.rec.names.length) { pane.replaceChildren(h('div', { class: 'fit', text: t('Noch keine Namen.') })); ui.fit(pane.firstChild, 120); return; }
             const items = l.rec.names.map(n => ({ id: n, x: n })), it = SK.draw('names:' + l.key, items), pi = SK.pileInfo('names:' + l.key, items);
+            if (SK.draw.wrapped) SK.toast(t('Alle waren dran. Es geht von vorn los.'));
             const el = h('div', { class: 'fit', text: it.x });
             pane.replaceChildren(el); ui.fit(el);
             sub.textContent = l.rec.name + ' · ' + pi.seen + ' / ' + pi.total;

@@ -73,6 +73,7 @@
     let toastT = 0;
     SK.toast = (msg, ms) => {
         const e = SK.$('#toast');
+        if (!e) return;
         e.textContent = msg; e.hidden = false;
         clearTimeout(toastT);
         toastT = setTimeout(() => { e.hidden = true; }, ms || 2600);

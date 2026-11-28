@@ -73,7 +73,7 @@
         coins.sort((a, b) => b - a);
         const sum = Math.round(coins.reduce((a, b) => a + b, 0) * 100) / 100;
         const node = () => grown(h('div', { class: 'coins' }, coins.map(c => h('span', { class: 'coin ' + (c >= 5 ? 'note' : c >= 1 ? 'euro' : c >= .1 ? 'gold' : 'copper'), text: c >= 1 ? c + ' ' + SK.loc('_money') : Math.round(c * 100) + ' ct' }))));
-        return { q: node, a: SK.money(sum), label: 'Wie viel Geld ist das?', say: t('Wie viel Geld ist das?') };
+        return { q: node, sig: coins.join(), a: SK.money(sum), label: 'Wie viel Geld ist das?', say: t('Wie viel Geld ist das?') };
     };
     const clockWords = (hh, m) => {
         const f = (window.SK_I18N || {})[SK.lang];
@@ -108,7 +108,7 @@
     G.uhr = (ctx, lvl) => {
         const hh = R(1, 12), m = lvl === 1 ? SK.pick([0, 30]) : lvl === 2 ? SK.pick([0, 15, 30, 45]) : R(0, 11) * 5;
         const dig = x => hh2(x) + ':' + String(m).padStart(2, '0'), hh2 = x => String(x).padStart(2, '0');
-        return { q: () => G.clockNode(hh, m), a: clockWords(hh, m), n: t('Auf der Digitaluhr: %s oder %s Uhr', dig(hh % 12), dig(hh % 12 + 12)), label: 'Wie spät ist es?', say: t('Wie spät ist es?') };
+        return { q: () => G.clockNode(hh, m), sig: hh + ':' + m, a: clockWords(hh, m), n: t('Auf der Digitaluhr: %s oder %s Uhr', dig(hh % 12), dig(hh % 12 + 12)), label: 'Wie spät ist es?', say: t('Wie spät ist es?') };
     };
 
     /* ---------- Wörter ---------- */
@@ -166,7 +166,7 @@
         if (s.length < 2) return null;
         const cells = []; for (let i = 0; i < colsN * rows; i++) cells.push(SK.pick(s).x);
         const target = s[0], n = cells.filter(c => c === target.x).length;
-        return { q: () => grid(cells, colsN, '', true), a: String(n), label: t('Wie oft ist %s zu sehen?', target.x + ' ' + target.a), say: t('Wie oft ist %s zu sehen?', target.a) };
+        return { q: () => grid(cells, colsN, '', true), sig: target.x + cells.join(), a: String(n), label: t('Wie oft ist %s zu sehen?', target.x + ' ' + target.a), say: t('Wie oft ist %s zu sehen?', target.a) };
     };
     G.unterschied = (ctx, lvl) => {
         const [colsN, rows] = [[3, 2], [4, 3], [5, 4]][lvl - 1];
@@ -185,7 +185,7 @@
             };
             return box;
         };
-        return { q: two, a: t('Reihe %s, Platz %s', Math.floor(i / colsN) + 1, i % colsN + 1), n: a[i] + ' → ' + b[i], label: 'Ein Symbol ist anders. Welches?', say: t('Ein Symbol ist anders. Welches?') };
+        return { q: two, sig: a.join() + i + b[i], a: t('Reihe %s, Platz %s', Math.floor(i / colsN) + 1, i % colsN + 1), n: a[i] + ' → ' + b[i], label: 'Ein Symbol ist anders. Welches?', say: t('Ein Symbol ist anders. Welches?') };
     };
     G.muster = (ctx, lvl) => {
         const pats = lvl === 1 ? ['AB', 'AAB', 'ABB'] : lvl === 2 ? ['ABC', 'AABB', 'ABAC', 'ABBC'] : ['ABCB', 'AABC', 'ABCD', 'ABACAD', 'AABBC'];
@@ -193,14 +193,14 @@
         const len = Math.max(7, pat.length * 2 + R(1, pat.length - 1)), seq = [];
         for (let i = 0; i <= len; i++) seq.push(s['ABCD'.indexOf(pat[i % pat.length])]);
         const last = seq.pop();
-        return { q: () => grid(seq.concat('❓'), Math.min(seq.length + 1, 6), 'pattern', true), a: last, label: 'Welches Zeichen kommt als nächstes?', say: t('Welches Zeichen kommt als nächstes?') };
+        return { q: () => grid(seq.concat('❓'), Math.min(seq.length + 1, 6), 'pattern', true), sig: seq.join() + last, a: last, label: 'Welches Zeichen kommt als nächstes?', say: t('Welches Zeichen kommt als nächstes?') };
     };
     G.stroop = (ctx, lvl) => {
         const cols = [['ROT', '#d11a1a'], ['BLAU', '#1d4ed8'], ['GRÜN', '#15803d'], ['GELB', '#e6b800'], ['SCHWARZ', '#111111'], ['LILA', '#7e22ce'], ['ORANGE', '#ea6a00']].slice(0, [4, 5, 7][lvl - 1]);
         const n = [1, 3, 6][lvl - 1], out = [];
         for (let i = 0; i < n; i++) { const w = SK.pick(cols), c = SK.pick(cols.filter(x => x !== w)); out.push([w, c]); }
         const node = () => grown(h('div', { class: 'stroop' }, out.map(([w, c]) => h('span', { text: t(w[0]), style: { color: c[1] } }))), 400);
-        return { q: node, a: out.map(([, c]) => t(c[0])).join(', '), label: 'Nicht lesen! Sagt die Farbe, in der das Wort geschrieben ist', say: ' ' };
+        return { q: node, sig: JSON.stringify(out), a: out.map(([, c]) => t(c[0])).join(', '), label: 'Nicht lesen! Sagt die Farbe, in der das Wort geschrieben ist', say: ' ' };
     };
 
     /* ---------- Merken ---------- */
@@ -220,7 +220,7 @@
         const n = ctx.opt('n', [5, 8, 12][lvl - 1]);
         const s = SK.sample(sym(), n), gone = SK.pick(s), rest = SK.shuffle(s.filter(x => x !== gone));
         const colsN = Math.ceil(Math.sqrt(n * 1.5));
-        return { q: () => grid(s.map(x => x.x), colsN, 'kim', true), coverQ: () => grid(rest.map(x => x.x), colsN, 'kim', true), a: gone.x + ' ' + gone.a, hideQ: true, solveLabel: 'Was fehlt?', label: 'Gut ansehen, dann verdecken: Ein Ding verschwindet', say: t('Gut ansehen. Gleich verschwindet ein Ding.') };
+        return { q: () => grid(s.map(x => x.x), colsN, 'kim', true), sig: s.map(x => x.x).sort().join() + gone.x, coverQ: () => grid(rest.map(x => x.x), colsN, 'kim', true), a: gone.x + ' ' + gone.a, hideQ: true, solveLabel: 'Was fehlt?', label: 'Gut ansehen, dann verdecken: Ein Ding verschwindet', say: t('Gut ansehen. Gleich verschwindet ein Ding.') };
     };
     G.koffer = ctx => {
         const st = ctx.state = ctx.state || { list: [] };
@@ -232,7 +232,15 @@
     };
 
     /* ---------- Ziehungen ---------- */
-    G.zahl = ctx => { const max = ctx.opt('max', 10); const it = SK.draw('zahl' + max, Array.from({ length: max }, (_, i) => ({ id: String(i + 1), x: String(i + 1) }))); return { q: it.x }; };
+    G.zahl = ctx => {
+        const max = ctx.opt('max', 10), items = Array.from({ length: max }, (_, i) => ({ id: String(i + 1), x: String(i + 1) }));
+        const it = SK.draw('zahl' + max, items), pi = SK.pileInfo('zahl' + max, items);
+        if (SK.draw.wrapped) SK.toast(t('Alle Zahlen waren dran. Es geht von vorn los.'));
+        return { q: it.x, count: t('%s von %s gezogen', pi.seen, pi.total) };
+    };
     G.muenze = () => ({ q: SK.rnd(2) ? [t('Kopf'), '🙂'] : [t('Zahl'), '1️⃣'] });
     G.janein = () => ({ q: SK.pick([t('Ja'), t('Nein'), t('Ja'), t('Nein'), t('Vielleicht')]) });
+
+    /* Diese Aufgaben entstehen jedes Mal neu. Damit nichts doppelt kommt, merkt sich der Rahmen (SK.cardStage), was schon dran war. */
+    for (const f of [G.rechnen, G.reihe, G.kette, G.einkauf, G.geld, G.uhr, G.saetze, G.suche, G.unterschied, G.muster, G.stroop, G.merkliste, G.kim]) f.uniq = true;
 })();

@@ -115,7 +115,9 @@ Als App speichern: am iPhone und iPad in Safari auf Teilen und „Zum Home-Bilds
 
 ## Updates
 
-Die App sieht höchstens alle 15 Minuten beim neuesten GitHub-Release nach und spielt eine neue Version von selbst ein, per Prüfsumme kontrolliert. Abschalten: `'auto_update' => false` in `data/config.php`.
+Im Menü unter **Update** steht, welche Version läuft. Dort lässt sich nach einer neuen Version suchen, sie per Knopfdruck einspielen und jederzeit zur vorigen zurückgehen. Die Release-Hinweise stehen gleich dabei. Das Fenster sieht der Administrator, und solange noch kein Konto angelegt ist, jeder (dann ohne Zurückgehen und ohne Schalter für die Automatik).
+
+Außerdem sieht die App höchstens alle 15 Minuten beim neuesten GitHub-Release nach und spielt eine neue Version von selbst ein, per Prüfsumme kontrolliert. Abschalten lässt sich das im Fenster **Update** oder mit `'auto_update' => false` in `data/config.php`.
 
 ## Aufbau
 

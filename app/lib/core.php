@@ -14,9 +14,9 @@ function skNotFound(): void {
  * Hier liegen der Stand der Updates und, sobald jemand Konten einrichtet, die Datenbank.
  * Was sich von Hand eintragen lässt, steht im Kopf der Datei.
  */
-function skConfig(): array {
+function skConfig(bool $reload = false): array {
     static $cfg = null;
-    if ($cfg !== null) return $cfg;
+    if ($cfg !== null && !$reload) return $cfg;
     $defaults = ['auto_update' => true];
     $file = SK_DATA_DIR . '/config.php';
     if (is_file($file)) {
