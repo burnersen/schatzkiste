@@ -1,5 +1,5 @@
 /* Schatzkiste – Inhalte bearbeiten: jede Sammlung anpassen (Einträge ausblenden, ändern, eigene hinzufügen, löschen),
-   eigene Übungen anlegen, Sammlungen als Text teilen, drucken. Mitgelieferte Dateien bleiben unberührt, alles Eigene liegt als Schicht darüber. */
+   eigene Übungen anlegen, Sammlungen als Text teilen. Gedruckt wird in print.js. Mitgelieferte Dateien bleiben unberührt, alles Eigene liegt als Schicht darüber. */
 'use strict';
 (() => {
     const SK = window.SK, t = SK.t, h = SK.h, ui = SK.ui, E = SK.edit = {};
@@ -138,39 +138,5 @@
                 s.close(); ui.refresh(); E.open(key);
             }, 'primary')] });
         name.focus();
-    };
-
-    /* ---------- Drucken: baut eine Druckansicht und ruft den Druckdialog des Geräts (dort auch „Als PDF sichern“) ---------- */
-    SK.print = {
-        open: preset => {
-            const ids = SK.colIds().filter(id => { const c = SK.col(id); return c && c.items.length; }).sort((a, b) => SK.colName(a).localeCompare(SK.colName(b), SK.lang));
-            const sel = h('select', {}, ids.map(id => h('option', { value: id, text: SK.colName(id), selected: id === preset })));
-            let layout = 'liste', sol = 'neben', size = 'gross', max = 40;
-            const go = () => {
-                const c = SK.col(sel.value);
-                let items = c.items;
-                if (max && items.length > max) items = SK.sample(items, max);
-                const page = h('div', { id: 'print', class: 'print ' + layout + ' ' + size });
-                page.append(h('h1', { text: c.name }));
-                if (layout === 'karten') page.append(h('div', { class: 'pcards' }, items.map(it => h('div', { class: 'pcard' }, h('b', { text: it.x }), sol !== 'ohne' && it.a ? h('small', { text: it.a }) : null))));
-                else {
-                    page.append(h('ol', {}, items.map(it => h('li', {}, h('span', { text: it.x }), sol === 'neben' && it.a ? h('em', { text: '  →  ' + it.a }) : null))));
-                    if (sol === 'ende' && items.some(it => it.a)) page.append(h('h2', { class: 'pbreak', text: t('Lösungen') }), h('ol', {}, items.map(it => h('li', { text: it.a || '–' }))));
-                }
-                SK.$$('#print').forEach(e => e.remove());
-                document.body.append(page);
-                s.close();
-                setTimeout(() => { window.print(); }, 150);
-            };
-            window.addEventListener('afterprint', () => SK.$$('#print').forEach(e => e.remove()), { once: true });
-            const s = ui.sheet(t('Drucken'), h('div', { class: 'form' },
-                ui.field(t('Sammlung'), sel),
-                h('h3', { text: t('Form') }), ui.seg([['liste', t('Liste')], ['karten', t('Karten zum Ausschneiden')]], layout, v => { layout = v; }),
-                h('h3', { text: t('Lösungen') }), ui.seg([['neben', t('daneben')], ['ende', t('am Ende')], ['ohne', t('ohne')]], sol, v => { sol = v; }),
-                h('h3', { text: t('Schrift') }), ui.seg([['normal', t('normal')], ['gross', t('groß')], ['riesig', t('sehr groß')]], size, v => { size = v; }),
-                h('h3', { text: t('Wie viele?') }), ui.seg([[20, '20'], [40, '40'], [100, '100'], [0, t('alle')]], max, v => { max = v; }),
-                h('p', { class: 'hint', text: t('Im Druckdialog lässt sich das Blatt auch als PDF speichern.') })),
-                { foot: [ui.btn(t('Drucken'), go, 'primary')] });
-        },
     };
 })();

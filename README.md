@@ -73,7 +73,7 @@
 - **Eigene Übungen anlegen:** in jeder Schublade unten.
 - **Die mitgelieferten Inhalte bleiben unberührt.** Eigenes liegt als Schicht darüber, Updates bringen Neues mit, ohne Eigenes anzufassen.
 - **Sicherung als Datei** (Menü → Sicherung): alles Eigene exportieren und auf einem anderen Gerät einspielen, zusammenführen oder ersetzen.
-- **Drucken:** jede Sammlung als Liste oder als Karten zum Ausschneiden.
+- **Drucken** (Menü → Drucken): Sammlungen per Suche finden, eine oder gleich mehrere anhaken und als PDF aufs Blatt bringen. Als Liste, zum Ausfüllen mit Schreibzeilen oder als Karten zum Ausschneiden, auf Wunsch mit Rückseiten für beidseitigen Druck. Einstellbar sind Lösungen (daneben, am Ende, eigenes Blatt, ohne), Schriftart, Schriftgröße, Zeilenabstand, Spalten, Hoch- oder Querformat, Anzahl, Reihenfolge und Stufe. Die Vorschau zeigt genau das Blatt, das aus dem Drucker kommt. Das PDF entsteht in der App selbst, auch offline, und lässt sich speichern, teilen oder direkt drucken.
 
 Das Textformat der Sammlungen:
 
@@ -129,8 +129,8 @@ app/assets/      die App im Browser:
                  content.js  Inhalte lesen, Eigenes darüber  look.js    Farbwelten, Kontrast, Schrift
                  ui.js       Startseite, Rahmen der Übungen  gen.js     erzeugte Aufgaben
                  tools.js    Würfel, Timer, Paare, Bingo …   runde.js   Gesprächsrunde, Lebensbuch, Stunde
-                 edit.js     Inhalte bearbeiten, Drucken     sync.js    Konto und Abgleich
-                 modules.js  alle Übungen, eine Zeile je Übung
+                 edit.js     Inhalte bearbeiten              sync.js    Konto und Abgleich
+                 print.js    Drucken: Suche, Vorschau, PDF   modules.js alle Übungen, eine Zeile je Übung
 app/content/     die mitgelieferten Inhalte, Textdateien je Sprache (de.*.txt)
 tools/           Release bauen, Inhalte, Logik, Server und Übersetzungen prüfen
 docs/            Bilder und das Konzept

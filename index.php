@@ -22,7 +22,7 @@ error_reporting(E_ALL);
 ini_set('display_errors', '0');
 date_default_timezone_set('Europe/Berlin');
 
-define('SK_VERSION', '1.1.0');
+define('SK_VERSION', '1.2.0');
 define('SK_ROOT', __DIR__);
 define('SK_APP', SK_ROOT . '/app');
 define('SK_DATA_DIR', SK_ROOT . '/data');

@@ -14,7 +14,7 @@ global.Element = El;
 global.document = { documentElement: Object.assign(new El(), { dataset: { v: 'test', content: '{}', langs: '["de"]' } }), createElement: () => new El(), createElementNS: () => new El(), getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], addEventListener() {} };
 global.localStorage = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } };
 global.matchMedia = () => ({ matches: false, addEventListener() {} });
-for (const f of ['core.js', 'store.js', 'content.js', 'gen.js']) (0, eval)(fs.readFileSync(path.join(A, f), 'utf8'));
+for (const f of ['core.js', 'store.js', 'content.js', 'gen.js', 'print.js']) (0, eval)(fs.readFileSync(path.join(A, f), 'utf8'));
 const SK = global.SK;
 SK.ui = { fit() {} };
 
@@ -94,6 +94,68 @@ for (const lvl of [1, 2, 3]) {
             n++;
         } catch (e) { ok(false, `Generator ${g} Stufe ${lvl}: ${e.message}`); }
     }
+}
+
+/* Drucken: Auswahl, Suche und das PDF. Ohne Browser gibt es keine Zeichenfläche, Emojis fallen hier also weg (lost zählt sie). */
+SK.DRAWERS = { wort: { e: '', name: 'Wörter und Sprache' }, runde: { e: '', name: 'Gesprächsrunde und Biografie' }, wissen: { e: '', name: 'Wissen und Raten' } };
+SK.builtinMods = [{ id: 'sprichwoerter', d: 'wort', name: 'Sprichwörter ergänzen', src: 'sprichwoerter' }, { id: 'quiz', d: 'wissen', name: 'Quiz', src: 'quiz' }];
+{
+    const P = SK.print, pdf = SK.pdf;
+    const o0 = pdf.norm({ form: 'quatsch', sol: 'rueck', cols: 9, size: 99, per: 7, font: 'x' });
+    ok(o0.form === 'liste' && o0.sol === 'neben' && o0.cols === 3 && o0.size === 2.6 && o0.per === 8 && o0.font === 'helvetica', 'Druck: ungültige Einstellungen werden berichtigt');
+    ok(pdf.norm({ form: 'linien', sol: 'neben' }).sol === 'blatt', 'Druck: zum Ausfüllen stehen die Lösungen nie daneben');
+    const cat = P.catalog();
+    ok(cat.length > 100 && cat.every(e => e.n > 0), 'Druck: Katalog aller Sammlungen');
+    const hit = P.search(cat, 'sprichw', '');
+    ok(hit.length && hit[0].e.id === 'sprichwoerter' && !hit[0].hits, 'Druck: Suche findet Sammlung am Namen');
+    ok(P.search(cat, 'sprichw', 'wissen').every(x => x.e.d === 'wissen'), 'Druck: Suche mit Schublade als Filter');
+    ok(P.search(cat, 'bellende hunde', '').some(x => x.e.id === 'sprichwoerter' && x.hits > 0), 'Druck: Suche findet auch Einträge');
+    ok(P.search(cat, 'xyzqqq', '').length === 0, 'Druck: Suche ohne Treffer');
+    const order = new Map();
+    const d1 = P.buildDocs(['sprichwoerter'], pdf.norm({ max: 20 }), order), d2 = P.buildDocs(['sprichwoerter'], pdf.norm({ max: 20 }), order);
+    ok(d1[0].items.length === 20 && d1[0].items.map(i => i.id).join() === d2[0].items.map(i => i.id).join(), 'Druck: gemischte Auswahl bleibt stehen, bis neu gemischt wird');
+    const dr = P.buildDocs(['sprichwoerter'], pdf.norm({ max: 5, order: 'reihe' }), order);
+    ok(dr[0].items.map(i => i.id).join() === SK.items('sprichwoerter').slice(0, 5).map(i => i.id).join(), 'Druck: Reihenfolge wie in der Sammlung');
+    ok(P.buildDocs(['sprichwoerter'], pdf.norm({ max: 0, lvl: 1 }), order)[0].items.every(i => i.lvl === 1), 'Druck: Filter nach Stufe');
+    ok(P.buildDocs(['gibt-es-nicht'], pdf.norm({}), order).length === 0, 'Druck: unbekannte Sammlung wird übergangen');
+
+    /** Prüft die Datei: Kopf, Querverweise zeigen auf die richtigen Stellen, Seitenzahl stimmt */
+    const valid = (bytes, pages) => {
+        const s = Buffer.from(bytes).toString('latin1');
+        if (!s.startsWith('%PDF-1.4') || !s.trimEnd().endsWith('%%EOF')) return 'Kopf oder Ende fehlt';
+        const x = +s.match(/startxref\n(\d+)/)[1];
+        if (!s.startsWith('xref', x)) return 'startxref zeigt daneben';
+        const offs = [...s.slice(x).matchAll(/^(\d{10}) 00000 n /gm)].map(m => +m[1]);
+        if (!offs.length || !offs.every((at, i) => s.startsWith((i + 1) + ' 0 obj', at))) return 'Querverweis zeigt daneben';
+        if (+s.match(/\/Count (\d+)/)[1] !== pages || (s.match(/\/Type \/Page /g) || []).length !== pages) return 'Seitenzahl stimmt nicht';
+        return '';
+    };
+    const data = (ids, o) => ({ docs: P.buildDocs(ids, pdf.norm(o), order), opt: o, brand: 'Schatzkiste', page: (i, k) => 'Seite ' + i + ' von ' + k });
+    const inside = lay => lay.ops.every(p => p.every(op => op.k === 'l' ? op.x1 >= 0 && op.x2 <= lay.width + .1 && op.y1 >= 0 && op.y2 <= lay.height : op.x >= 0 && op.x <= lay.width && op.y >= 0 && op.y <= lay.height));
+    const texts = lay => lay.ops.map(p => p.filter(op => op.k === 't').map(op => op.s).join(' ')).join(' ');
+    const l1 = pdf.layout(data(['sprichwoerter'], { max: 10, order: 'reihe', size: 1 }));
+    ok(l1.pages === 1 && valid(l1.bytes(), 1) === '', 'Druck: eine Liste ergibt ein gültiges PDF mit einer Seite' + valid(l1.bytes(), 1));
+    const first = SK.items('sprichwoerter')[0];
+    ok(texts(l1).includes(first.x.split(' ')[0]) && texts(l1).includes(first.a.split(' ')[0]) && texts(l1).includes('10.'), 'Druck: Text, Lösung und Nummer stehen auf dem Blatt');
+    ok(!texts(pdf.layout(data(['sprichwoerter'], { max: 3, order: 'reihe', sol: 'ohne' }))).includes(SK.items('sprichwoerter')[0].a), 'Druck: ohne Lösungen steht keine Lösung da');
+    ok(pdf.layout(data(['sprichwoerter'], { form: 'karten', per: 8, max: 20 })).pages === 3, 'Druck: 20 Karten zu je 8 ergeben 3 Seiten');
+    ok(pdf.layout(data(['sprichwoerter'], { form: 'karten', per: 8, max: 20, sol: 'rueck' })).pages === 6, 'Druck: mit Rückseiten doppelt so viele Seiten');
+    ok(pdf.layout(data(['sprichwoerter', 'quiz'], { max: 5, newpage: true })).pages === 2, 'Druck: jede Sammlung auf einem neuen Blatt');
+    ok(pdf.layout(data(['sprichwoerter', 'quiz'], { max: 5 })).pages === 1, 'Druck: mehrere Sammlungen hintereinander auf einem Blatt');
+    const lb = pdf.layout(data(['sprichwoerter'], { max: 5, sol: 'blatt', num: false }));
+    ok(lb.pages === 2 && texts(lb).includes('1.'), 'Druck: Lösungsblatt auf eigener Seite, Nummern kommen dann von selbst');
+    ok(pdf.layout({ docs: [], opt: {} }).pages === 1 && valid(pdf.layout({ docs: [], opt: {} }).bytes(), 1) === '', 'Druck: ohne Auswahl ein leeres, gültiges Blatt');
+    const odd = pdf.layout({ docs: [{ name: 'Sonder (Klammer) \\ Zeichen', items: [{ x: 'Łódź „Gänsefüßchen“ … € ½ ' + 'Donaudampfschifffahrtsgesellschaftskapitän'.repeat(6), a: '🍎' }, { x: '', a: '' }] }], opt: { cols: 3, size: 2.6 } });
+    ok(valid(odd.bytes(), odd.pages) === '' && inside(odd) && texts(odd).includes('Lódz') && odd.lost === 1, 'Druck: Sonderzeichen, Klammern und überlange Wörter');
+    let combos = 0, bad = '';
+    for (const form of ['liste', 'linien', 'karten']) for (const sol of pdf.SOLS[form]) for (const cols of [1, 2, 3]) for (const land of [false, true]) for (const size of [.7, 1.3, 2.6]) {
+        const o = { form, sol, cols, land, size, per: [2, 6, 12][cols - 1], lines: cols, max: 30, space: [.5, 1, 2][cols - 1], font: ['helvetica', 'times', 'courier'][cols - 1] };
+        try { const lay = pdf.layout(data(['sprichwoerter', 'leben-elternhaus'], o)), v = valid(lay.bytes(), lay.pages); if (v || !inside(lay)) bad = JSON.stringify(o) + ' ' + (v || 'Zeichnung außerhalb des Blatts'); } catch (e) { bad = JSON.stringify(o) + ' ' + e.message; }
+        combos++;
+    }
+    ok(!bad, 'Druck: alle ' + combos + ' Kombinationen der Einstellungen ergeben ein gültiges PDF ' + bad);
+    const all = pdf.layout(data(cat.map(e => e.id), { max: 0, cols: 2, size: .8, order: 'reihe' }));
+    ok(all.pages > 100 && valid(all.bytes(), all.pages) === '', 'Druck: alle Sammlungen auf einmal');
 }
 console.log(`${n} Prüfungen, ${fails} Fehler`);
 process.exit(fails ? 1 : 0);
