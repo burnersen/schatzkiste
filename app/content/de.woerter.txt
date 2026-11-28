@@ -599,7 +599,6 @@ im Hafen
 [wer-kinder] Wer? (für Kinder)
 Ein freches Eichhörnchen
 Eine müde Eule
-Ein kleiner Roboter
 Eine Piratin
 Ein Ritter ohne Pferd
 Eine Maus mit Mütze
@@ -608,9 +607,6 @@ Eine Hexe, die nicht zaubern kann
 Ein Astronaut
 Eine singende Giraffe
 Ein Dino
-Eine Feuerwehrfrau
-Ein Bäcker
-Eine Meerjungfrau
 Ein Zwerg
 Ein Pinguin
 Eine Ballerina
@@ -619,20 +615,11 @@ Ein Detektiv
 Eine Schildkröte
 
 [wo-kinder] Wo? (für Kinder)
-auf dem Spielplatz
 im Kindergarten
-im Zirkus
 auf einem Piratenschiff
-im Zoo
-in einer Höhle
 auf dem Bauernhof
 im Baumhaus
-in der Schule
-auf einer einsamen Insel
-im Schwimmbad
-auf dem Jahrmarkt
 im Schloss
-auf einer Wolke
 im Dschungel
 im Zug
 unter dem Bett
@@ -693,26 +680,19 @@ ein Stück Hefe | 0,30
 ein Päckchen Pudding | 0,70
 
 [pantomime] Begriffe für Pantomime
-Fenster putzen
-Wäsche aufhängen
 Kartoffeln schälen
 Teig kneten
 Kaffee mahlen
 Suppe kosten
 Strümpfe stopfen
 Einen Faden einfädeln
-Holz hacken
 Rasen mähen
 Blumen gießen
 Einen Brief schreiben
 Die Zeitung lesen
-Walzer tanzen
 Am Klavier spielen
 Geige spielen
 Einen Chor dirigieren
-Kegeln
-Angeln
-Schlittschuh laufen
 Einen Schneemann bauen
 Fahrrad fahren
 Auto fahren
@@ -745,10 +725,7 @@ Einen Apfel pflücken
 Heu wenden
 Eine Kuh melken
 Ein Pferd reiten
-Hühner füttern
-Schwimmen
 Rudern
-Bergsteigen
 Marschieren
 Ein Geschenk auspacken
 Die Uhr aufziehen
@@ -765,7 +742,6 @@ Eine Torte anschneiden
 Pfannkuchen wenden
 
 [pantomime-kinder] Begriffe für Kinder
-Zähne putzen
 Schaukeln
 Rutschen
 Roller fahren
@@ -773,8 +749,6 @@ Seifenblasen pusten
 Einen Ball fangen
 Ein Eis schlecken
 Einen Turm bauen
-Malen
-Schlafen
 Hüpfen wie ein Frosch
 Schleichen wie eine Katze
 Fliegen wie ein Vogel

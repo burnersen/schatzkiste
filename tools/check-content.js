@@ -34,7 +34,7 @@ for (const f of files) {
         const body = line.replace(TAGS, '').trim(), x = body.split(/\s+\|\s+/)[0], n = norm(x);
         if (!n && !/\p{Extended_Pictographic}/u.test(x)) { err(where + ' leerer Eintrag'); out.push(raw); return; }
         const key = n || x;
-        if (/\s\|\s*$/.test(body) || /^\|/.test(body)) err(where + ' leere Lösung: ' + line);
+        if (/\s\|\s*$/.test(body) || /^\|/.test(body)) err(where + ' leere Lösung am Zeilenende: ' + line);
         if (seenIn[cur].has(key)) { if (fix) { removed++; return; } err(where + ' doppelt in [' + cur + '] (schon in ' + seenIn[cur].get(key) + '): ' + x); }
         else if (n.split(' ').length >= 4 && seenAll.has(key) && !shareOk(seenAll.get(key).col, cur)) { if (fix) { removed++; return; } err(where + ' doppelt: [' + cur + '] und [' + seenAll.get(key).col + '] (' + seenAll.get(key).where + '): ' + x); }
         seenIn[cur].set(key, where);
@@ -55,7 +55,7 @@ for (const m of mods.matchAll(/^\s*M\('([a-z0-9\-]+)'[^\n]*$/gm)) {
     const k = line.match(/srcK: '([a-z0-9\-]+)'/); if (k) need.add(k[1]);
 }
 for (const src of [mods, 'gen.js', 'tools.js', 'runde.js'].map((s, i) => i ? fs.readFileSync(path.join(__dirname, '..', 'app', 'assets', s), 'utf8') : s)) {
-    for (const m of src.matchAll(/SK\.items\(\[?((?:'[a-z0-9\-]+'(?:,\s*)?)+)\]?/g)) for (const id of m[1].matchAll(/'([a-z0-9\-]+)'/g)) need.add(id[1]);
+    for (const m of src.matchAll(/SK\.items\(\[?((?:'[a-z0-9\-]+'(?:,\s*)?)+)\]?/g)) for (const id of m[1].matchAll(/'([a-z0-9\-]+)'/g)) if (!id[1].endsWith('-')) need.add(id[1]);
 }
 if (lang === 'de') for (const id of need) if (!cols[id]) err('Sammlung [' + id + '] fehlt (wird von einer Übung gebraucht)');
 

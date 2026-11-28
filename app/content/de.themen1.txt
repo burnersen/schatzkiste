@@ -1,0 +1,350 @@
+# Schatzkiste – Themenwelten, Teil 1: Jahreslauf und Feste, Natur
+# [themen]: Kennung | Name | Suchwörter (darüber findet die Runde passende Sprichwörter, Lieder, Rätsel und Quizfragen)
+# [thema-<Kennung>]: ohne Schlagwort eine Erzählfrage, sonst #einstieg #bio #sinne #aktiv #schluss
+
+[themen] Themenwelten
+fruehling | 🌷 Frühling | frühling, frühjahr, mai, märz, april, lenz, knospe, tulpe, veilchen, kuckuck, schwalbe, blüh
+sommer | ☀️ Sommer | sommer, sonne, juli, august, juni, baden, heu, erdbeer, kirsche, hitze, ferien, eis
+herbst | 🍂 Herbst | herbst, oktober, november, september, laub, blätter, ernte, kastanie, drachen, nebel, pilz, kürbis
+winter | ❄️ Winter | winter, schnee, eis, frost, januar, februar, dezember, schlitten, kalt, ofen, schneemann
+weihnachten | 🎄 Advent und Weihnachten | weihnacht, advent, nikolaus, tannenbaum, christ, heiligabend, krippe, plätzchen, lebkuchen, stollen, kerze, bescherung
+ostern | 🐣 Ostern | ostern, oster, osterhase, ei, eier, lamm, karfreitag, pfingsten
+fasching | 🎭 Fasching und Karneval | fasching, karneval, fastnacht, verkleid, kostüm, narr, maske, krapfen, berliner, rosenmontag, clown
+geburtstag | 🎂 Geburtstag | geburtstag, torte, kerze, geschenk, gratul, ständchen, jubiläum, feier
+hochzeit | 💒 Hochzeit | hochzeit, braut, bräutigam, ehe, trauung, verlob, ring, polterabend, schleier, heirat
+feste | 🎡 Jahrmarkt und Volksfest | jahrmarkt, kirmes, volksfest, schützenfest, karussell, zirkus, rummel, fest, mandeln, maibaum
+garten | 🌻 Garten | garten, blume, beet, rose, tulpe, gieß, spaten, harke, gemüse, obst, biene, apfelbaum, säen, ernte
+wald | 🌲 Wald | wald, baum, eiche, tanne, pilz, reh, hirsch, fuchs, förster, jäger, moos, specht, holz
+meer | 🌊 Meer und Strand | meer, see, strand, schiff, welle, möwe, muschel, fisch, hafen, matrose, kapitän, insel, nordsee, ostsee
+berge | ⛰️ Berge und Wandern | berg, alpen, gipfel, wander, alm, hütte, tal, zugspitze, rucksack, edelweiß, seilbahn
+wetter | 🌦️ Wetter | wetter, regen, sonne, wind, sturm, gewitter, blitz, donner, schnee, nebel, regenbogen, wolke, hagel
+tiere | 🐾 Tiere | tier, hund, katze, vogel, pferd, maus, hase, igel, fuchs, elefant, storch, biene, fisch
+bauernhof | 🚜 Bauernhof und Landleben | bauer, bauernhof, kuh, schwein, huhn, hahn, pferd, stall, heu, ernte, feld, melken, knecht, magd, traktor, dresch
+voegel | 🐦 Vögel | vogel, vögel, amsel, meise, spatz, schwalbe, storch, kuckuck, nest, taube, eule, lerche, nachtigall, specht
+hundkatze | 🐕 Hund und Katze | hund, katze, kater, dackel, pudel, welpe, kätzchen, schäferhund, maus, bellen
+blumen | 💐 Blumen | blume, rose, tulpe, nelke, veilchen, flieder, strauß, vase, maiglöckchen, sonnenblume, löwenzahn, blüh
+
+[thema-fruehling] Frühling
+Woran merken Sie, dass der Frühling kommt? #einstieg
+Welche Farbe hat der Frühling für Sie? #einstieg
+Welche Blumen blühen im Frühling zuerst?
+Welche Vögel kommen im Frühling zurück?
+Was haben Sie im Frühling im Garten als Erstes getan?
+Was gehört für Sie zu einem Frühlingsspaziergang?
+Welche Frühlingslieder kennen Sie?
+Was bedeutet der Ausdruck „Frühlingsgefühle“?
+Was haben Sie als Kind im Frühling draußen gespielt? #bio
+Wann durften Sie die Kniestrümpfe wieder anziehen? #bio
+Gab es bei Ihnen einen Tanz in den Mai oder einen Maibaum? #bio
+Was duftet nach Frühling? Wir riechen an Zweigen, Erde oder Blüten. | Flieder, Hyazinthen, ein Topf frische Erde, Birkenzweige #sinne
+Wir ergänzen: „Im Märzen der Bauer …“ und singen das Lied. #aktiv
+Was nehmen Sie sich für diesen Frühling vor? #schluss
+
+[thema-sommer] Sommer
+Was ist für Sie das Schönste am Sommer? #einstieg
+Wie hört sich ein Sommertag an? #einstieg
+Wo haben Sie im Sommer gebadet?
+Was haben Sie an heißen Tagen getrunken und gegessen?
+Welches Obst gab es im Sommer frisch?
+Was haben Sie an langen Sommerabenden gemacht?
+Wie schützt man sich vor der Hitze?
+Was gehört in eine Badetasche?
+Wie haben Sie die großen Ferien verbracht? #bio
+Wo haben Sie schwimmen gelernt? #bio
+Welches Sommergewitter haben Sie nie vergessen? #bio
+Was hat ein Eis gekostet, und welche Sorte nahmen Sie? #bio
+Wie fühlt sich Sommer an? Wir halten die Hände in warmes und kühles Wasser. | Zwei Schüsseln Wasser, ein Fächer, Sonnencreme zum Riechen #sinne
+Wir sammeln Wörter mit „Sommer“: Sommerkleid, Sommerfest … #aktiv
+Welcher Sommer war Ihr schönster? #schluss
+
+[thema-herbst] Herbst
+Mögen Sie den Herbst, oder macht er Sie wehmütig? #einstieg
+Was wird im Herbst geerntet?
+Was haben Sie im Herbst gesammelt?
+Was kann man aus Kastanien und Eicheln basteln?
+Was gehört zu einem Herbstspaziergang?
+Welche Arbeiten standen im Herbst an, in Haus und Garten?
+Was kommt im Herbst auf den Tisch?
+Wie haben Sie Erntedank gefeiert? #bio
+Haben Sie Drachen steigen lassen? Wer hat ihn gebaut? #bio
+Was wurde bei Ihnen für den Winter eingekocht und eingelagert? #bio
+Wie raschelt und riecht der Herbst? Wir fühlen Laub, Kastanien und Nüsse. | Ein Korb mit Laub, Kastanien, Eicheln, Walnüssen, einem Apfel #sinne
+Wir singen „Bunt sind schon die Wälder“. #aktiv
+Was macht einen dunklen Herbstabend gemütlich? #schluss
+
+[thema-winter] Winter
+Was fällt Ihnen zum Winter als Erstes ein? #einstieg
+Sind Sie ein Wintermensch? #einstieg
+Wie hat man sich früher im Winter warm gehalten?
+Was haben Sie im Winter angezogen?
+Was haben Kinder im Schnee gespielt?
+Was hat man an langen Winterabenden gemacht?
+Was kommt im Winter auf den Tisch?
+Welche Tiere sieht man im Winter, und welche schlafen?
+Wo sind Sie gerodelt oder Schlittschuh gelaufen? #bio
+Wer hat bei Ihnen morgens den Ofen angeheizt? #bio
+Erinnern Sie sich an einen besonders strengen Winter? #bio
+Hatten Sie Eisblumen am Fenster? #bio
+Wie fühlt sich Kälte an? Wir fühlen Eiswürfel und wärmen die Hände am Kirschkernkissen. | Eiswürfel in einer Schale, Wollhandschuhe, Wärmflasche #sinne
+Wir bauen einen Schneemann aus Wörtern: Was braucht man alles dazu? #aktiv
+Was ist das Schöne daran, wenn es draußen kalt ist? #schluss
+
+[thema-weihnachten] Advent und Weihnachten
+Woran denken Sie beim Wort Weihnachten zuerst? #einstieg
+Wonach riecht Weihnachten? #einstieg
+Wie wurde bei Ihnen der Advent begangen?
+Welche Plätzchen wurden gebacken?
+Wie sah Ihr Weihnachtsbaum aus?
+Was gab es am Heiligabend zu essen, was an den Feiertagen?
+Welche Weihnachtslieder wurden gesungen?
+Wer kam bei Ihnen: der Weihnachtsmann oder das Christkind?
+Wie lief die Bescherung in Ihrer Kindheit ab? #bio
+Mussten Sie ein Gedicht aufsagen? Können Sie es noch? #bio
+Wie haben Sie Weihnachten mit Ihren eigenen Kindern gefeiert? #bio
+Wir riechen Weihnachtsgewürze und raten. | Zimtstange, Nelken, Anis, Orangenschale, Tannenzweig #sinne
+Wir sagen zusammen „Von drauß' vom Walde komm ich her“. #aktiv
+Was wünschen Sie sich und den anderen zu Weihnachten? #schluss
+
+[thema-ostern] Ostern
+Was gehört für Sie zu Ostern? #einstieg
+Welche Farben hat Ostern? #einstieg
+Wo wurden die Eier versteckt?
+Was gab es an Ostern zu essen?
+Welche Osterbräuche kennen Sie? Osterfeuer, Osterwasser, Eierrollen?
+Was wurde zu Ostern gebacken?
+Warum bringt ausgerechnet ein Hase die Eier?
+Wie haben Sie als Kind Ostern erlebt? #bio
+Was haben Sie am Karfreitag gegessen, was durfte man nicht? #bio
+Gab es zu Ostern neue Kleider oder Schuhe? #bio
+Wohin ging der Osterspaziergang? #bio
+Wir fühlen und betrachten Ostersachen. | Ausgeblasene Eier, Zweige mit Kätzchen, ein Osternest mit Moos #sinne
+Wir ergänzen den Osterspaziergang: „Vom Eise befreit sind …“ #aktiv
+Was bedeutet Ostern für Sie: Fest des Frühlings, der Familie, des Glaubens? #schluss
+
+[thema-fasching] Fasching und Karneval
+Sagen Sie Fasching, Karneval oder Fastnacht? #einstieg
+Verkleiden Sie sich gern? #einstieg
+Als was haben Sie sich früher verkleidet?
+Woraus wurden Kostüme gemacht?
+Welche Lieder wurden gesungen und geschunkelt?
+Was gab es zu essen und zu trinken?
+Wie ruft man bei Ihnen: Helau, Alaaf oder etwas anderes?
+Was passiert am Aschermittwoch?
+Wie wurde bei Ihnen im Ort gefeiert? #bio
+Welches Kostüm war Ihr schönstes? #bio
+Gab es einen Kinderfasching oder einen Maskenball? #bio
+Haben Sie einmal einen Umzug gesehen oder mitgemacht? #bio
+Wir setzen Hüte auf und betrachten uns. | Hüte, Tücher, Luftschlangen, eine rote Nase, ein Spiegel #sinne
+Wir erfinden einen Trinkspruch und schunkeln zu einem Lied. #aktiv
+Warum tut es gut, einmal im Jahr närrisch zu sein? #schluss
+
+[thema-geburtstag] Geburtstag
+In welchem Monat haben Sie Geburtstag? #einstieg
+Feiern Sie gern Geburtstag? #einstieg
+Was gehört zu einem richtigen Geburtstag?
+Welchen Kuchen wünschen Sie sich?
+Welche Geburtstagslieder kennen Sie?
+Was schenkt man, was schenkt man besser nicht?
+Wie gratuliert man richtig?
+Welche runden Geburtstage feiert man besonders?
+Wie wurde Ihr Geburtstag in der Kindheit gefeiert? #bio
+Welches Geburtstagsgeschenk war Ihr schönstes? #bio
+Welcher Geburtstag war Ihr schönstes Fest? #bio
+Wie haben Sie die Geburtstage Ihrer Kinder gefeiert? #bio
+Wir zünden eine Kerze an und riechen am Kuchen. | Eine Kerze, ein Stück Kuchen, Geschenkpapier zum Rascheln #sinne
+Wir singen „Hoch soll er leben“ für alle, die diesen Monat Geburtstag haben. #aktiv
+Was wünschen Sie sich zu Ihrem nächsten Geburtstag? #schluss
+
+[thema-hochzeit] Hochzeit
+Auf wie vielen Hochzeiten waren Sie in Ihrem Leben? #einstieg
+Was gehört zu einer Hochzeit unbedingt dazu? #einstieg
+Welche Hochzeitsbräuche kennen Sie?
+Was trug die Braut, was der Bräutigam?
+Was gab es beim Hochzeitsessen?
+Welche Musik wurde gespielt?
+Was bekam ein Brautpaar geschenkt?
+Was bedeuten silberne, goldene und diamantene Hochzeit?
+Wie haben Sie Ihre eigene Hochzeit erlebt? #bio
+Wer hat Ihr Kleid oder Ihren Anzug ausgesucht? #bio
+Was ist auf Ihrer Hochzeit Lustiges passiert? #bio
+Welche Hochzeit in der Familie war die schönste? #bio
+Wir betrachten Hochzeitsfotos und fühlen Spitze und Schleier. | Hochzeitsfotos, ein Stück Spitze oder Tüll, ein Sträußchen #sinne
+Wir ergänzen: „Drum prüfe, wer sich ewig bindet …“ #aktiv
+Was wünschen Sie einem Brautpaar von heute? #schluss
+
+[thema-feste] Jahrmarkt und Volksfest
+Wie heißt das Volksfest bei Ihnen zu Hause? #einstieg
+Wonach riecht ein Jahrmarkt? #einstieg
+Welche Buden und Karussells gab es?
+Was haben Sie auf dem Jahrmarkt gegessen?
+Was konnte man gewinnen?
+Welche Musik hörte man?
+Was war das Aufregendste auf dem Rummel?
+Wer kam alles zusammen, wenn im Ort gefeiert wurde?
+Womit sind Sie am liebsten gefahren? #bio
+Wie viel Geld bekamen Sie für den Jahrmarkt mit? #bio
+Hat Ihnen jemand etwas geschossen oder ein Lebkuchenherz geschenkt? #bio
+Waren Sie im Zirkus? Was hat Sie beeindruckt? #bio
+Wir kosten Jahrmarktsdüfte. | Gebrannte Mandeln, Zuckerwatte, ein Lebkuchenherz #sinne
+Wir drehen eine Runde Kettenkarussell im Sitzen: Arme ausbreiten und schwingen. #aktiv
+Welches Fest würden Sie gern noch einmal besuchen? #schluss
+
+[thema-garten] Garten
+Was ist für Sie das Schönste an einem Garten? #einstieg
+Was wuchs in Ihrem Garten?
+Welche Arbeiten fallen im Garten übers Jahr an?
+Welche Gartengeräte braucht man?
+Was macht man gegen Schnecken und Unkraut?
+Welche Blumen mögen Sie am liebsten?
+Was kann man aus dem Garten alles einkochen?
+Wer hat Ihnen das Gärtnern beigebracht? #bio
+Was war Ihr ganzer Stolz im Garten? #bio
+Gab es eine Laube oder Bank, auf der Sie gern saßen? #bio
+Was haben Sie als Kind im Garten genascht? #bio
+Wir reiben Kräuter zwischen den Fingern und riechen daran. | Petersilie, Schnittlauch, Minze, Lavendel, Tomatenkraut, eine Handvoll Erde #sinne
+Wir sammeln Gartenwörter von A bis Z. #aktiv
+Was würden Sie heute pflanzen, wenn Sie ein Beet hätten? #schluss
+
+[thema-wald] Wald
+Wann waren Sie zuletzt im Wald? #einstieg
+Wie riecht es im Wald? #einstieg
+Welche Bäume kennen Sie?
+Welche Pilze kennen Sie, und welche lässt man stehen?
+Welche Berufe gibt es im Wald?
+Welche Märchen spielen im Wald?
+Sind Sie als Kind in den Wald gegangen? Was haben Sie dort gemacht? #bio
+Haben Sie Holz, Beeren oder Pilze geholt? #bio
+Haben Sie sich einmal im Wald verlaufen? #bio
+Welcher Wald ist Ihnen der liebste? #bio
+Wir fühlen und riechen den Wald. | Tannenzapfen, Rinde, Moos, ein Tannenzweig, ein Stück Harz #sinne
+Wir machen Waldgeräusche: Specht klopfen, Kuckuck rufen, Blätter rascheln. #aktiv
+Was tut Ihnen am Wald gut? #schluss
+
+[thema-meer] Meer und Strand
+Wer von Ihnen hat das Meer gesehen? #einstieg
+Wie klingt das Meer? #einstieg
+Was findet man am Strand?
+Was braucht man für einen Tag am Meer?
+Welche Tiere leben im und am Meer?
+Was ist der Unterschied zwischen Nordsee und Ostsee?
+Was sind Ebbe und Flut?
+Welche Seemannslieder kennen Sie?
+Wo haben Sie Urlaub am Meer gemacht? #bio
+Sind Sie einmal mit einem Schiff gefahren? #bio
+Was haben Sie vom Strand mit nach Hause gebracht? #bio
+Wir fühlen Sand und halten eine Muschel ans Ohr. | Eine Schale Sand, Muscheln, glatte Steine, ein Schälchen Salzwasser #sinne
+Wir machen Wellen mit einem großen Tuch oder mit den Armen. #aktiv
+Was macht das Meer mit der Seele? #schluss
+
+[thema-berge] Berge und Wandern
+Sind Sie eher für die Berge oder fürs flache Land? #einstieg
+Was sieht man von einem Gipfel aus? #einstieg
+Was braucht man zum Wandern?
+Was gehört in den Rucksack?
+Was gibt es auf einer Berghütte zu essen?
+Welche Tiere und Blumen gibt es in den Bergen?
+Welche Wanderlieder kennen Sie?
+Welche Berge und Gebirge kennen Sie mit Namen?
+Welche Wanderung haben Sie nie vergessen? #bio
+Waren Sie einmal auf einem hohen Berg oder in einer Seilbahn? #bio
+Mit wem sind Sie gewandert? #bio
+Gab es Wandertage in der Schule? #bio
+Wir fühlen Steine und riechen Heu. | Verschiedene Steine, eine Handvoll Heu, ein Wanderstock #sinne
+Wir wandern im Sitzen: marschieren, steigen, oben tief durchatmen und jodeln. #aktiv
+Welchen Weg würden Sie gern noch einmal gehen? #schluss
+
+[thema-wetter] Wetter
+Wie ist das Wetter heute? #einstieg
+Woran erkennt man, dass es Regen gibt?
+Welche Bauernregeln kennen Sie?
+Was zieht man bei welchem Wetter an?
+Was macht man bei Gewitter?
+Was ist ein Regenbogen, und was sagt man über ihn?
+Hatten Sie als Kind Angst vor Gewitter? #bio
+Wann sind Sie einmal richtig nass geworden? #bio
+Hatten Sie ein Wetterhäuschen oder einen Laubfrosch im Glas? #bio
+Wir machen Regen mit den Fingern: tröpfeln, prasseln, donnern. | Ein Regenmacher, eine Sprühflasche mit Wasser, ein Schirm #sinne
+Wir ergänzen: „Abendrot, Schönwetterbot, Morgenrot …“ #aktiv
+Gibt es schlechtes Wetter oder nur falsche Kleidung? #schluss
+
+[thema-tiere] Tiere
+Welches ist Ihr Lieblingstier? #einstieg
+Welche Tiere sehen Sie von Ihrem Fenster aus? #einstieg
+Welche Haustiere kennen Sie?
+Welche Tiere leben bei uns in Wald und Feld?
+Welche Tiere würden Sie im Zoo zuerst besuchen?
+Welche Tiere sind nützlich, welche lästig?
+Welche Tiere kommen in Märchen und Fabeln vor?
+Welche Redensarten mit Tieren kennen Sie?
+Welches Erlebnis mit einem Tier haben Sie nie vergessen? #bio
+Mussten Sie Tiere versorgen? #bio
+Wir streicheln ein Fell und raten Tierstimmen. | Ein Schaffell, eine Feder, Tierstimmen zum Nachmachen #sinne
+Wir machen Tierstimmen nach, die anderen raten. #aktiv
+Was können Menschen von Tieren lernen? #schluss
+
+[thema-bauernhof] Bauernhof und Landleben
+Wer von Ihnen ist auf dem Land groß geworden? #einstieg
+Welches Geräusch gehört zum Bauernhof? #einstieg
+Welche Tiere leben auf einem Hof?
+Welche Arbeiten gibt es im Lauf des Jahres?
+Was wurde auf den Feldern angebaut?
+Wie wurde früher geerntet und gedroschen?
+Was wurde auf dem Hof selbst hergestellt?
+Wer arbeitete alles auf einem Hof?
+Haben Sie auf einem Hof gelebt oder geholfen? #bio
+Konnten Sie melken? #bio
+Wie war die Heuernte, die Kartoffelernte? #bio
+Was haben Sie als Kind auf dem Land am liebsten gemacht? #bio
+Wir riechen Heu und fühlen Getreide. | Heu, Stroh, eine Handvoll Körner, Wolle #sinne
+Wir melken, mähen und dreschen im Sitzen. #aktiv
+Was vermissen Sie vom Landleben? #schluss
+
+[thema-voegel] Vögel
+Welche Vögel sehen Sie vor Ihrem Fenster? #einstieg
+Welcher Vogel singt am schönsten? #einstieg
+Welche Vögel bleiben im Winter, welche ziehen fort?
+Woran erkennt man Amsel, Meise und Spatz?
+Womit füttert man Vögel im Winter?
+Wo bauen Vögel ihre Nester?
+Welche Vögel kommen in Liedern und Sprichwörtern vor?
+Was bedeutet es, wenn der Kuckuck ruft?
+Hatten Sie einen Wellensittich oder Kanarienvogel? #bio
+Hatten Sie Hühner, Gänse oder Tauben? #bio
+Haben Sie ein Vogelhaus gebaut? #bio
+Kam bei Ihnen im Dorf der Storch? #bio
+Wir fühlen Federn und hören Vogelstimmen. | Federn, ein leeres Nest, Vogelstimmen vom Band #sinne
+Wir singen „Alle Vögel sind schon da“. #aktiv
+Welcher Vogel wären Sie gern? #schluss
+
+[thema-hundkatze] Hund und Katze
+Sind Sie ein Hundemensch oder ein Katzenmensch? #einstieg
+Welche Hunderassen kennen Sie? #einstieg
+Was braucht ein Hund, was braucht eine Katze?
+Welche Aufgaben hatten Hunde früher auf dem Hof?
+Was tun Katzen den ganzen Tag?
+Welche Namen gibt man Hunden und Katzen?
+Welche Redensarten mit Hund und Katze kennen Sie?
+Welche berühmten Hunde und Katzen kennen Sie aus Film und Buch?
+Hatten Sie einen Hund oder eine Katze? Wie hieß das Tier? #bio
+Was konnte Ihr Tier Besonderes? #bio
+Was hat Ihr Tier einmal angestellt? #bio
+Hat Sie einmal ein Hund erschreckt oder gebissen? #bio
+Wir streicheln ein weiches Fell. | Ein Fell oder Plüschtier, eine Bürste, ein Halsband mit Glöckchen #sinne
+Wir bellen, knurren, miauen und schnurren reihum. #aktiv
+Was geben uns Tiere, was Menschen nicht können? #schluss
+
+[thema-blumen] Blumen
+Welche ist Ihre Lieblingsblume? #einstieg
+Welche Blumen blühen in welcher Jahreszeit?
+Welche Blumen wachsen auf der Wiese?
+Zu welchem Anlass schenkt man welche Blumen?
+Was bedeuten rote Rosen, was Vergissmeinnicht?
+Welche Blumen stehen auf der Fensterbank?
+Welche Mädchennamen sind Blumennamen?
+Welche Blumen hatte Ihre Mutter im Garten? #bio
+Welche Blumen hatten Sie im Brautstrauß? #bio
+Haben Sie Blumen gepresst oder Kränze gebunden? #bio
+Wer hat Ihnen einmal Blumen geschenkt? #bio
+Wir riechen an Blumen und fühlen die Blätter. | Ein Strauß der Jahreszeit, getrockneter Lavendel, Rosenblätter #sinne
+Wir ergänzen: „Sah ein Knab ein Röslein stehn …“ #aktiv
+Wem würden Sie heute gern einen Strauß schenken? #schluss

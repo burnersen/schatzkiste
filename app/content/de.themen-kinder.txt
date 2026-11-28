@@ -1,0 +1,146 @@
+# Schatzkiste – Themenwelten für Kinder
+
+[themen] Themenwelten
+k-tiere | 🐻 Tiere (für Kinder) | tier, hund, katze, maus, elefant, hase, vogel, fisch, pferd, kuh, frosch, igel #kinder
+k-jahr | 🍁 Jahreszeiten (für Kinder) | frühling, sommer, herbst, winter, schnee, sonne, regen, blume, blätter #kinder
+k-familie | 🏠 Meine Familie (für Kinder) | mama, papa, oma, opa, familie, bruder, schwester, baby #kinder
+k-koerper | 🖐️ Mein Körper (für Kinder) | hand, fuß, nase, ohr, auge, mund, zahn, bauch, kopf, finger #kinder
+k-essen | 🍎 Essen und Trinken (für Kinder) | essen, apfel, banane, brot, kuchen, eis, milch, möhre, suppe, obst #kinder
+k-spielen | 🪁 Spielen (für Kinder) | spiel, ball, puppe, turm, rutsch, schaukel, verstecken, roller #kinder
+k-farben | 🎨 Farben (für Kinder) | farbe, rot, blau, gelb, grün, bunt, regenbogen, malen #kinder
+k-berufe | 🚒 Berufe (für Kinder) | feuerwehr, polizei, arzt, bäcker, bauer, pilot, lehrer, beruf #kinder
+k-gefuehle | 😊 Gefühle (für Kinder) | froh, traurig, wütend, angst, lachen, weinen, mut, freund #kinder
+k-wald | 🌳 Wald und Wiese (für Kinder) | wald, baum, pilz, blume, käfer, biene, schnecke, fuchs, reh, eichhörnchen #kinder
+
+[thema-k-tiere] Tiere #kinder
+Welches Tier magst du am liebsten? #einstieg
+Welches Tier hast du schon einmal gestreichelt? #einstieg
+Welche Tiere leben auf dem Bauernhof?
+Welche Tiere leben im Zoo?
+Welche Tiere können fliegen, welche schwimmen?
+Welches Tier ist das größte, welches das kleinste?
+Was fressen Tiere?
+Welche Tiere schlafen im Winter?
+Wir fühlen ein Fell und eine Feder. | Ein Fell, Federn, ein Schneckenhaus #sinne
+Wir machen Tierstimmen nach und raten. #aktiv
+Wir bewegen uns wie Tiere: hüpfen wie der Frosch, schleichen wie die Katze. #aktiv
+Wie können wir gut zu Tieren sein? #schluss
+
+[thema-k-jahr] Jahreszeiten #kinder
+Welche Jahreszeit ist gerade? #einstieg
+Woran merkst du das? #einstieg
+Was kann man im Frühling sehen?
+Was machst du im Sommer am liebsten?
+Was fällt im Herbst von den Bäumen?
+Was kann man im Winter draußen spielen?
+Was ziehst du an, wenn es kalt ist, und was, wenn es heiß ist?
+In welcher Jahreszeit hast du Geburtstag?
+Welche Jahreszeit magst du am liebsten?
+Wir fühlen Dinge aus der Jahreszeit. | Blätter, Kastanien, Blüten oder Eiswürfel #sinne
+Wir spielen Wetter mit den Fingern: Sonne, Regen, Wind, Schnee. #aktiv
+Wir singen ein Lied, das zur Jahreszeit passt. #aktiv
+Was ist das Schönste an heute? #schluss
+
+[thema-k-familie] Meine Familie #kinder
+Wer gehört zu deiner Familie? #einstieg
+Wer hat dich heute Morgen geweckt? #einstieg
+Hast du Geschwister? Wie heißen sie?
+Was machst du gern mit Mama oder Papa?
+Wer kocht bei euch zu Hause?
+Was macht ihr zusammen am Wochenende?
+Was magst du an deiner Familie besonders?
+Wir schauen uns Familienfotos an oder malen unsere Familie. | Fotos, Stifte und Papier #sinne
+Wir spielen Familie mit den Fingern: Das ist der Vater, das ist die Mutter … #aktiv
+Wem möchtest du heute eine Freude machen? #schluss
+
+[thema-k-koerper] Mein Körper #kinder
+Was kannst du mit deinen Händen alles machen? #einstieg
+Zeig mal, wie groß du bist! #einstieg
+Wo ist deine Nase, wo sind deine Ohren, wo sind deine Knie?
+Womit siehst, hörst, riechst und schmeckst du?
+Wie viele Finger und wie viele Zehen hast du?
+Was können deine Füße?
+Was machst du, damit deine Zähne gesund bleiben?
+Was tut dir gut, wenn du müde bist?
+Was kannst du schon besonders gut?
+Wir fühlen mit geschlossenen Augen, was in der Hand liegt. | Ein Ball, ein Löffel, ein Stofftier, ein Stein #sinne
+Wir singen „Kopf und Schulter, Knie und Fuß“ und zeigen mit. #aktiv
+Wir stehen auf einem Bein, hüpfen und strecken uns. #aktiv
+Was magst du an dir? #schluss
+
+[thema-k-essen] Essen und Trinken #kinder
+Was hast du heute schon gegessen? #einstieg
+Welches Obst kennst du?
+Welches Gemüse kennst du?
+Was ist süß, was ist sauer, was ist salzig?
+Woher kommt die Milch, woher kommen die Eier?
+Was wächst am Baum, was wächst in der Erde?
+Was hast du schon einmal selbst gekocht oder gebacken?
+Wir kosten mit geschlossenen Augen und raten. | Apfel, Banane, Möhre, Brot in kleinen Stücken #sinne
+Wir backen einen Kuchen mit den Händen: rühren, kneten, ausrollen. #aktiv
+Was würdest du für alle kochen? #schluss
+
+[thema-k-spielen] Spielen #kinder
+Was spielst du am liebsten? #einstieg
+Mit wem spielst du gern? #einstieg
+Was kann man draußen spielen?
+Was kann man drinnen spielen?
+Was kann man ganz ohne Spielzeug spielen?
+Was ist dein liebstes Spielzeug?
+Was baust du gern?
+Was machst du, wenn zwei dasselbe haben wollen?
+Welches Spiel möchtest du den anderen zeigen?
+Wir fühlen Spielsachen im Säckchen und raten. | Ein Ball, ein Bauklotz, ein Auto, eine Murmel #sinne
+Wir spielen „Alle Vögel fliegen hoch“. #aktiv
+Was spielen wir beim nächsten Mal? #schluss
+
+[thema-k-farben] Farben #kinder
+Welche ist deine Lieblingsfarbe? #einstieg
+Welche Farben hast du heute an? #einstieg
+Was ist alles rot?
+Was ist alles grün?
+Was ist alles gelb?
+Was ist alles blau?
+Welche Farben hat der Regenbogen?
+Was passiert, wenn man Gelb und Blau mischt?
+Welche Farbe hat dein Zimmer?
+Wir sortieren bunte Dinge nach Farben. | Bunte Tücher, Bausteine, Stifte, Knöpfe #sinne
+Wir suchen im Raum: Wer sieht etwas Rotes? Wer etwas Blaues? #aktiv
+Welche Farbe hat der heutige Tag für dich? #schluss
+
+[thema-k-berufe] Berufe #kinder
+Was arbeiten deine Eltern? #einstieg
+Wer hilft, wenn es brennt?
+Wer hilft, wenn jemand krank ist?
+Wer backt das Brot, und wer bringt die Post?
+Wer baut Häuser?
+Wer arbeitet in der Schule und im Kindergarten?
+Welches Werkzeug braucht man für welchen Beruf?
+Welchen Beruf findest du spannend?
+Wir fühlen Werkzeug und Arbeitssachen. | Ein Kochlöffel, ein Pinsel, ein Zollstock, ein Verband #sinne
+Wir spielen einen Beruf ohne Worte vor, die anderen raten. #aktiv
+Was kannst du schon so gut wie die Großen? #schluss
+
+[thema-k-gefuehle] Gefühle #kinder
+Wie geht es dir heute? #einstieg
+Zeig mal ein fröhliches Gesicht! #einstieg
+Was macht dich froh?
+Wann warst du einmal ganz mutig?
+Woran merkst du, dass jemand anderes traurig ist?
+Wir fühlen, was sich gut anfühlt. | Ein Kuscheltier, eine weiche Decke, ein warmes Kissen #sinne
+Wir machen Gesichter: froh, traurig, wütend, erschrocken, müde. Die anderen raten. #aktiv
+Wem möchtest du heute etwas Nettes sagen? #schluss
+
+[thema-k-wald] Wald und Wiese #kinder
+Warst du schon einmal im Wald? #einstieg
+Was hast du auf der Wiese schon gefunden? #einstieg
+Welche Tiere leben im Wald?
+Welche kleinen Tiere krabbeln auf der Wiese?
+Was wächst im Wald?
+Was kann man im Wald sammeln?
+Was hörst du, wenn du im Wald ganz still bist?
+Was darf man im Wald nicht tun?
+Was würdest du in einem Baumhaus machen?
+Wir fühlen Dinge aus dem Wald. | Tannenzapfen, Rinde, Moos, Blätter, eine Kastanie #sinne
+Wir sind ein Baum: Füße fest am Boden, die Arme sind Äste im Wind. #aktiv
+Was möchtest du beim nächsten Spaziergang suchen? #schluss

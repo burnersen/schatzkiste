@@ -19,7 +19,7 @@
         return m ? [line.slice(0, m.index).trim(), m[1].trim().split(/\s+/).map(x => x.slice(1).toLowerCase())] : [line.trim(), []];
     };
     const mkItem = (colId, text, tags) => {
-        const p = text.split(/\s+\|\s+/);
+        const p = text.split(/\s+\|(?=\s|$)/).map(v => v.trim());   // „Text | Lösung | Hinweis“, die Lösung darf leer bleiben: „Text | | Hinweis“
         const lvl = tags.includes('leicht') ? 1 : tags.includes('schwer') ? 3 : 2;
         return { id: SK.hash(colId + '|' + SK.norm(p[0])), x: p[0], a: p[1] || '', n: p[2] || '', lvl, tags: tags.filter(t => t !== 'leicht' && t !== 'schwer' && t !== 'mittel') };
     };

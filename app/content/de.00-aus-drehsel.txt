@@ -377,7 +377,6 @@ Wir sind jung, die Welt ist offen
 [kinderlieder] Kinderlieder
 Alle meine Entchen
 Hänschen klein
-Kommt ein Vogel geflogen
 Fuchs, du hast die Gans gestohlen
 Häschen in der Grube
 Summ, summ, summ, Bienchen summ herum
@@ -387,10 +386,8 @@ Ich geh mit meiner Laterne
 Laterne, Laterne
 Morgen kommt der Weihnachtsmann
 Schlaf, Kindlein, schlaf
-Weißt du, wie viel Sternlein stehen
 Auf der Mauer, auf der Lauer
 Grün, grün, grün sind alle meine Kleider
-Ein Männlein steht im Walde
 Es tanzt ein Bi-Ba-Butzemann
 Taler, Taler, du musst wandern
 Bruder Jakob
@@ -400,7 +397,6 @@ Wer will fleißige Handwerker sehn
 Brüderchen, komm tanz mit mir
 Hopp, hopp, hopp, Pferdchen lauf Galopp
 Kuckuck, Kuckuck, ruft's aus dem Wald
-Alle Vögel sind schon da
 Winter ade
 Schneeflöckchen, Weißröckchen
 Jetzt fahrn wir übern See
@@ -410,8 +406,6 @@ Es regnet, es regnet
 Sankt Martin ritt durch Schnee und Wind
 Kling, Glöckchen, klingelingeling
 Lasst uns froh und munter sein
-Ein Vogel wollte Hochzeit machen
-Der Kuckuck und der Esel
 Ein Hut, ein Stock, ein Regenschirm
 Hänsel und Gretel verliefen sich im Wald
 Ri-ra-rutsch, wir fahren mit der Kutsch

@@ -2,85 +2,49 @@
 # Zeile | Fortsetzung | Titel, Dichter
 
 [lieder] Lieder ergänzen
-Alle Vögel sind schon da, ... | alle Vögel, alle | Alle Vögel sind schon da #leicht #fruehling
 Der Mai ist gekommen, ... | die Bäume schlagen aus | Der Mai ist gekommen #leicht #fruehling
 Im Märzen der Bauer ... | die Rösslein einspannt | Im Märzen der Bauer #fruehling #bauernhof
 Kuckuck, Kuckuck, ... | ruft's aus dem Wald | Kuckuck, Kuckuck, ruft's aus dem Wald #leicht #fruehling #wald
-Komm, lieber Mai, und mache ... | die Bäume wieder grün | Komm, lieber Mai #fruehling
 Winter ade, ... | Scheiden tut weh | Winter ade #fruehling
 Jetzt fängt das schöne Frühjahr an, ... | und alles fängt zu blühen an | Jetzt fängt das schöne Frühjahr an #fruehling
 Geh aus, mein Herz, und suche Freud ... | in dieser lieben Sommerzeit | Geh aus, mein Herz, von Paul Gerhardt #sommer
-Das Wandern ist des Müllers Lust, ... | das Wandern | Das Wandern ist des Müllers Lust #leicht #sommer
-Wem Gott will rechte Gunst erweisen, ... | den schickt er in die weite Welt | Text von Joseph von Eichendorff #reisen
-Auf, du junger Wandersmann, ... | jetzo kommt die Zeit heran | Auf, du junger Wandersmann #reisen
 Mein Vater war ein Wandersmann, ... | und mir steckt's auch im Blut | Der fröhliche Wanderer #reisen
 Wohlauf in Gottes schöne Welt, ... | lebe wohl, ade #reisen
-Hoch auf dem gelben Wagen ... | sitz ich beim Schwager vorn | Hoch auf dem gelben Wagen #leicht #reisen
 Muss i denn, muss i denn ... | zum Städtele hinaus | Muss i denn zum Städtele hinaus #leicht #liebe
 Nun ade, du mein lieb Heimatland, ... | lieb Heimatland, ade #heimat
-Kein schöner Land in dieser Zeit ... | als hier das unsre weit und breit | Kein schöner Land #leicht #heimat
-Am Brunnen vor dem Tore, ... | da steht ein Lindenbaum | Der Lindenbaum, Text von Wilhelm Müller #leicht #heimat
 Ännchen von Tharau ist's, die mir gefällt, ... | sie ist mein Leben, mein Gut und mein Geld #liebe
 Du, du liegst mir im Herzen, ... | du, du liegst mir im Sinn #liebe
-Wenn ich ein Vöglein wär ... | und auch zwei Flügel hätt, flög ich zu dir #leicht #liebe
 Ach, wie ist's möglich dann, ... | dass ich dich lassen kann #liebe
-Sah ein Knab ein Röslein stehn, ... | Röslein auf der Heiden | Heidenröslein, Text von Goethe #leicht #garten
 Röslein, Röslein, Röslein rot, ... | Röslein auf der Heiden #garten
-Es waren zwei Königskinder, ... | die hatten einander so lieb #liebe
-Horch, was kommt von draußen rein, ... | hollahi, hollaho #liebe
 Im schönsten Wiesengrunde ist meiner Heimat Haus, ... | da zog ich manche Stunde ins Tal hinaus #heimat
-Die Gedanken sind frei, ... | wer kann sie erraten #leicht
-Freut euch des Lebens, ... | weil noch das Lämpchen glüht #leicht
 Wer hat die schönsten Schäfchen? ... | Die hat der goldne Mond
-Der Mond ist aufgegangen, ... | die goldnen Sternlein prangen am Himmel hell und klar | Abendlied von Matthias Claudius #leicht
 Guten Abend, gut Nacht, ... | mit Rosen bedacht | Wiegenlied, vertont von Brahms #leicht
 Schlaf, Kindlein, schlaf! ... | Der Vater hüt' die Schaf #leicht #kindheit
-Weißt du, wie viel Sternlein stehen ... | an dem blauen Himmelszelt #leicht #kindheit
 Müde bin ich, geh zur Ruh, ... | schließe beide Äuglein zu #kindheit
-Guter Mond, du gehst so stille ... | durch die Abendwolken hin
 Abend wird es wieder, ... | über Wald und Feld säuselt Frieden nieder
 Nun ruhen alle Wälder, ... | Vieh, Menschen, Städt und Felder | Text von Paul Gerhardt #wald
-Ade zur guten Nacht, ... | jetzt wird der Schluss gemacht
 Kein Feuer, keine Kohle ... | kann brennen so heiß #liebe
-Ein Jäger aus Kurpfalz, ... | der reitet durch den grünen Wald #wald
 Im Wald und auf der Heide, ... | da such ich meine Freude #wald
-Ein Männlein steht im Walde ... | ganz still und stumm #leicht #wald #herbst
-Bunt sind schon die Wälder, ... | gelb die Stoppelfelder, und der Herbst beginnt #leicht #herbst
-Hejo, spann den Wagen an, ... | denn der Wind treibt Regen übers Land #herbst
-Der Kuckuck und der Esel, ... | die hatten einen Streit #leicht #tiere
-Ein Vogel wollte Hochzeit machen ... | in dem grünen Walde #leicht #tiere #hochzeit
 Auf einem Baum ein Kuckuck saß, ... | sim sa la dim, bam ba, sa la du, sa la dim #tiere
-Fuchs, du hast die Gans gestohlen, ... | gib sie wieder her #leicht #tiere
 Alle meine Entchen ... | schwimmen auf dem See #leicht #tiere
 Hänschen klein ... | ging allein in die weite Welt hinein #leicht #kindheit
-Kommt ein Vogel geflogen, ... | setzt sich nieder auf mein Fuß #leicht
 Summ, summ, summ, ... | Bienchen, summ herum #leicht #tiere #garten
 Hopp, hopp, hopp, ... | Pferdchen, lauf Galopp #leicht #kindheit
 Backe, backe Kuchen, ... | der Bäcker hat gerufen #leicht #backen
 Es klappert die Mühle ... | am rauschenden Bach, klipp, klapp #leicht
-Wer will fleißige Handwerker sehn, ... | der muss zu uns Kindern gehn #handwerk
 Grün, grün, grün ... | sind alle meine Kleider #leicht
-Zeigt her eure Füße, ... | zeigt her eure Schuh #waschtag
 Spannenlanger Hansel, ... | nudeldicke Dirn #herbst
-Hänsel und Gretel verliefen sich im Wald, ... | es war so finster und auch so bitterkalt #leicht #maerchen
-Dornröschen war ein schönes Kind, ... | schönes Kind, schönes Kind #maerchen
-Brüderchen, komm tanz mit mir, ... | beide Hände reich ich dir #tanz
 Ringel, Ringel, Reihe, ... | wir sind der Kinder dreie #kindheit
 Laterne, Laterne, ... | Sonne, Mond und Sterne #leicht #herbst
-Ich geh mit meiner Laterne ... | und meine Laterne mit mir #leicht #herbst
 Sankt Martin, Sankt Martin, ... | Sankt Martin ritt durch Schnee und Wind #herbst
 Schneeflöckchen, Weißröckchen, ... | wann kommst du geschneit #leicht #winter
 A, B, C, die Katze lief im Schnee, ... | und als sie wieder raus kam, da hatt' sie weiße Stiefel an #winter
-Leise rieselt der Schnee, ... | still und starr ruht der See #leicht #winter #weihnachten
 O Tannenbaum, o Tannenbaum, ... | wie grün sind deine Blätter #leicht #weihnachten
-Stille Nacht, heilige Nacht, ... | alles schläft, einsam wacht #leicht #weihnachten
 O du fröhliche, o du selige, ... | gnadenbringende Weihnachtszeit #leicht #weihnachten
 Alle Jahre wieder ... | kommt das Christuskind #leicht #weihnachten
 Ihr Kinderlein, kommet, ... | o kommet doch all #leicht #weihnachten
 Kling, Glöckchen, klingelingeling, ... | kling, Glöckchen, kling #leicht #weihnachten
 Morgen, Kinder, wird's was geben, ... | morgen werden wir uns freun #weihnachten
-Lasst uns froh und munter sein ... | und uns recht von Herzen freun #weihnachten
-Morgen kommt der Weihnachtsmann, ... | kommt mit seinen Gaben #weihnachten
 Süßer die Glocken nie klingen ... | als zu der Weihnachtszeit #weihnachten
 Es ist ein Ros entsprungen ... | aus einer Wurzel zart #weihnachten
 Vom Himmel hoch, da komm ich her, ... | ich bring euch gute neue Mär | Text von Martin Luther #weihnachten
@@ -96,7 +60,6 @@ Danket dem Herrn, ... | denn er ist sehr freundlich
 So nimm denn meine Hände ... | und führe mich
 Ein feste Burg ... | ist unser Gott | Text von Martin Luther
 Die güldne Sonne ... | voll Freud und Wonne
-Wenn alle Brünnlein fließen, ... | so muss man trinken #liebe
 Jetzt gang i ans Brünnele, ... | trink aber net #liebe
 Bald gras ich am Neckar, ... | bald gras ich am Rhein #heimat
 Ich weiß nicht, was soll es bedeuten, ... | dass ich so traurig bin | Die Loreley, Text von Heinrich Heine #leicht #heimat
@@ -110,16 +73,12 @@ Trink, trink, Brüderlein, trink, ... | lass doch die Sorgen zu Haus #feste
 Bier her, Bier her, ... | oder ich fall um #feste
 Wenn der Topf aber nun ein Loch hat, ... | lieber Heinrich, lieber Heinrich #leicht
 Oh, du lieber Augustin, ... | alles ist hin #leicht
-Auf der Mauer, auf der Lauer ... | sitzt 'ne kleine Wanze #leicht
-Mein Hut, der hat drei Ecken, ... | drei Ecken hat mein Hut #leicht
 Ein Hund kam in die Küche ... | und stahl dem Koch ein Ei #kueche
 Froh zu sein bedarf es wenig, ... | und wer froh ist, ist ein König #leicht
 Hoch soll er leben, ... | dreimal hoch #leicht #geburtstag
 Heut ist ein Fest bei den Fröschen am See, ... | Ball und Konzert und ein großes Diner #feste
 Bruder Jakob, Bruder Jakob, ... | schläfst du noch #leicht
-Es tönen die Lieder, ... | der Frühling kehrt wieder #fruehling
 Der Winter ist vergangen, ... | ich seh des Maien Schein #fruehling
-Nun will der Lenz uns grüßen, ... | von Mittag weht es lau #fruehling
 Grüß Gott, du schöner Maien, ... | da bist du wiedrum hier #fruehling
 Heißa, Kathreinerle, ... | schnür dir die Schuh #tanz
 Es, es, es und es, ... | es ist ein harter Schluss #handwerk #reisen

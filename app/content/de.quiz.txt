@@ -232,7 +232,6 @@ Wer war der erste Bundeskanzler? | Konrad Adenauer #heimat
 Wer war der erste Bundespräsident? | Theodor Heuss #heimat
 Wie hieß das Geld in Deutschland vor dem Euro? | Deutsche Mark, in der DDR Mark der DDR #leicht
 In welchem Jahr kam das Euro-Bargeld? | 2002
-Wie viele Pfennig hatte eine Mark? | Hundert #leicht
 In welchem Jahr wurde die D-Mark eingeführt? | 1948 mit der Währungsreform
 Wie hieß das kleine Auto der fünfziger Jahre mit der Tür vorn? | Isetta, die Knutschkugel #auto
 Welches Auto nannte man Käfer? | Den Volkswagen #leicht #auto
@@ -283,7 +282,6 @@ Wie hieß der Held, der den Drachen erschlug und in seinem Blut badete? | Siegfr
 Wie heißen die vier Himmelsrichtungen? | Norden, Osten, Süden, Westen #leicht
 Wie viele Ecken hat ein Dreieck? | Drei #leicht
 Wie viele Seiten hat ein Würfel? | Sechs
-Wie viele Stück sind ein Dutzend? | Zwölf
 Wie viele Gramm hat ein Pfund? | 500
 Wie viele Pfund hat ein Zentner? | 100
 Wie viele Meter hat ein Kilometer? | 1000 #leicht
@@ -646,7 +644,6 @@ Wie viele Märchen stehen in der Sammlung der Brüder Grimm? | 200 Märchen und 
 Wie viele Streiche spielen Max und Moritz? | Sieben
 Wie viele Sinfonien schrieb Beethoven? | Neun #musik
 Wie viele Pfeifen hat eine große Kirchenorgel? | Mehrere Tausend, die größten über 10.000 #musik
-Wie viele Tasten hat ein Klavier? | 88: 52 weiße und 36 schwarze #musik
 Wie viele Musiker spielen in einem großen Sinfonieorchester? | 80 bis 100 #musik
 Wie schwer ist ein Fußball? | 410 bis 450 Gramm #sport
 Wie lang ist ein Fußballfeld? | Meist 105 Meter #sport
@@ -862,11 +859,8 @@ Was macht die Maus? | Sie piepst, fiept. #leicht
 Was macht der Elefant? | Er trompetet.
 Was macht die Lerche? | Sie trillert, sie jubiliert.
 Was macht der Rabe? | Er krächzt.
-Wo wohnt der Fuchs? | Im Bau #leicht
 Wo wohnt das Eichhörnchen? | Im Kobel #schwer
-Wo wohnt der Vogel? | Im Nest #leicht
 Wo wohnt der Adler? | Im Horst
-Wo wohnt die Biene? | Im Bienenstock #leicht
 Wo wohnt die Ameise? | Im Ameisenhaufen #leicht
 Wo wohnt der Biber? | In der Biberburg
 Wo wohnt der Hase? | In der Sasse, einer Mulde im Feld #schwer

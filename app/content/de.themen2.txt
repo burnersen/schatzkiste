@@ -1,0 +1,567 @@
+# Schatzkiste – Themenwelten, Teil 2: Haus und Küche, Arbeit, Leben
+
+[themen] Themenwelten
+kueche | 🍳 Küche und Kochen | küche, koch, topf, pfanne, suppe, braten, herd, rezept, kartoffel, löffel, essen, gericht
+backen | 🥧 Backen | back, kuchen, torte, teig, mehl, hefe, plätzchen, brot, bäcker, ofen, lebkuchen, stollen
+kaffee | ☕ Kaffee und Kaffeeklatsch | kaffee, tasse, kanne, kuchen, muckefuck, kränzchen, tee, sahne, bohne
+kartoffel | 🥔 Kartoffel | kartoffel, erdapfel, klöße, knödel, puffer, bratkartoffel, kartoffelsalat, brei
+brot | 🍞 Brot | brot, brötchen, bäcker, stulle, butterbrot, mehl, korn, backhaus, kruste, semmel
+einkaufen | 🛒 Einkaufen früher | einkauf, laden, kaufmann, markt, tante emma, preis, pfennig, mark, bäcker, fleischer, waage, tüte
+waschtag | 🧺 Waschtag | wäsche, wasch, bügel, mangel, leine, klammer, seife, kessel, waschbrett
+wohnen | 🛋️ Wohnen | wohn, stube, haus, zimmer, möbel, ofen, keller, dachboden, sofa, schrank, bett, lampe
+handarbeit | 🧶 Handarbeit | strick, näh, häkel, stick, wolle, nadel, faden, stopf, garn, schneider, fingerhut
+handwerk | 🔨 Handwerk | handwerk, hammer, säge, hobel, schmied, tischler, schuster, maurer, werkstatt, meister, geselle, werkzeug
+beruf | 💼 Arbeit und Beruf | beruf, arbeit, lehre, lehrling, meister, lohn, fabrik, büro, feierabend, chef, kollege
+schule | 🎒 Schule | schule, lehrer, tafel, kreide, ranzen, zeugnis, griffel, klasse, schultüte, pause, fibel
+kindheit | 🧸 Kindheit | kind, kindheit, spiel, puppe, teddy, murmel, kreisel, streich, hüpf, verstecken
+spiele | 🎲 Spiele | spiel, karten, skat, würfel, mühle, dame, schach, kegel, murmel, halma, rommé
+familie | 👨‍👩‍👧 Familie | familie, mutter, vater, oma, opa, großmutter, großvater, geschwister, bruder, schwester, enkel, tante, onkel
+liebe | ❤️ Liebe | liebe, kuss, herz, verliebt, braut, schatz, liebesbrief, rendezvous, heirat, sehnsucht
+mode | 👗 Mode und Kleidung | kleid, mode, hut, schuh, mantel, rock, hose, frisur, strumpf, schürze, anzug, krawatte, petticoat
+tanz | 💃 Tanz | tanz, walzer, polka, tango, tanzstunde, kapelle, ball, schwof, schunkel
+musik | 🎶 Musik und Lieder | musik, lied, sing, chor, geige, klavier, orgel, kapelle, schlager, schallplatte, radio, instrument
+kino | 🎬 Kino, Radio und Fernsehen | kino, film, fernseh, radio, schauspiel, sendung, star, lichtspiel
+reisen | 🧳 Reisen und Urlaub | reise, urlaub, koffer, ferien, ausflug, postkarte, hotel, italien, zelt, fahrt
+eisenbahn | 🚂 Eisenbahn | eisenbahn, zug, bahn, lokomotive, schaffner, bahnhof, gleis, fahrkarte, abteil, waggon
+auto | 🚗 Auto und Motorrad | auto, käfer, motorrad, führerschein, benzin, tankstelle, trabant, garage, roller, isetta
+fahrrad | 🚲 Fahrrad | fahrrad, rad, klingel, sattel, pedal, radtour, flicken
+sport | ⚽ Sport und Bewegung | sport, fußball, turnen, schwimmen, kegeln, verein, tor, wandern, olympia, ball
+heimat | 🗺️ Heimat | heimat, dorf, stadt, nachbar, mundart, dialekt, zuhause, kirchturm, rhein, elbe, bayern, berlin
+maerchen | 🏰 Märchen und Geschichten | märchen, prinz, hexe, zwerg, könig, wolf, fee, rotkäppchen, schneewittchen, grimm, es war einmal
+gesundheit | 🩺 Gesundheit und Hausmittel | gesund, krank, arzt, doktor, hausmittel, tee, erkältung, husten, apotheke, fieber, wickel
+geld | 💰 Geld und Sparen | geld, mark, pfennig, groschen, sparen, lohn, preis, taler, sparbuch, heller, reich, arm
+post | ✉️ Post und Briefe | post, brief, briefträger, postkarte, briefmarke, paket, telegramm, telefon
+sonntag | 🕊️ Sonntag | sonntag, kirche, sonntagsbraten, spaziergang, feiertag, ruhe, gute stube
+freundschaft | 🤝 Freundschaft und Nachbarschaft | freund, freundin, nachbar, kamerad, hilfe, vertrauen, treue
+glueck | 🍀 Glück | glück, zufrieden, freude, kleeblatt, schornsteinfeger, schwein, wunsch, lachen
+
+[thema-kueche] Küche und Kochen
+Was ist Ihr Lieblingsgericht? #einstieg
+Wonach roch es in der Küche Ihrer Mutter? #einstieg
+Was stand in einer Küche von früher?
+Welche Gerichte gab es an welchem Wochentag?
+Was kochte man, wenn das Geld knapp war?
+Was macht man aus Resten?
+Welche Küchengeräte hatte man früher, die es heute nicht mehr gibt?
+Welche Kräuter und Gewürze gehören in jede Küche?
+Wer hat Ihnen das Kochen beigebracht? #bio
+Was konnten Sie besonders gut kochen? #bio
+Welches Gericht haben Ihre Kinder am liebsten gegessen? #bio
+Was ist Ihnen in der Küche einmal gründlich misslungen? #bio
+Wir riechen an Gewürzen und raten. | Kümmel, Majoran, Muskat, Lorbeer, Pfeffer, Zimt in kleinen Dosen #sinne
+Wir kochen eine Suppe im Sitzen: schnippeln, rühren, kosten, salzen. #aktiv
+Was würden Sie heute für uns alle kochen? #schluss
+
+[thema-backen] Backen
+Welcher ist Ihr Lieblingskuchen? #einstieg
+Wonach riecht eine Backstube? #einstieg
+Welche Zutaten braucht man für einen Rührkuchen?
+Welche Kuchen und Torten kennen Sie?
+Was wurde zu welchem Fest gebacken?
+Was ist das Geheimnis eines guten Hefeteigs?
+Womit wurde früher gerührt und gemessen?
+Wann wurde bei Ihnen Brot gebacken?
+Wer hat bei Ihnen zu Hause gebacken? #bio
+Durften Sie als Kind die Schüssel auslecken? #bio
+Welches Backrezept können Sie auswendig? #bio
+Welcher Kuchen ist Ihnen einmal misslungen? #bio
+Wir kneten einen Teig oder Knete und riechen Vanille und Zimt. | Ein Stück Hefeteig, Vanillezucker, Zimt, ein Rührlöffel #sinne
+Wir backen im Sitzen: abwiegen, rühren, kneten, ausrollen, ausstechen. #aktiv
+Für wen würden Sie gern noch einmal einen Kuchen backen? #schluss
+
+[thema-kaffee] Kaffee und Kaffeeklatsch
+Wie trinken Sie Ihren Kaffee? #einstieg
+Wonach riecht frischer Kaffee? #einstieg
+Wie wurde Kaffee früher gemahlen und aufgebrüht?
+Was war der Unterschied zwischen Bohnenkaffee und Muckefuck?
+Was gehört zu einer Kaffeetafel?
+Welches Geschirr kam sonntags auf den Tisch?
+Worüber wird beim Kaffeeklatsch geredet?
+Wie lädt man Gäste zum Kaffee ein?
+Wann gab es bei Ihnen echten Bohnenkaffee? #bio
+Hatten Sie ein Kaffeekränzchen? Wer gehörte dazu? #bio
+Welches Service war Ihr gutes Geschirr? #bio
+Durften Sie als Kind Kaffee trinken? #bio
+Wir mahlen Kaffee mit der Handmühle und riechen daran. | Kaffeebohnen, eine Handmühle, eine Sammeltasse #sinne
+Wir sammeln Wörter mit „Kaffee“: Kaffeekanne, Kaffeeklatsch … #aktiv
+Mit wem würden Sie gern noch einmal Kaffee trinken? #schluss
+
+[thema-kartoffel] Kartoffel
+Wie essen Sie Kartoffeln am liebsten? #einstieg
+Wie nennt man die Kartoffel bei Ihnen zu Hause? #einstieg
+Welche Gerichte kann man aus Kartoffeln machen?
+Was braucht man für Kartoffelpuffer?
+Wie wird die Kartoffel gepflanzt und geerntet?
+Wie lagert man Kartoffeln über den Winter?
+Wer brachte die Kartoffel nach Preußen?
+Was ist ein Kartoffelfeuer?
+Haben Sie bei der Kartoffelernte geholfen? #bio
+Gab es dafür Kartoffelferien? #bio
+Wer hat bei Ihnen die Kartoffeln geschält? #bio
+Welches Kartoffelgericht Ihrer Mutter vermissen Sie? #bio
+Wir fühlen Kartoffeln und Erde und schälen im Sitzen. | Kartoffeln mit Erde, ein Schälmesser zum Anschauen, ein Jutesack #sinne
+Wir zählen Kartoffelgerichte reihum, bis keiner mehr eines weiß. #aktiv
+Was wäre unser Essen ohne die Kartoffel? #schluss
+
+[thema-brot] Brot
+Welches Brot essen Sie am liebsten? #einstieg
+Wie riecht frisches Brot? #einstieg
+Welche Brotsorten kennen Sie?
+Wie wird aus Korn ein Brot?
+Was kommt aufs Brot?
+Wie nennt man das Endstück vom Brot bei Ihnen?
+Was macht man mit altem Brot?
+Welche Sprichwörter mit Brot kennen Sie?
+Wurde bei Ihnen zu Hause selbst gebacken? #bio
+Wer hat bei Ihnen das Brot angeschnitten? #bio
+Was war Ihr Pausenbrot? #bio
+Gab es Zeiten, in denen Brot knapp war? #bio #behutsam
+Wir riechen und kosten verschiedene Brote. | Schwarzbrot, Weißbrot, Knäckebrot in kleinen Stücken, Butter #sinne
+Wir ergänzen: „Salz und Brot …“ #aktiv
+Warum sagt man „unser täglich Brot“? #schluss
+
+[thema-einkaufen] Einkaufen früher
+Wo haben Sie früher eingekauft? #einstieg
+Was stand auf dem Ladentisch? #einstieg
+Welche Geschäfte gab es in Ihrer Straße?
+Was wurde lose verkauft und abgewogen?
+Womit trug man die Einkäufe nach Hause?
+Was kostete ein Brot, ein Liter Milch, ein Ei?
+Was bedeutete „anschreiben lassen“?
+Wer kam mit Waren an die Haustür?
+Wurden Sie als Kind zum Einkaufen geschickt? Was sollten Sie holen? #bio
+Was bekamen Sie beim Kaufmann zugesteckt? #bio
+Haben Sie Rabattmarken geklebt? #bio
+Wann waren Sie zum ersten Mal in einem Selbstbedienungsladen? #bio
+Wir wiegen ab und zählen altes Geld. | Eine Küchenwaage, Tüten, alte Münzen, ein Einkaufsnetz #sinne
+Wir spielen Kaufladen: Eine verkauft, die anderen kaufen ein und rechnen. #aktiv
+Was war am Einkaufen früher schöner als heute? #schluss
+
+[thema-waschtag] Waschtag
+An welchem Wochentag wurde bei Ihnen gewaschen? #einstieg
+Wonach roch der Waschtag? #einstieg
+Was brauchte man alles zum Waschen?
+In welcher Reihenfolge wurde gewaschen?
+Wie wurde die Wäsche getrocknet, im Sommer und im Winter?
+Wie wurde gebügelt und gemangelt?
+Was gab es am Waschtag zu essen?
+Wie bekam man Flecken heraus?
+Wie lief der Waschtag bei Ihrer Mutter ab? #bio
+Mussten Sie als Kind helfen? Wobei? #bio
+Wann bekamen Sie Ihre erste Waschmaschine? #bio
+Wie haben Sie Ihre Wäsche im Schrank geordnet? #bio
+Wir riechen Kernseife und klammern Tücher an eine Leine. | Kernseife, Wäscheklammern, eine Leine, Stofftaschentücher #sinne
+Wir waschen im Sitzen: einweichen, rubbeln, spülen, wringen, aufhängen. #aktiv
+Was ist das Schöne an frischer Wäsche? #schluss
+
+[thema-wohnen] Wohnen
+Welches war das schönste Zuhause Ihres Lebens? #einstieg
+Welcher Raum ist Ihnen der liebste? #einstieg
+Wie sah eine gute Stube aus?
+Welche Möbel gehörten in ein Schlafzimmer?
+Womit wurde geheizt und beleuchtet?
+Was fand man im Keller, was auf dem Dachboden?
+Wie hat man früher ohne Badezimmer gelebt?
+Was macht eine Wohnung gemütlich?
+Wie sah Ihr Kinderzimmer oder Ihre Schlafecke aus? #bio
+Welches Bild hing bei Ihnen über dem Sofa? #bio
+Was haben Sie aus Ihrer Wohnung hierher mitgebracht? #bio
+Wir betrachten Dinge aus der guten Stube. | Ein Häkeldeckchen, eine Sammeltasse, ein altes Foto im Rahmen #sinne
+Wir richten in Gedanken ein Zimmer ein: Jede und jeder stellt ein Möbelstück hinein. #aktiv
+Was braucht es, damit man sich zu Hause fühlt? #schluss
+
+[thema-handarbeit] Handarbeit
+Welche Handarbeiten können Sie? #einstieg
+Was haben Sie zuletzt gestrickt, genäht oder gehäkelt? #einstieg
+Was gehört in einen Nähkasten?
+Was kann man alles stricken?
+Wie stopft man einen Strumpf?
+Was wurde früher aus alten Kleidern gemacht?
+Welche Stoffe und Garne kennen Sie?
+Was gehörte zu einer Aussteuer?
+Wer hat Ihnen das Stricken oder Nähen beigebracht? #bio
+Was war Ihr erstes selbst gemachtes Stück? #bio
+Für wen haben Sie am liebsten gehandarbeitet? #bio
+Hatten Sie eine Nähmaschine? Welche? #bio
+Wir fühlen Stoffe und Wolle. | Wolle, Seide, Leinen, Samt, Knöpfe, ein Fingerhut #sinne
+Wir wickeln gemeinsam ein Wollknäuel und stricken in der Luft. #aktiv
+Was ist das Schöne daran, etwas mit den eigenen Händen zu machen? #schluss
+
+[thema-handwerk] Handwerk
+Welche Handwerker gab es in Ihrem Ort? #einstieg
+Welches Werkzeug kennt jeder? #einstieg
+Welche Handwerksberufe kennen Sie?
+Welches Werkzeug braucht ein Tischler, welches ein Schuster?
+Was bedeuten Lehrling, Geselle und Meister?
+Welche Handwerksberufe gibt es kaum noch?
+Welche Sprichwörter kommen aus dem Handwerk?
+Hatten Sie Handwerker in der Familie? #bio
+Was konnten Sie selbst reparieren? #bio
+Was haben Sie selbst gebaut? #bio
+Bei welchem Handwerker haben Sie als Kind zugeschaut? #bio
+Wir fühlen Werkzeug und riechen Sägespäne. | Hammer, Zollstock, Schleifpapier, Sägespäne, ein Stück Leder #sinne
+Wir hämmern, sägen, hobeln und schrauben im Sitzen. #aktiv
+Warum sagt man: Handwerk hat goldenen Boden? #schluss
+
+[thema-beruf] Arbeit und Beruf
+Was haben Sie gearbeitet? #einstieg
+Was wollten Sie als Kind werden? #einstieg
+Welche Berufe gab es in Ihrer Familie?
+Wie lang war früher ein Arbeitstag?
+Was verdiente man, und was konnte man davon kaufen?
+Welche Berufe waren für Frauen üblich, welche für Männer?
+Was gehört zu einem guten Chef?
+Was macht man am Feierabend?
+Was haben Sie von Ihrem ersten Lohn gekauft? #bio
+Was haben Sie an Ihrer Arbeit geliebt? #bio
+Wir zeigen eine typische Handbewegung aus dem Beruf, die anderen raten. | Gegenstände aus Berufen: Maßband, Kelle, Stempel, Stethoskop #sinne
+Wir sammeln Berufe von A bis Z. #aktiv
+Was bedeutet Arbeit für ein erfülltes Leben? #schluss
+
+[thema-schule] Schule
+Sind Sie gern zur Schule gegangen? #einstieg
+Wonach roch es in der Schule? #einstieg
+Was war in einem Schulranzen?
+Welche Fächer gab es?
+Womit wurde geschrieben?
+Was wurde in der Pause gespielt?
+Was musste man auswendig lernen?
+In welchem Fach waren Sie gut? #bio
+Was haben Sie in der Schule angestellt? #bio
+Wir schreiben mit Kreide oder Griffel und riechen am Leder. | Eine Schiefertafel, Kreide, ein Federhalter, ein altes Schulheft #sinne
+Wir sagen das Einmaleins mit der Sieben oder das Alphabet auf. #aktiv
+
+[thema-kindheit] Kindheit
+Was fällt Ihnen ein, wenn Sie an Ihre Kindheit denken? #einstieg
+Was haben Kinder früher auf der Straße gespielt?
+Welches Spielzeug gab es?
+Welche Kinderlieder und Abzählreime kennen Sie?
+Was haben Kinder genascht?
+Welche Aufgaben hatten Kinder im Haus?
+Was durften Kinder nicht?
+Was war Ihr liebstes Spielzeug? #bio
+Mit wem haben Sie am liebsten gespielt? #bio
+Wovon haben Sie als Kind geträumt? #bio
+Wir spielen mit Murmeln und Kreiseln. | Murmeln, ein Kreisel, ein Springseil, ein Teddy #sinne
+Wir sagen Abzählreime auf: „Ene, mene, muh …“ #aktiv
+Was aus Ihrer Kindheit möchten Sie nie vergessen? #schluss
+
+[thema-spiele] Spiele
+Welches Spiel spielen Sie am liebsten? #einstieg
+Sind Sie ein guter Verlierer? #einstieg
+Welche Kartenspiele kennen Sie?
+Welche Brettspiele gab es bei Ihnen?
+Welche Spiele spielt man draußen?
+Welche Gesellschaftsspiele spielt man auf Festen?
+Was braucht man für „Mensch ärgere Dich nicht“?
+Wer mogelt beim Spielen?
+Mit wem haben Sie abends gespielt? #bio
+Hatten Sie eine Skatrunde oder ein Rommékränzchen? #bio
+Welches Spiel haben Sie Ihren Kindern beigebracht? #bio
+Haben Sie einmal etwas gewonnen? #bio
+Wir mischen Karten und würfeln. | Ein Kartenspiel, Würfel, Spielfiguren, ein Mühlebrett #sinne
+Wir würfeln reihum. Wer eine Sechs hat, nennt ein Spiel. #aktiv
+Warum tut Spielen in jedem Alter gut? #schluss
+
+[thema-familie] Familie
+Wer gehört zu Ihrer Familie? #einstieg
+Wem in der Familie sehen Sie ähnlich? #einstieg
+Wie viele Geschwister hatte man früher?
+Welche Aufgaben hatten Vater, Mutter und Kinder?
+Wer lebte alles unter einem Dach?
+Zu welchen Anlässen kam die ganze Verwandtschaft?
+Welche Familiennamen und Vornamen waren bei Ihnen üblich?
+Was wird in Familien weitergegeben?
+Wie waren Ihre Eltern? #bio
+Woran erinnern Sie sich bei Ihren Großeltern? #bio
+Wir betrachten Familienfotos. | Fotos, ein Stammbaum zum Zeichnen, ein Familienstück #sinne
+Wir zählen Verwandte auf: Wer ist die Schwester der Mutter, wer der Sohn des Onkels? #aktiv
+
+[thema-liebe] Liebe
+Woran merkt man, dass man verliebt ist? #einstieg
+Welches Liebeslied fällt Ihnen ein? #einstieg
+Wie lernten sich junge Leute früher kennen?
+Wie machte man jemandem den Hof?
+Was schrieb man in einen Liebesbrief?
+Welche Kosenamen gibt es?
+Was hält eine Liebe jung?
+Welche berühmten Liebespaare kennen Sie?
+Was war das Schönste, das jemand aus Liebe für Sie getan hat? #bio
+Welches Lied war „Ihr“ Lied? #bio
+Wir riechen an einer Rose und betrachten alte Liebespostkarten. | Eine Rose, Parfüm oder Kölnisch Wasser, alte Postkarten #sinne
+Wir ergänzen Zwillinge: Romeo und …, Hänsel und … #aktiv
+Was ist das Wichtigste in der Liebe? #schluss
+
+[thema-mode] Mode und Kleidung
+Was tragen Sie am liebsten? #einstieg
+Welche Farbe steht Ihnen besonders gut? #einstieg
+Was trug man sonntags, was werktags?
+Welche Hüte und Frisuren waren modern?
+Was trugen Kinder früher?
+Woher bekam man seine Kleider?
+Was hat sich in der Mode am meisten verändert?
+Was fanden die Eltern an der Mode der Jugend unmöglich?
+Was war Ihr schönstes Kleid oder Ihr bester Anzug? #bio
+Wer hat Ihre Kleider genäht? #bio
+Welche Frisur hatten Sie mit zwanzig? #bio
+Welches Kleidungsstück mussten Sie tragen und mochten es gar nicht? #bio
+Wir probieren Hüte und Tücher vor dem Spiegel. | Hüte, Seidentücher, Handschuhe, eine Brosche, ein Spiegel #sinne
+Wir ziehen uns im Sitzen an: Strümpfe, Schuhe binden, Hut aufsetzen, Handschuhe überstreifen. #aktiv
+Machen Kleider Leute? #schluss
+
+[thema-tanz] Tanz
+Tanzen Sie gern? #einstieg
+Welche Musik geht Ihnen in die Beine? #einstieg
+Welche Tänze kennen Sie?
+Wo wurde früher getanzt?
+Wie forderte man zum Tanz auf?
+Was zog man zum Tanzen an?
+Welche Tänze kamen neu auf, als Sie jung waren?
+Was ist Damenwahl?
+Wo haben Sie tanzen gelernt? #bio
+Wer war Ihr liebster Tanzpartner? #bio
+Auf welchem Fest haben Sie die ganze Nacht getanzt? #bio
+Ist Ihnen beim Tanzen einmal ein Missgeschick passiert? #bio
+Wir hören einen Walzer und wiegen uns im Takt. | Walzer, Polka oder Tango vom Band, bunte Tücher zum Schwingen #sinne
+Wir tanzen im Sitzen: schunkeln, Füße tippen, Arme schwingen. #aktiv
+Was macht Tanzen mit der Stimmung? #schluss
+
+[thema-musik] Musik und Lieder
+Welche Musik hören Sie am liebsten? #einstieg
+Welches Lied können Sie auswendig? #einstieg
+Welche Instrumente kennen Sie?
+Wo wurde früher gesungen?
+Welche Lieder singt man zu welcher Jahreszeit?
+Welche Schlager waren in Ihrer Jugend beliebt?
+Womit hörte man früher Musik?
+Was ist ein Ohrwurm?
+Wer hat bei Ihnen zu Hause gesungen? #bio
+Bei welchem Lied kommen Ihnen die Tränen? #bio
+Wir lauschen einem Instrument und erraten es. | Mundharmonika, Glöckchen, Triangel, Rassel oder Aufnahmen #sinne
+Wir summen ein Lied, die anderen raten, welches es ist. #aktiv
+Welches Lied soll uns heute hinausbegleiten? #schluss
+
+[thema-kino] Kino, Radio und Fernsehen
+Welchen Film haben Sie nie vergessen? #einstieg
+Für welchen Filmstar haben Sie geschwärmt? #einstieg
+Wie lief ein Kinobesuch früher ab?
+Was kostete eine Kinokarte?
+Welche Sendungen liefen im Radio?
+Welche Fernsehsendung hat die ganze Familie gesehen?
+Welche Schauspielerinnen und Schauspieler kennen Sie von früher?
+Was war ein Straßenfeger?
+Wann waren Sie zum ersten Mal im Kino? #bio
+Mit wem sind Sie ins Kino gegangen? #bio
+Welche Sendung durften Sie als Kind nicht sehen? #bio
+Wir betrachten Bilder von Filmstars. | Alte Filmprogramme, Starpostkarten, Illustrierte #sinne
+Wir spielen eine Filmszene ohne Worte, die anderen raten. #aktiv
+Was war am Kino schöner als am Fernsehen? #schluss
+
+[thema-reisen] Reisen und Urlaub
+Wohin ging Ihre schönste Reise? #einstieg
+Verreisen Sie gern, oder ist es zu Hause am schönsten? #einstieg
+Wohin fuhr man früher in den Urlaub?
+Womit reiste man?
+Was gehört in einen Koffer?
+Was nahm man als Proviant mit?
+Was schrieb man auf eine Postkarte?
+Was brachte man als Andenken mit?
+Wann haben Sie zum ersten Mal das Meer oder die Berge gesehen? #bio
+Was ist Ihnen unterwegs Lustiges passiert? #bio
+Wir betrachten Postkarten und Landkarten. | Alte Postkarten, eine Landkarte, ein Koffer zum Packen #sinne
+Wir packen einen Koffer: „Ich packe meinen Koffer und nehme mit …“ #aktiv
+Was bringt man von einer Reise mit, das man nicht einpacken kann? #schluss
+
+[thema-eisenbahn] Eisenbahn
+Fahren Sie gern mit dem Zug? #einstieg
+Welches Geräusch macht eine Dampflok? #einstieg
+Wer arbeitet alles bei der Eisenbahn?
+Was gab es früher an einem Bahnhof?
+Was waren erste, zweite und dritte Klasse?
+Was nahm man mit auf eine lange Zugfahrt?
+Was sieht man aus dem Zugfenster?
+Welche Lieder und Geschichten von der Eisenbahn kennen Sie?
+Wohin sind Sie regelmäßig mit dem Zug gefahren? #bio
+Haben Sie einmal einen Zug verpasst? #bio
+Wen haben Sie am Bahnhof abgeholt oder verabschiedet? #bio
+Wir pfeifen, knipsen Fahrkarten und winken. | Eine Trillerpfeife, alte Fahrkarten, eine Schaffnermütze #sinne
+Wir fahren Zug im Sitzen: langsam anfahren, schneller werden, bremsen. #aktiv
+Was ist das Schöne am Zugfahren? #schluss
+
+[thema-auto] Auto und Motorrad
+Hatten Sie ein Auto oder ein Motorrad? #einstieg
+Welche Automarken kennen Sie? #einstieg
+Welche Autos fuhren in Ihrer Jugend auf der Straße?
+Was musste man an einem Auto alles selbst machen?
+Was kostete der Liter Benzin?
+Wohin gingen die ersten Ausflüge mit dem Auto?
+Wie sah der Straßenverkehr früher aus?
+Welche Teile hat ein Auto?
+Wie war Ihre Fahrprüfung? #bio
+Wer durfte bei Ihnen fahren, wer saß daneben? #bio
+Hatten Sie einmal eine Panne oder einen Blechschaden? #bio
+Wir betrachten Bilder alter Autos und hupen. | Modellautos, Fotos von Käfer, Trabant und Isetta, ein Autoschlüssel #sinne
+Wir fahren Auto im Sitzen: lenken, schalten, blinken, bremsen. #aktiv
+Was bedeutete das erste Auto für eine Familie? #schluss
+
+[thema-fahrrad] Fahrrad
+Können Sie Fahrrad fahren? #einstieg
+Wie klingt eine Fahrradklingel? #einstieg
+Welche Teile hat ein Fahrrad?
+Wofür brauchte man das Fahrrad früher?
+Wie flickt man einen Reifen?
+Was nahm man auf eine Radtour mit?
+Wer fuhr alles mit dem Rad zur Arbeit?
+Was musste man beim Fahren mit Rock oder weiter Hose beachten?
+Wer hat Ihnen das Radfahren beigebracht? #bio
+Wie sah Ihr erstes Fahrrad aus? #bio
+Wohin sind Sie mit dem Rad gefahren? #bio
+Sind Sie einmal gestürzt? #bio
+Wir klingeln und drehen an einer Luftpumpe. | Eine Fahrradklingel, eine Luftpumpe, Flickzeug #sinne
+Wir fahren Rad im Sitzen: treten, lenken, klingeln, bergauf und bergab. #aktiv
+Welche Radtour würden Sie gern noch einmal machen? #schluss
+
+[thema-sport] Sport und Bewegung
+Welchen Sport mögen Sie? #einstieg
+Schauen Sie lieber zu oder machen Sie lieber mit? #einstieg
+Welche Sportarten kennen Sie?
+Welche Sportvereine gab es bei Ihnen?
+Wie sah der Turnunterricht in der Schule aus?
+Welche großen Sportereignisse haben Sie verfolgt?
+Welche berühmten Sportler kennen Sie?
+Was ist ein guter Verlierer?
+Welchen Sport haben Sie selbst getrieben? #bio
+Für welche Mannschaft haben Sie mitgefiebert? #bio
+Wie haben Sie das Endspiel 1954 erlebt? #bio
+Haben Sie einmal eine Urkunde oder einen Pokal gewonnen? #bio
+Wir fühlen verschiedene Bälle. | Fußball, Tennisball, Tischtennisball, Kegelkugel oder Bilder davon #sinne
+Wir machen Sport im Sitzen: schwimmen, boxen, rudern, Rad fahren. #aktiv
+Wie halten Sie sich heute beweglich? #schluss
+
+[thema-heimat] Heimat
+Welches Bild sehen Sie vor sich, wenn Sie an zu Hause denken? #einstieg
+Was ist typisch für Ihre Gegend?
+Welche Mundart spricht man dort?
+Welches Gericht gibt es nur dort?
+Welche Lieder gehören zu Ihrer Heimat?
+Welche Sagen und Geschichten erzählt man sich dort?
+Was zeigt man einem Gast zuerst?
+Wer waren Ihre Nachbarn? #bio
+Welches Wort aus Ihrer Mundart mögen Sie besonders? #bio
+Wann waren Sie zuletzt dort? #bio
+Wir betrachten Ansichtskarten und kosten etwas Typisches. | Ansichtskarten, eine Landkarte, eine Spezialität aus der Gegend #sinne
+Wir sagen reihum „Guten Tag“ und „Auf Wiedersehen“ in unserer Mundart. #aktiv
+Kann man an mehreren Orten zu Hause sein? #schluss
+
+[thema-maerchen] Märchen und Geschichten
+Welches ist Ihr Lieblingsmärchen? #einstieg
+Wie fangen Märchen an, und wie hören sie auf? #einstieg
+Welche Märchen kennen Sie?
+Welche Figuren kommen in Märchen immer wieder vor?
+Welche Zahlen sind in Märchen wichtig?
+Welche Sprüche aus Märchen kennen Sie?
+Was lernt man aus Märchen?
+Welche Märchen sind eigentlich ganz schön grausam?
+Wer hat Ihnen Märchen erzählt oder vorgelesen? #bio
+Vor welchem Märchen haben Sie sich gefürchtet? #bio
+Welche Märchen haben Sie Ihren Kindern erzählt? #bio
+Welche Märchenfigur wären Sie gern gewesen? #bio
+Wir fühlen Märchendinge im Säckchen. | Ein Apfel, ein Kamm, ein Spiegel, eine Erbse, ein goldener Ball #sinne
+Wir ergänzen: „Spieglein, Spieglein an der Wand …“ und „Knusper, knusper, Knäuschen …“ #aktiv
+Brauchen auch Erwachsene Märchen? #schluss
+
+[thema-gesundheit] Gesundheit und Hausmittel
+Was tun Sie, um gesund zu bleiben? #einstieg
+Welches Hausmittel kennt jeder? #einstieg
+Was half früher bei Husten und Erkältung?
+Was half bei Bauchweh, Fieber und Zahnweh?
+Welche Kräuter und Tees helfen wobei?
+Wann kam der Doktor ins Haus?
+Was stand in der Hausapotheke?
+Welche Ratschläge der Großmutter kennen Sie?
+Womit hat Ihre Mutter Sie gepflegt, wenn Sie krank waren? #bio
+Welche Kinderkrankheiten hatten Sie? #bio
+Mussten Sie Lebertran nehmen? #bio
+Was hat Ihnen immer geholfen? #bio
+Wir riechen an Tees und Salben. | Kamille, Pfefferminz, Salbei, Fenchel, eine Dose Hautcreme, Franzbranntwein #sinne
+Wir klopfen uns von oben bis unten ab und atmen tief durch. #aktiv
+Was ist die beste Medizin? #schluss
+
+[thema-geld] Geld und Sparen
+Sind Sie eher sparsam oder großzügig? #einstieg
+Wie hieß das Geld, mit dem Sie groß geworden sind? #einstieg
+Welche Münzen und Scheine gab es?
+Was konnte man für eine Mark kaufen?
+Wie hat man früher gespart?
+Wer verwaltete in der Familie das Geld?
+Welche Sprichwörter über Geld kennen Sie?
+Was kann man mit Geld nicht kaufen?
+Bekamen Sie Taschengeld? #bio
+Worauf haben Sie lange gespart? #bio
+Wie haben Sie die Umstellung des Geldes erlebt? #bio
+Wir fühlen und zählen alte Münzen. | Alte Münzen und Scheine, eine Spardose, ein Portemonnaie #sinne
+Wir rechnen: Was kosten drei Brötchen zu je zehn Pfennig und ein Liter Milch für fünfzig? #aktiv
+Macht Geld glücklich? #schluss
+
+[thema-post] Post und Briefe
+Schreiben Sie lieber oder telefonieren Sie lieber? #einstieg
+Was brachte der Briefträger alles?
+Wie beginnt und wie endet ein Brief?
+Was ist ein Telegramm?
+Was schreibt man auf eine Urlaubskarte?
+Wo konnte man früher telefonieren?
+Wer sammelte Briefmarken?
+Von wem haben Sie die schönsten Briefe bekommen? #bio
+Haben Sie Liebesbriefe geschrieben oder aufgehoben? #bio
+Hatten Sie eine Brieffreundin oder einen Brieffreund? #bio
+Wann hatten Sie Ihr erstes Telefon? #bio
+Wir betrachten alte Briefe, Marken und Postkarten. | Alte Postkarten, Briefmarken, ein Füller, Briefpapier #sinne
+Wir schreiben gemeinsam eine Postkarte: Jede und jeder sagt einen Satz. #aktiv
+Wem würden Sie heute gern schreiben? #schluss
+
+[thema-sonntag] Sonntag
+Was ist für Sie ein richtiger Sonntag? #einstieg
+Wie klingt ein Sonntagmorgen? #einstieg
+Was zog man am Sonntag an?
+Was gab es am Sonntag zu essen?
+Was durfte man am Sonntag nicht tun?
+Wohin ging der Sonntagsspaziergang?
+Wer kam am Sonntag zu Besuch?
+Was gab es zum Sonntagskaffee?
+Wie verlief der Sonntag in Ihrer Kindheit? #bio
+Sind Sie zur Kirche gegangen? #bio
+Was haben Sie am Sonntagnachmittag am liebsten gemacht? #bio
+Welcher Sonntag ist Ihnen besonders in Erinnerung? #bio
+Wir hören Glocken und riechen Kaffee und Rasierwasser. | Glockenläuten vom Band, Kaffee, Kölnisch Wasser, eine weiße Tischdecke #sinne
+Wir decken in Gedanken den Sonntagstisch: Was kommt alles darauf? #aktiv
+Was macht den Sonntag heute zu etwas Besonderem? #schluss
+
+[thema-freundschaft] Freundschaft und Nachbarschaft
+Was macht einen guten Freund oder eine gute Freundin aus? #einstieg
+Wie findet man Freunde?
+Was tun Freunde füreinander?
+Was kann eine Freundschaft zerstören, und wie versöhnt man sich?
+Welche Sprichwörter über Freundschaft kennen Sie?
+Wer war die Freundin oder der Freund Ihrer Kindheit? #bio
+Welche Freundschaft hat am längsten gehalten? #bio
+Wer hat Ihnen in der Not geholfen? #bio
+Mit welchen Nachbarn haben Sie gern über den Zaun geredet? #bio
+Wir reichen uns die Hände im Kreis. | Fotos von Freunden, ein Poesiealbum #sinne
+Wir sagen der Person neben uns etwas Freundliches. #aktiv
+Wem möchten Sie heute Danke sagen? #schluss
+
+[thema-glueck] Glück
+Was ist für Sie Glück? #einstieg
+Wann waren Sie heute schon ein bisschen glücklich? #einstieg
+Welche Glücksbringer kennen Sie?
+Was soll Unglück bringen?
+Welche Sprichwörter über das Glück kennen Sie?
+Was ist der Unterschied zwischen Glück haben und glücklich sein?
+Kann man Glück lernen?
+Was sind die kleinen Glücksmomente im Alltag?
+Wann hatten Sie in Ihrem Leben großes Glück? #bio
+Was war der glücklichste Tag Ihres Lebens? #bio
+Hatten Sie einen Glücksbringer? #bio
+Wir suchen ein vierblättriges Kleeblatt und halten einen Glückspfennig. | Ein Glückspfennig, ein Kleeblatt, ein Hufeisen, ein Marienkäfer aus Schokolade #sinne
+Wir wünschen reihum jemandem Glück, mit Namen. #aktiv
+Was macht Sie zufrieden? #schluss

@@ -593,11 +593,9 @@ Zeitungspapier | Zeitung, Papier, Zeit, Tier, Geiz, Reis, Ziege
 
 [kategorien] Kategorien für Stadt, Land, Fluss
 Fluss oder See
-Berg oder Gebirge
 Mädchenname
 Jungenname
 Säugetier
-Vogel
 Fisch oder Meerestier
 Insekt oder Krabbeltier
 Beruf von früher
@@ -610,30 +608,23 @@ Etwas zum Essen
 Etwas zum Trinken
 Kuchen oder Gebäck
 Suppe oder Eintopf
-Süßigkeit
 Etwas aus dem Kühlschrank
 Gegenstand im Haushalt
 Etwas in der Küche
 Etwas im Wohnzimmer
 Etwas im Badezimmer
 Etwas im Keller
-Etwas im Garten
 Etwas im Kleiderschrank
 Etwas im Nähkasten
 Etwas im Werkzeugkasten
 Etwas in der Handtasche
-Möbelstück
 Stoff oder Material
 Schmuck oder Zubehör
 Spielzeug
-Spiel
-Sportart
 Tanz oder Musikstück
 Lied
-Märchenfigur
 Berühmte Person
 Schauspieler oder Sängerin
-Automarke
 Fahrzeug
 Etwas am Bahnhof
 Urlaubsziel
@@ -643,10 +634,8 @@ Etwas vom Wochenmarkt
 Etwas in der Schule
 Etwas in der Kirche
 Etwas beim Arzt
-Körperteil
 Krankheit oder Wehwehchen
 Hausmittel
-Farbe
 Wetter
 Etwas am Himmel
 Etwas im Wald
@@ -656,7 +645,6 @@ Etwas, das rund ist
 Etwas, das weich ist
 Etwas, das gut riecht
 Etwas, das Krach macht
-Etwas aus Holz
 Etwas aus Metall
 Etwas aus Stoff
 Etwas, das man verschenkt
@@ -669,7 +657,6 @@ Etwas im Herbst
 Etwas im Winter
 Tätigkeit im Haushalt
 Tätigkeit im Garten
-Hobby
 Eigenschaft eines Menschen
 Kosename
 Schimpfwort (ein harmloses)
@@ -677,23 +664,12 @@ Grund für eine Verspätung
 Etwas, das glücklich macht
 
 [kategorien-kinder] Kategorien für Kinder
-Spielzeug
-Farbe
 Etwas zum Anziehen
-Etwas im Kinderzimmer
 Etwas auf dem Spielplatz
 Tier im Zoo
 Tier auf dem Bauernhof
-Süßigkeit
-Fahrzeug
 Etwas, das fliegt
 Etwas, das schwimmt
-Etwas Rundes
-Etwas Weiches
-Märchenfigur
-Etwas in der Schule
-Beruf
-Körperteil
 Etwas im Wald
 Etwas am Himmel
 Etwas zum Trinken
@@ -701,7 +677,6 @@ Etwas, das Krach macht
 Etwas im Garten
 
 [abc-themen] Themen für die ABC-Runde
-Blumen und Pflanzen
 Im Garten
 In der Küche
 Beim Backen
@@ -709,7 +684,6 @@ Auf dem Wochenmarkt
 Im Kleiderschrank
 Im Haushalt
 Handwerk und Werkzeug
-Berufe
 Auf dem Bauernhof
 Im Wald
 Am Meer
@@ -737,15 +711,11 @@ Mädchennamen
 Jungennamen
 Länder der Erde
 Flüsse und Seen
-Essen und Trinken
 Süßes
-Getränke
 Kräuter und Gewürze
 Körper und Gesundheit
 Gefühle
-Schöne Wörter
 Dinge, die Freude machen
-Hobbys
 Was man verschenken kann
 Was es früher gab
 Was in eine Handtasche passt

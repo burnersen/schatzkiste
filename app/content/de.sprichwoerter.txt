@@ -25,7 +25,6 @@ Der Mensch lebt nicht ... | vom Brot allein
 Der Prophet gilt nichts ... | im eigenen Land
 Der Teufel steckt ... | im Detail
 Der Zweck heiligt ... | die Mittel
-Die Axt im Haus ... | erspart den Zimmermann
 Die Hoffnung stirbt ... | zuletzt
 Die Ratten verlassen ... | das sinkende Schiff
 Durch Schaden ... | wird man klug #leicht
@@ -57,7 +56,6 @@ Keine Antwort ist ... | auch eine Antwort
 Keine Regel ... | ohne Ausnahme
 Kinder und Narren ... | sagen die Wahrheit
 Kleine Geschenke erhalten ... | die Freundschaft
-Kommt Zeit, ... | kommt Rat #leicht
 Lachen ist ... | die beste Medizin #leicht
 Lehrjahre sind ... | keine Herrenjahre
 Liebe macht ... | blind #leicht
@@ -135,7 +133,6 @@ Die Sonne bringt es ... | an den Tag
 Dummheit und Stolz ... | wachsen auf einem Holz
 Ein Mann, ... | ein Wort
 Einigkeit macht ... | stark
-Ende gut, ... | alles gut #leicht
 Erst die Arbeit, ... | dann das Vergnügen #leicht
 Es fällt kein Meister ... | vom Himmel
 Fünf sind geladen, zehn sind gekommen, ... | gieß Wasser zur Suppe, heiß alle willkommen #schwer
@@ -332,10 +329,8 @@ recht und ... | billig
 alt und ... | jung #leicht
 arm und ... | reich #leicht
 groß und ... | klein #leicht
-dick und ... | dünn #leicht
 hoch und ... | heilig
 klein, aber ... | fein
-kurz und ... | gut
 Zucker und ... | Zimt
 Erbsen und ... | Möhren
 Kartoffeln und ... | Quark
@@ -431,7 +426,6 @@ aufpassen wie ... | ein Luchs
 schreien wie ... | am Spieß
 Augen wie ... | ein Adler
 ein Gedächtnis wie ... | ein Elefant
-ein Gedächtnis wie ... | ein Sieb
 eine Haut wie ... | Pfirsich
 Hände wie ... | Schaufeln
 Nerven wie ... | Drahtseile
@@ -463,7 +457,6 @@ Ist's an Lichtmess hell und rein, ... | wird's ein langer Winter sein #m2
 Im Februar Schnee und Eis ... | macht den Sommer heiß #m2
 Wenn im Februar die Mücken geigen, ... | müssen sie im Märzen schweigen #m2
 Märzenschnee ... | tut den Saaten weh #m3
-Im Märzen der Bauer ... | die Rösslein einspannt | Das ist zugleich der Anfang eines Volksliedes. #m3 #leicht
 Ein feuchter März ... | ist des Bauern Schmerz #m3
 Wenn im März viel Winde wehn, ... | wird's im Maien warm und schön #m3
 April, April, ... | der macht, was er will #m4 #leicht

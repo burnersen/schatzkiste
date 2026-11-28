@@ -1,0 +1,599 @@
+# Schatzkiste – Lebensbuch: biografische Fragen entlang der Lebensphasen. Offene Fragen ohne Richtig und Falsch.
+# Frage | (leer) | Nachfragen zum Vertiefen. Fragen mit #behutsam erscheinen nur, wenn sie in den Einstellungen eingeschaltet sind.
+
+[lebensphasen] Lebensphasen
+leben-elternhaus | 🏡 Elternhaus und Herkunft
+leben-kindheit | 🧒 Kindheit und Spiele
+leben-schule | 🎒 Schulzeit
+leben-jugend | 💃 Jugend und Tanz
+leben-beruf | 🛠️ Lehre und Beruf
+leben-liebe | 💍 Liebe und Hochzeit
+leben-familie | 👨‍👩‍👧 Familie und Kinder
+leben-wohnen | 🛋️ Wohnen und Haushalt
+leben-essen | 🍲 Essen und Trinken
+leben-feste | 🎄 Feste und Bräuche
+leben-freizeit | 🎣 Freizeit, Vereine und Hobbys
+leben-reisen | 🧳 Reisen und Unterwegssein
+leben-tiere | 🐕 Tiere und Natur
+leben-glaube | ⛪ Glaube und Werte
+leben-heimat | 🗺️ Heimat und Nachbarschaft
+leben-wandel | 📺 Wandel der Zeit und Technik
+leben-weisheit | 🌟 Stolz, Lebensweisheit und Wünsche
+leben-schweres | 🕊️ Schwere Zeiten #behutsam
+
+[leben-elternhaus] Elternhaus und Herkunft
+Wo sind Sie geboren? | | War es ein Dorf oder eine Stadt? Wie sah es dort aus?
+Wie hießen Ihre Eltern? | | Wie wurden sie gerufen?
+Was hat Ihr Vater gearbeitet? | | Haben Sie ihn bei der Arbeit erlebt?
+Was hat Ihre Mutter gearbeitet, im Haus oder außer Haus? | | Was konnte sie besonders gut?
+Wie viele Geschwister hatten Sie? | | Waren Sie das älteste, das jüngste oder mittendrin?
+Mit welchem Geschwister haben Sie sich am besten verstanden?
+Mussten Sie auf jüngere Geschwister aufpassen?
+Wer wohnte außer den Eltern noch mit im Haus? | | Großeltern, Tanten, Untermieter?
+Wie sah das Haus oder die Wohnung Ihrer Kindheit aus? | | Wie viele Zimmer gab es?
+Wo haben Sie als Kind geschlafen? | | Allein oder mit Geschwistern in einem Bett?
+Welcher Raum war der wichtigste im Haus?
+Wie roch es bei Ihnen zu Hause?
+Was stand in der Küche Ihrer Mutter?
+Gab es einen Garten oder einen Hof? | | Was wuchs dort?
+Wer hatte bei Ihnen zu Hause das Sagen?
+Wie streng waren Ihre Eltern? | | Was durfte man auf keinen Fall?
+Wofür wurden Sie gelobt?
+Welche Aufgaben hatten Sie als Kind im Haushalt?
+Was haben Sie von Ihrer Mutter gelernt, das Sie bis heute können?
+Was haben Sie von Ihrem Vater übernommen?
+Wem aus der Familie sehen Sie ähnlich?
+Welche Sprache oder Mundart wurde bei Ihnen gesprochen? | | Können Sie noch einen Satz sagen?
+Welche Redensarten hörte man bei Ihnen oft?
+Was haben Ihre Großeltern Ihnen erzählt?
+Woran erinnern Sie sich bei Ihrer Großmutter? | | Wie sah sie aus, was hat sie gekocht?
+Woran erinnern Sie sich bei Ihrem Großvater?
+Gab es in der Familie jemanden, über den immer gelacht wurde?
+Gab es ein Familienstück, das weitervererbt wurde? | | Eine Uhr, ein Schmuckstück, ein Möbel?
+Wie wurde bei Ihnen der Sonntag verbracht?
+Wie verliefen die Abende zu Hause? | | Wurde erzählt, gesungen, gespielt, Radio gehört?
+Hatten Sie genug zum Leben, oder war es knapp? | | Woran hat man das gemerkt?
+Was war das Schönste an Ihrem Elternhaus?
+Wann sind Sie von zu Hause ausgezogen? | | Wie war der Abschied?
+Was würden Sie Ihren Eltern heute gern sagen?
+
+[leben-kindheit] Kindheit und Spiele
+Was ist Ihre früheste Erinnerung?
+Was haben Sie als Kind am liebsten gespielt?
+Mit wem haben Sie gespielt? | | Wie hießen die Kinder aus der Straße?
+Wo haben Sie draußen gespielt? | | Auf der Straße, im Hof, am Bach, im Wald?
+Welche Spiele gab es auf der Straße? | | Hinkekästchen, Murmeln, Verstecken, Kreisel?
+Welches Spielzeug hatten Sie? | | War es gekauft oder selbst gemacht?
+Hatten Sie eine Puppe, einen Teddy oder ein Lieblingsspielzeug? | | Wie hieß es?
+Was haben Sie sich als Kind sehnlich gewünscht?
+Was haben Sie als Kind gesammelt?
+Welche Kinderlieder und Abzählreime kannten Sie?
+Wer hat Ihnen Geschichten oder Märchen erzählt?
+Welches Märchen mochten Sie am liebsten? | | Vor welchem haben Sie sich gefürchtet?
+Wovor hatten Sie als Kind Angst?
+Wann waren Sie als Kind besonders glücklich?
+Welchen Streich haben Sie gespielt? | | Kam er heraus?
+Wofür gab es Ärger?
+Was haben Sie im Sommer gemacht? | | Baden, Barfußlaufen, Beeren pflücken?
+Was haben Sie im Winter gemacht? | | Rodeln, Schlittschuh, Schneeballschlacht?
+Wo sind Sie schwimmen gegangen? | | Wer hat es Ihnen beigebracht?
+Wann haben Sie Fahrrad fahren gelernt? | | Auf wessen Rad?
+Was haben Sie als Kind genascht? | | Was bekam man für einen Groschen?
+Bekamen Sie Taschengeld? | | Was haben Sie damit gemacht?
+Was mussten Sie als Kind anziehen? | | Was mochten Sie gar nicht tragen?
+Wer hat Ihre Kleider genäht oder gestrickt?
+Waren Sie ein braves oder ein wildes Kind?
+Welche Krankheiten hatten Sie als Kind? | | Wie wurden Sie gepflegt?
+Welches Hausmittel bekamen Sie, wenn Sie krank waren?
+Wer war Ihr bester Freund oder Ihre beste Freundin?
+Hatten Sie ein Versteck oder einen geheimen Platz?
+Was wollten Sie werden, wenn Sie groß sind?
+Was durften Sie zum ersten Mal ganz allein tun?
+Wie haben Sie Ihren Geburtstag gefeiert?
+Gab es Tiere, mit denen Sie als Kind zu tun hatten?
+Was vermissen Sie aus Ihrer Kindheit?
+
+[leben-schule] Schulzeit
+Wie hieß Ihre Schule, und wo stand sie?
+Wie lang war Ihr Schulweg? | | Sind Sie gelaufen, bei jedem Wetter?
+Wie war Ihr erster Schultag? | | Hatten Sie eine Schultüte?
+Was war in Ihrem Ranzen?
+Worauf haben Sie schreiben gelernt? | | Schiefertafel oder Heft, Griffel oder Feder?
+Welche Schrift haben Sie gelernt? | | Sütterlin?
+Wie viele Kinder saßen in Ihrer Klasse? | | Mehrere Jahrgänge in einem Raum?
+Wie sah das Klassenzimmer aus?
+Saßen Mädchen und Jungen getrennt?
+Wer saß neben Ihnen?
+Wie hieß Ihr Lehrer oder Ihre Lehrerin? | | Wie war er oder sie?
+Vor welchem Lehrer hatten Sie Respekt?
+Welches Fach mochten Sie am liebsten?
+Welches Fach lag Ihnen gar nicht?
+Welche Gedichte mussten Sie auswendig lernen? | | Können Sie noch einen Anfang?
+Welche Lieder wurden in der Schule gesungen?
+Welche Strafen gab es? | | Rohrstock, Nachsitzen, in der Ecke stehen?
+Haben Sie einmal geschwänzt oder abgeschrieben?
+Was haben Sie in der Pause gespielt?
+Was gab es als Pausenbrot?
+Gab es Schulspeisung?
+Wie war der Sportunterricht?
+Hatten Mädchen Handarbeit und Jungen Werken? | | Was haben Sie dort gemacht?
+Gab es Schulausflüge oder Wandertage? | | Wohin?
+Wie war es, wenn es Zeugnisse gab?
+Wer hat Ihnen bei den Hausaufgaben geholfen?
+Mussten Sie neben der Schule zu Hause oder auf dem Feld helfen?
+Wie viele Jahre sind Sie zur Schule gegangen?
+Hätten Sie gern länger gelernt?
+Was stand in Ihrem Poesiealbum?
+Zu wem aus der Schulzeit hatten Sie später noch Kontakt?
+Waren Sie einmal bei einem Klassentreffen?
+Was haben Sie in der Schule fürs Leben gelernt?
+Fiel die Schule in schwere Zeiten? Wie war der Unterricht damals? #behutsam
+
+[leben-jugend] Jugend und Tanz
+Wie haben Sie Ihre Jugend in Erinnerung?
+Was haben junge Leute bei Ihnen am Wochenende gemacht?
+Wo traf man sich? | | Am Dorfplatz, in der Eisdiele, im Jugendheim?
+Wann durften Sie zum ersten Mal abends ausgehen? | | Wann mussten Sie zu Hause sein?
+Haben Sie eine Tanzstunde besucht? | | Wie lief sie ab?
+Welche Tänze haben Sie gelernt?
+Wo wurde getanzt? | | Im Saal, auf dem Dorffest, beim Tanztee?
+Welche Musik war modern, als Sie jung waren?
+Für welchen Sänger oder Filmstar haben Sie geschwärmt?
+Welche Schallplatte hatten Sie zuerst?
+Wie waren Sie frisiert? | | Dauerwelle, Zöpfe, Schmalzlocke?
+Was haben Sie zum Ausgehen angezogen?
+Was fanden Ihre Eltern an der Mode unmöglich?
+Wer war Ihre erste Liebe? | | Wie haben Sie sich kennengelernt?
+Haben Sie Liebesbriefe geschrieben oder bekommen?
+Wer hat Sie zum ersten Mal nach Hause gebracht?
+Wie war Ihr erster Kuss?
+Wie waren die Sitten damals zwischen jungen Männern und Frauen?
+Hatten Sie eine Clique oder beste Freunde?
+Was haben Sie zum ersten Mal ohne Eltern unternommen?
+Wie war Ihre Konfirmation, Kommunion oder Jugendweihe?
+Welchen Sport haben Sie getrieben?
+Waren Sie in einer Jugendgruppe oder einem Verein?
+Sind Sie ins Kino gegangen? | | Was kostete die Karte, wer saß neben Ihnen?
+Haben Sie geraucht oder zum ersten Mal Alkohol probiert?
+Was war Ihr größter Wunsch mit siebzehn?
+Welche Träume hatten Sie für Ihr Leben?
+Was haben Sie von Ihrem ersten Geld gekauft?
+Wann haben Sie sich erwachsen gefühlt?
+Was haben Sie in der Jugend angestellt, wovon die Eltern nichts wussten?
+Was hat Ihnen in der Jugend gefehlt?
+Fiel Ihre Jugend in den Krieg oder die Nachkriegszeit? Wie hat das Ihre Jugend geprägt? #behutsam
+
+[leben-beruf] Lehre und Beruf
+Was wollten Sie werden? Konnten Sie es werden?
+Wer hat entschieden, was Sie lernen?
+Wo haben Sie gelernt? | | Wie hieß der Betrieb oder der Meister?
+Wie war Ihr erster Arbeitstag?
+Was mussten Sie als Lehrling tun? | | Auch fegen und Bier holen?
+Wie viel haben Sie im ersten Lehrjahr verdient?
+Was haben Sie mit dem ersten Lohn gemacht? | | Mussten Sie zu Hause etwas abgeben?
+Wie sah Ihre Arbeitskleidung aus?
+Welches Werkzeug oder Gerät haben Sie täglich benutzt?
+Beschreiben Sie einen ganz normalen Arbeitstag.
+Wann fing die Arbeit an, und wann war Feierabend?
+Wie sind Sie zur Arbeit gekommen?
+Was hatten Sie zum Mittag dabei? | | Henkelmann, Stullen, Kantine?
+Wie war Ihr Chef oder Ihre Chefin?
+Wie haben Sie sich mit den Kolleginnen und Kollegen verstanden?
+Was konnten Sie in Ihrem Beruf besonders gut?
+Was war das Schwerste an Ihrer Arbeit?
+Worauf waren Sie bei der Arbeit stolz?
+Ist Ihnen einmal etwas gründlich schiefgegangen?
+Haben Sie den Beruf oder die Stelle gewechselt? | | Warum?
+Haben Sie als Frau gearbeitet, als die Kinder da waren? | | Wie ging das?
+War die Arbeit im Haus und für die Familie Ihr Beruf? | | Wie sah Ihr Tag aus?
+Haben Sie in der Landwirtschaft gearbeitet? | | Welche Arbeit kam in welcher Jahreszeit?
+Gab es Betriebsfeiern oder Betriebsausflüge?
+Wie hat sich Ihr Beruf im Lauf der Jahre verändert?
+Welche Maschine oder Erfindung hat Ihre Arbeit leichter gemacht?
+Gibt es Ihren Beruf heute noch?
+Was würden Sie einem Lehrling von heute zeigen?
+Hätten Sie gern etwas anderes gelernt?
+Wie war der letzte Arbeitstag vor der Rente?
+Was haben Sie an der Arbeit vermisst, als Sie aufhörten?
+Welche Arbeit machen Ihre Hände heute noch wie von selbst?
+
+[leben-liebe] Liebe und Hochzeit
+Wie haben Sie Ihren Mann oder Ihre Frau kennengelernt?
+Was hat Ihnen an ihm oder ihr zuerst gefallen?
+Wer hat den ersten Schritt gemacht?
+Wohin sind Sie zusammen ausgegangen?
+Wie haben die Eltern reagiert?
+Wie lange waren Sie verlobt? | | Gab es eine Verlobungsfeier?
+Wie war der Heiratsantrag?
+Wann und wo haben Sie geheiratet?
+Was haben Sie zur Hochzeit getragen? | | Wer hat das Kleid genäht?
+Wie sah der Brautstrauß aus?
+Wer waren die Trauzeugen?
+Gab es einen Polterabend?
+Wie wurde gefeiert? | | Wie viele Gäste, was gab es zu essen?
+Welche Musik wurde gespielt, was war der erste Tanz?
+Welche Hochzeitsbräuche gab es bei Ihnen?
+Was bekamen Sie zur Hochzeit geschenkt?
+Gab es eine Hochzeitsreise? | | Wohin?
+Wie sah Ihre Aussteuer aus?
+Wo haben Sie als junges Paar gewohnt?
+Wie haben Sie das erste gemeinsame Geld eingeteilt?
+Wer hat bei Ihnen was im Haushalt gemacht?
+Worüber haben Sie gestritten, und wie haben Sie sich wieder vertragen?
+Was haben Sie gern zusammen unternommen?
+Wie haben Sie Hochzeitstage gefeiert? | | Gab es eine silberne oder goldene Hochzeit?
+Welchen Kosenamen hatten Sie füreinander?
+Was war das schönste Geschenk, das Sie von Ihrem Partner bekommen haben?
+Was ist das Geheimnis einer langen Ehe?
+Wenn Sie nicht geheiratet haben: Wie haben Sie Ihr Leben eingerichtet?
+Welche Menschen standen Ihnen besonders nahe?
+Was bedeutet Liebe für Sie?
+Welches Liebeslied gehört zu Ihrem Leben?
+Was würden Sie jungen Paaren mitgeben?
+Mussten Sie von Ihrem Partner Abschied nehmen? Was hat Ihnen geholfen? #behutsam
+
+[leben-familie] Familie und Kinder
+Haben Sie Kinder? Wie heißen sie?
+Wie haben Sie die Namen ausgesucht?
+Wo sind Ihre Kinder zur Welt gekommen? | | Zu Hause oder im Krankenhaus?
+Wie war es, das erste Kind im Arm zu halten?
+Wer hat Ihnen in der ersten Zeit geholfen?
+Wie wurden die Kinder gewickelt und gebadet?
+Welche Schlaflieder haben Sie gesungen?
+Welche Geschichten haben Sie vorgelesen oder erzählt?
+Was haben Ihre Kinder am liebsten gespielt?
+Was haben Sie für die Kinder genäht, gestrickt oder gebaut?
+Welche Regeln galten bei Ihnen zu Hause?
+Was war Ihnen in der Erziehung wichtig?
+Was haben Sie anders gemacht als Ihre eigenen Eltern?
+Wie haben Sie Kindergeburtstage gefeiert?
+Was haben Sie als Familie am Wochenende unternommen?
+Wohin ging es mit den Kindern in die Ferien?
+Welchen Streich haben Ihre Kinder gespielt?
+Worüber haben Sie sich große Sorgen gemacht?
+Worauf waren Sie bei Ihren Kindern stolz?
+Wie war es, als die Kinder aus dem Haus gingen?
+Haben Sie Enkel oder Urenkel? | | Was unternehmen Sie mit ihnen?
+Was können Enkel von Großeltern lernen?
+Was haben Sie von Ihren Kindern gelernt?
+Wer in der Familie hält alle zusammen?
+Wie oft kam die Verwandtschaft zusammen? | | Zu welchen Anlässen?
+Wer war Ihre liebste Tante oder Ihr liebster Onkel?
+Welche Familiengeschichte wird immer wieder erzählt?
+Welches Rezept wird in der Familie weitergegeben?
+Wenn Sie keine Kinder haben: Welche Kinder waren Ihnen wichtig? | | Patenkinder, Nichten, Neffen, Nachbarskinder?
+Was wünschen Sie Ihrer Familie?
+Was soll in Ihrer Familie nicht vergessen werden?
+
+[leben-wohnen] Wohnen und Haushalt
+Wo haben Sie im Lauf Ihres Lebens überall gewohnt?
+Haben Sie ein Haus gebaut oder gekauft? | | Wer hat beim Bauen geholfen?
+Wie war die gute Stube eingerichtet?
+Was hing bei Ihnen an der Wand?
+Womit wurde geheizt? | | Wer hat morgens Feuer gemacht?
+Wo wurden die Kohlen gelagert?
+Gab es ein Badezimmer? | | Wo wurde gebadet?
+Wo war die Toilette?
+Wann kam fließendes Wasser, wann Strom ins Haus?
+Wie lief bei Ihnen der Waschtag ab?
+Wann bekamen Sie die erste Waschmaschine? | | Was hat sich dadurch geändert?
+Wann kam der erste Kühlschrank? | | Wie wurde vorher gekühlt?
+Wie haben Sie Vorräte für den Winter angelegt?
+Was stand in Ihrem Keller?
+Was haben Sie eingekocht?
+Wie sah Ihr Wochenplan im Haushalt aus? | | Montags Wäsche, samstags putzen?
+Wie lief der große Frühjahrsputz ab?
+Wer hat bei Ihnen repariert, wenn etwas kaputt war?
+Was wurde selbst genäht oder gestopft?
+Welches Haushaltsgerät war Ihnen das liebste?
+Was haben Sie im Haushalt gern gemacht, was gar nicht?
+Wie haben Sie Ihr Wohnzimmer zu Festen geschmückt?
+Hatten Sie einen Garten oder Balkon? | | Was wuchs dort?
+Welche Blumen standen auf Ihrer Fensterbank?
+Wie war das Verhältnis zu den Nachbarn im Haus?
+Was haben Sie aus Ihrer früheren Wohnung mitgenommen?
+Welcher Gegenstand bedeutet Ihnen besonders viel?
+Was macht einen Ort für Sie zum Zuhause?
+Was vermissen Sie von Ihrem alten Zuhause?
+
+[leben-essen] Essen und Trinken
+Was gab es bei Ihnen zu Hause zum Frühstück?
+Was kam an einem ganz normalen Wochentag auf den Tisch?
+Was gab es am Sonntag?
+Was gab es freitags?
+Welches Gericht Ihrer Mutter konnte niemand so gut wie sie?
+Was mussten Sie als Kind essen, obwohl Sie es nicht mochten?
+Wie waren die Tischsitten? | | Wurde gebetet, durfte man reden?
+Wer saß wo am Tisch?
+Was haben Sie selbst am liebsten gekocht?
+Welches Rezept können Sie noch auswendig?
+Was haben Sie zu Festen gebacken?
+Welcher Kuchen gehörte zum Sonntagskaffee?
+Was wurde aus Resten gemacht?
+Was gab es, wenn das Geld knapp war?
+Was kam aus dem eigenen Garten oder Stall?
+Wurde bei Ihnen geschlachtet? | | Wie lief ein Schlachtfest ab?
+Was wurde eingekocht, eingelegt oder getrocknet?
+Wo haben Sie eingekauft? | | Beim Bäcker, beim Kaufmann, auf dem Markt?
+Was hat ein Brot, ein Liter Milch gekostet?
+Was war etwas ganz Besonderes? | | Bohnenkaffee, Apfelsinen, Schokolade?
+Wann haben Sie zum ersten Mal etwas Fremdes gegessen? | | Pizza, Spaghetti, Ananas?
+Was haben Sie getrunken? | | Muckefuck, Malzbier, Brause?
+Welche Getränke gab es zu Festen?
+Sind Sie gern ins Gasthaus oder Café gegangen?
+Was haben Sie bei einem Ausflug zum Picknick eingepackt?
+Was haben Sie Ihren Kindern in die Schule mitgegeben?
+Welches Essen tröstet Sie?
+Welcher Geruch aus der Küche macht Sie glücklich?
+Was würden Sie heute gern noch einmal essen?
+Was würden Sie für uns kochen, wenn Sie könnten?
+Gab es Zeiten, in denen Sie Hunger hatten? Was gab es dann zu essen? #behutsam
+
+[leben-feste] Feste und Bräuche
+Wie haben Sie als Kind Weihnachten gefeiert? #weihnachten
+Wann wurde der Baum geschmückt, und womit? #weihnachten
+Was gab es am Heiligabend zu essen? #weihnachten
+Wie lief die Bescherung ab? | | Mussten Sie ein Gedicht aufsagen? #weihnachten
+Welches Geschenk haben Sie nie vergessen? #weihnachten
+Was wurde in der Adventszeit gebacken? #weihnachten
+Kam bei Ihnen der Nikolaus? | | Hatte er einen Knecht Ruprecht dabei? #weihnachten
+Wie haben Sie Silvester gefeiert? | | Bleigießen, Feuerwerk, Karpfen?
+Wie wurde Fasching, Karneval oder Fastnacht gefeiert? #fasching
+Womit haben Sie Eier gefärbt? #ostern
+Gab es ein Osterfeuer oder andere Osterbräuche? #ostern
+Was wurde am ersten Mai gemacht? | | Maibaum, Tanz in den Mai?
+Wie wurde Pfingsten begangen?
+Wie haben Sie den Muttertag gefeiert?
+Gab es ein Schützenfest, eine Kirmes oder ein Volksfest? | | Was haben Sie dort am liebsten gemacht?
+Sind Sie mit der Laterne gegangen? #herbst
+Wie haben Sie Ihren Geburtstag gefeiert, als Kind und als Erwachsener?
+Welcher Geburtstag war Ihr schönster?
+Wie wurde Namenstag gefeiert?
+Wie liefen Taufen in Ihrer Familie ab?
+Wie war Ihre Konfirmation oder Kommunion?
+Wie wurde eine Hochzeit im Ort gefeiert? #hochzeit
+Welche Bräuche gab es bei einem Richtfest oder Einzug?
+Wie wurden runde Geburtstage und Jubiläen gefeiert?
+Welche Lieder gehörten zu Ihren Festen?
+Welches Festessen gab es nur einmal im Jahr?
+Welchen Brauch gibt es heute nicht mehr?
+Welchen Brauch haben Sie an Ihre Kinder weitergegeben?
+Welches Fest möchten Sie noch einmal genau so feiern?
+Wie wurde bei Ihnen um Verstorbene getrauert, welche Bräuche gab es? #behutsam
+
+[leben-freizeit] Freizeit, Vereine und Hobbys
+Was haben Sie am Feierabend gemacht?
+Wie haben Sie die Sonntage verbracht?
+Welches Hobby hatten Sie?
+Was haben Sie gesammelt?
+Welche Handarbeiten oder Bastelarbeiten haben Sie gemacht? | | Was ist daraus geworden?
+Haben Sie gern gelesen? | | Was?
+Welche Zeitung oder Illustrierte kam ins Haus?
+Welche Radiosendungen haben Sie gehört?
+Welche Fernsehsendungen hat die ganze Familie gesehen?
+Sind Sie gern ins Kino oder Theater gegangen?
+Haben Sie ein Instrument gespielt oder im Chor gesungen?
+Welche Lieder haben Sie zu Hause gesungen?
+Waren Sie in einem Verein? | | Sport, Gesang, Schützen, Kleingarten, Feuerwehr?
+Welches Ehrenamt hatten Sie?
+Welchen Sport haben Sie getrieben oder gern angesehen?
+Für welchen Fußballverein haben Sie mitgefiebert?
+Welche Karten oder Brettspiele wurden bei Ihnen gespielt? | | Mit wem?
+Sind Sie kegeln, tanzen oder wandern gegangen?
+Hatten Sie einen Stammtisch oder ein Kaffeekränzchen?
+Haben Sie gern im Garten gearbeitet? | | Was war Ihr ganzer Stolz?
+Haben Sie geangelt, gejagt, Pilze oder Beeren gesammelt?
+Haben Sie fotografiert? | | Was ist auf Ihren liebsten Bildern?
+Haben Sie Briefe geschrieben? | | An wen?
+Was haben Sie selbst gebaut oder gewerkelt?
+Womit konnten Sie die Zeit vergessen?
+Was haben Sie erst spät im Leben für sich entdeckt?
+Was hätten Sie gern noch gelernt?
+Was macht Ihnen heute Freude?
+Womit beschäftigen Sie sich gern, wenn Sie allein sind?
+Wobei können Sie gut entspannen?
+
+[leben-reisen] Reisen und Unterwegssein
+Was war die erste Reise Ihres Lebens?
+Wohin ging Ihr erster Urlaub?
+Wie sind Sie gereist? | | Zug, Bus, Fahrrad, Motorrad, Auto?
+Wie war Ihre erste Fahrt mit der Eisenbahn?
+Wie war Ihre erste Fahrt mit dem Auto? | | Wem gehörte es?
+Was war Ihr erstes eigenes Fahrzeug?
+Haben Sie den Führerschein gemacht? | | Wie war die Fahrprüfung?
+Wann haben Sie zum ersten Mal das Meer gesehen?
+Wann waren Sie zum ersten Mal in den Bergen?
+Wann waren Sie zum ersten Mal im Ausland?
+Sind Sie einmal geflogen? | | Wie war das?
+Sind Sie einmal mit dem Schiff gefahren?
+Haben Sie gezeltet oder in der Jugendherberge übernachtet?
+Was kam in den Koffer?
+Was gab es als Reiseproviant?
+Wer hat die Postkarten geschrieben, und an wen?
+Was haben Sie als Andenken mitgebracht?
+Wohin sind Sie immer wieder gefahren?
+Was war das schönste Fleckchen Erde, das Sie gesehen haben?
+Welche Stadt hat Sie beeindruckt?
+Was ist Ihnen auf einer Reise Lustiges passiert?
+Was ist auf einer Reise einmal schiefgegangen?
+Wohin gingen die Sonntagsausflüge?
+Welche Verwandten haben Sie besucht, und wie kamen Sie hin?
+Sind Sie gern verreist oder lieber zu Hause geblieben?
+Wohin wären Sie gern noch gereist?
+Welches fremde Essen haben Sie unterwegs probiert?
+Welche Sprache haben Sie unterwegs gebraucht?
+Wenn Sie morgen verreisen könnten: Wohin ginge es?
+
+[leben-tiere] Tiere und Natur
+Hatten Sie als Kind ein Tier? | | Wie hieß es?
+Welche Tiere gab es bei Ihnen auf dem Hof oder im Haus?
+Mussten Sie Tiere füttern oder hüten?
+Hatten Sie einen Hund oder eine Katze? | | Was konnte er oder sie Besonderes?
+Hatten Sie Vögel, Fische, Kaninchen oder Tauben?
+Welches Tier ist Ihnen besonders ans Herz gewachsen?
+Vor welchem Tier haben Sie Angst oder Respekt?
+Welches Tier würden Sie gern einmal aus der Nähe sehen?
+Welche Vögel kennen Sie an der Stimme?
+Hatten Sie einen Garten? | | Was haben Sie angebaut?
+Welches Gemüse und Obst hatten Sie im Garten?
+Welche Blumen mochten Sie besonders?
+Welcher Baum stand bei Ihnen am Haus?
+Haben Sie Pilze, Beeren oder Kräuter gesammelt? | | Wo?
+Welche Heilkräuter kannte Ihre Mutter oder Großmutter?
+Wo sind Sie am liebsten spazieren gegangen?
+Welcher Platz in der Natur war Ihr Lieblingsplatz?
+Sind Sie lieber im Wald, am Wasser oder in den Bergen?
+Welches Wetter mögen Sie?
+Welches Unwetter haben Sie nie vergessen?
+Wie hat man früher das Wetter vorhergesagt?
+Welche Bauernregeln kannte man bei Ihnen?
+Was haben Sie bei der Ernte geholfen?
+Was haben Sie aus der Natur mit nach Hause gebracht?
+Was beobachten Sie heute gern aus dem Fenster?
+Was hat sich in der Natur verändert, seit Sie Kind waren?
+Was würden Sie einem Kind draußen zeigen?
+
+[leben-glaube] Glaube und Werte
+Sind Sie religiös erzogen worden?
+Sind Sie sonntags zur Kirche gegangen? | | Wie lief der Kirchgang ab?
+Wie hieß Ihre Kirche oder Gemeinde?
+Welches Kirchenlied mögen Sie besonders?
+Welches Gebet haben Sie als Kind gelernt?
+Wurde bei Ihnen vor dem Essen gebetet?
+Wie war der Konfirmanden- oder Kommunionunterricht?
+Welcher Spruch hat Sie durchs Leben begleitet? | | Ein Konfirmationsspruch, ein Wahlspruch?
+Was hat der Glaube Ihnen in Ihrem Leben bedeutet?
+Gab es einen Pfarrer oder eine Ordensschwester, an die Sie sich erinnern?
+Welche kirchlichen Feste waren Ihnen wichtig?
+Was war Ihren Eltern besonders wichtig? | | Ehrlichkeit, Fleiß, Sparsamkeit?
+Welche Werte haben Sie Ihren Kindern mitgegeben?
+Was gehört sich, und was gehört sich nicht?
+Was bedeutet für Sie Anstand?
+Wann haben Sie jemandem geholfen, der in Not war?
+Wann hat Ihnen jemand geholfen?
+Was bedeutet für Sie Freundschaft?
+Was bedeutet für Sie Verzeihen?
+Was gibt Ihnen Halt, wenn es schwer wird?
+Was tröstet Sie?
+Wofür sind Sie dankbar?
+Woran glauben Sie fest?
+Was halten Sie für das Wichtigste im Leben?
+Was bedeutet für Sie ein gutes Leben?
+Welches Sprichwort halten Sie für wahr?
+Welche Menschen haben Sie als Vorbild gesehen?
+Was möchten Sie weitergeben?
+
+[leben-heimat] Heimat und Nachbarschaft
+Wo ist für Sie Heimat?
+Wie sieht die Landschaft dort aus?
+Welches Wort aus Ihrer Mundart gibt es anderswo nicht?
+Welches Gericht gibt es nur bei Ihnen zu Hause?
+Wie sah Ihr Heimatort aus? | | Kirche, Marktplatz, Schule, Wirtshaus?
+Welche Geschäfte gab es im Ort?
+Wer waren die wichtigen Leute im Ort? | | Pfarrer, Lehrer, Bürgermeister, Doktor?
+Welches Original, welchen besonderen Menschen gab es im Ort?
+Wer wohnte neben Ihnen?
+Wie hat man sich in der Nachbarschaft geholfen?
+Worüber wurde im Ort geredet?
+Wo traf man sich zum Schwatz? | | Am Brunnen, vor dem Laden, über den Zaun?
+Welche Feste feierte das ganze Dorf oder die ganze Straße?
+Welche Vereine gab es?
+Gab es einen Fluss, einen Berg, einen Wald in der Nähe? | | Was haben Sie dort erlebt?
+Welches Gebäude Ihrer Heimat sehen Sie noch vor sich?
+Welches Lied gehört zu Ihrer Heimat?
+Welche Sage oder Geschichte erzählte man sich bei Ihnen?
+Sind Sie in Ihrem Heimatort geblieben oder weggezogen?
+Wie war es, an einem neuen Ort anzukommen?
+Was haben Sie von zu Hause mitgenommen?
+Wann waren Sie zuletzt in Ihrer alten Heimat? | | Was hatte sich verändert?
+Was vermissen Sie von dort?
+Wo haben Sie sich am wohlsten gefühlt?
+Was macht einen guten Nachbarn aus?
+Mussten Sie Ihre Heimat verlassen? Wie war der Weg, und wie war das Ankommen? #behutsam
+
+[leben-wandel] Wandel der Zeit und Technik
+Wann gab es bei Ihnen zum ersten Mal elektrisches Licht?
+Wann hatten Sie das erste Radio? | | Was haben Sie gehört?
+Wann kam der erste Fernseher ins Haus? | | Wer kam alles zum Gucken?
+Welche Sendung war ein Straßenfeger?
+Wann hatten Sie das erste Telefon? | | Wen haben Sie zuerst angerufen?
+Wo ging man vorher hin, wenn man telefonieren musste?
+Wie hat man sich vorher verabredet oder Nachrichten geschickt?
+Wann bekamen Sie die erste Waschmaschine, den ersten Kühlschrank, den ersten Staubsauger?
+Welches Gerät hat Ihr Leben am meisten erleichtert?
+Wann hatten Sie das erste Auto? | | Welche Marke, welche Farbe?
+Wie sah die Straße vor Ihrem Haus früher aus, und wer fuhr dort?
+Wie hat man früher eingekauft, bevor es Supermärkte gab?
+Wie haben sich die Preise verändert? | | Was kostete ein Brot, ein Bier, eine Kinokarte?
+Wie haben Sie die Umstellung auf die D-Mark oder auf den Euro erlebt?
+Was trugen die Leute früher, das man heute nicht mehr sieht?
+Wie hat sich die Mode im Lauf Ihres Lebens geändert?
+Wie haben sich die Umgangsformen geändert? | | Siezen, Grüßen, Hut ziehen?
+Was durften Frauen früher nicht, was heute selbstverständlich ist?
+Wie hat sich die Erziehung der Kinder verändert?
+Was haben Sie als junge Leute anders gemacht als Ihre Eltern?
+Welche Nachricht aus der Welt haben Sie nie vergessen? | | Wo waren Sie, als Sie davon hörten?
+Wie haben Sie die Mondlandung erlebt?
+Wie haben Sie das Wunder von Bern 1954 erlebt?
+Wie haben Sie den Mauerfall erlebt?
+Welche Erfindung hätten Sie nie für möglich gehalten?
+Was von heute hätten Sie früher gern gehabt?
+Was von früher fehlt Ihnen heute?
+Was war früher besser, was ist heute besser?
+Was möchten Sie von der neuen Technik noch lernen?
+
+[leben-weisheit] Stolz, Lebensweisheit und Wünsche
+Worauf in Ihrem Leben sind Sie stolz?
+Was haben Sie gut gemacht?
+Was war Ihr größtes Glück?
+Was war die schönste Zeit Ihres Lebens?
+Was haben Sie geschafft, obwohl es schwer war?
+Wann waren Sie mutig?
+Was haben Sie aus Fehlern gelernt?
+Was würden Sie wieder genauso machen?
+Welcher Mensch hat Ihr Leben am meisten geprägt?
+Wem verdanken Sie viel?
+Was können Sie besonders gut?
+Was mögen andere an Ihnen?
+Welche Eigenschaft hat Ihnen im Leben geholfen?
+Was hat Sie stark gemacht?
+Was hält Sie jung?
+Was haben Sie erst im Alter verstanden?
+Was ist das Gute am Älterwerden?
+Welchen Rat würden Sie Ihrem jüngeren Ich geben?
+Welchen Rat geben Sie jungen Leuten?
+Welcher Satz könnte über Ihrem Leben stehen?
+Welches Lied passt zu Ihrem Leben?
+Was soll einmal von Ihnen erzählt werden?
+Was wünschen Sie sich für die nächste Zeit?
+Welchen Traum haben Sie noch?
+Was möchten Sie noch einmal erleben?
+Was möchten Sie noch jemandem sagen?
+Was macht Sie heute zufrieden?
+Worauf freuen Sie sich morgen?
+
+[leben-schweres] Schwere Zeiten #behutsam
+Wie haben Sie den Krieg als Kind oder als junger Mensch erlebt? | | Niemand muss antworten. Zuhören ist hier das Wichtigste. #behutsam
+Wo waren Sie, als der Krieg zu Ende war? #behutsam
+Wer aus Ihrer Familie war Soldat, und wer kam zurück? #behutsam
+Wie haben Sie die Nächte im Keller oder Bunker erlebt? #behutsam
+Wie war es, wenn die Sirenen heulten? #behutsam
+Mussten Sie fliehen oder wurden Sie vertrieben? Was konnten Sie mitnehmen? #behutsam
+Wie wurden Sie am neuen Ort aufgenommen? #behutsam
+Wie haben Sie den Hunger nach dem Krieg erlebt? Was gab es zu essen? #behutsam
+Wie haben Sie und Ihre Mutter die Familie durchgebracht? #behutsam
+Was haben Sie getauscht oder gehamstert? #behutsam
+Wie haben Sie die Trümmerzeit und den Wiederaufbau erlebt? #behutsam
+Wie haben Sie die Teilung Deutschlands erlebt? Hatten Sie Verwandte auf der anderen Seite? #behutsam
+Wen haben Sie in Ihrem Leben zu früh verloren? #behutsam
+Wie haben Sie Abschied genommen? #behutsam
+Was hat Ihnen in der Trauer geholfen? #behutsam
+Welche Krankheit oder welcher Unfall hat Ihr Leben verändert? #behutsam
+Wie sind Sie durch Zeiten ohne Arbeit oder ohne Geld gekommen? #behutsam
+Welche Sorge hat Sie lange begleitet? #behutsam
+Wer hat Ihnen in der schwersten Zeit beigestanden? #behutsam
+Was hat Ihnen Kraft gegeben, weiterzumachen? #behutsam
+Was haben Sie aus der schweren Zeit fürs Leben mitgenommen? #behutsam
+Was wünschen Sie den jungen Leuten, damit sie so etwas nicht erleben müssen? #behutsam
+Was möchten Sie, dass darüber nicht vergessen wird? #behutsam
+Womit konnten Sie sich später versöhnen? #behutsam

@@ -1,30 +1,14 @@
 # Schatzkiste – Wortschatz: Reime, Gegensätze, Oberbegriffe, Brückenwörter, Teekesselchen, Silbenrätsel, Zungenbrecher, Bilderrätsel
 
 [reime] Reimfamilien
-Tisch | Fisch, frisch, Wisch, Gemisch #leicht
 Rose | Hose, Dose, Soße, lose #leicht
-Katze | Tatze, Matratze, Glatze, Fratze #leicht
 Wein | Bein, Stein, fein, klein, Schein, Schwein #leicht
 Herz | Schmerz, Scherz, März, Kommerz #leicht
-Sonne | Wonne, Tonne, Nonne, Kolonne
-Garten | warten, Karten, starten, die Zarten
-Kuchen | suchen, buchen, fluchen, versuchen
-Tasse | Kasse, Masse, Klasse, Gasse, Terrasse
-Schuh | Kuh, Ruh, zu, du, im Nu
-Brot | rot, Not, Boot, Tod, Schrot, Lot
 Zeit | weit, breit, Kleid, Leid, Streit, bereit
-Hand | Sand, Land, Wand, Band, Rand, Strand #leicht
 Wald | kalt, bald, alt, Halt, Gestalt
 Feld | Geld, Welt, Held, Zelt, bestellt
-Licht | Gesicht, Gedicht, Pflicht, nicht, Gewicht
-Nacht | Macht, acht, Pracht, gelacht, Wacht
 Tag | mag, Schlag, sag, Belag, Vertrag
 Jahr | Haar, klar, Paar, wahr, Gefahr, Schar
-Stern | gern, fern, Kern, Herrn, modern
-Wind | Kind, Rind, blind, geschwind, lind
-Regen | Segen, wegen, legen, bewegen, Degen
-Schnee | Klee, See, Tee, Reh, Fee, Idee
-Eis | heiß, leis, Reis, Preis, Kreis, Fleiß, weiß
 Feuer | teuer, Steuer, Scheuer, Abenteuer, Ungeheuer
 Berg | Zwerg, Werk, Vermerk #schwer
 Tal | Saal, Wahl, kahl, Zahl, Schal, schmal
@@ -37,22 +21,15 @@ Glocke | Locke, Socke, Flocke, Hocke
 Kanne | Pfanne, Wanne, Tanne, Panne, Spanne
 Teller | Keller, heller, schneller, Propeller
 Flasche | Tasche, Asche, Masche, Lasche
-Bett | nett, fett, Brett, Parkett, Kotelett, Etikett
 Schrank | krank, Dank, Bank, schlank, Trank, Gestank
-Uhr | Kur, Spur, nur, Natur, Figur, Frisur
 Kette | Wette, Tablette, Manschette, Serviette, nette
-Ring | Ding, hing, Schmetterling, Frühling, ging
 Kleid | Leid, Neid, Eid, Bescheid, weit
-Hut | gut, Mut, Glut, Wut, Blut, Flut #leicht
 Jacke | Backe, Hacke, Macke, Zacke
-Hose | Rose, Dose, Narkose, Mimose, Matrose
 Socken | locken, trocken, hocken, Glocken, erschrocken
 Knopf | Kopf, Topf, Zopf, Tropf, Schopf #leicht
 Nase | Hase, Vase, Blase, Base, Phase #leicht
 Mund | Hund, rund, bunt, Grund, Pfund, gesund #leicht
 Ohr | Tor, Chor, Rohr, Moor, vor, Humor
-Zahn | Bahn, Hahn, Kahn, Wahn, Schwan, Plan
-Bein | Wein, Stein, Schein, klein, allein, hinein
 Arm | warm, Darm, Schwarm, Alarm, Charme
 Finger | Dinger, Ringer, Zwinger, Überbringer
 Bauch | Rauch, Schlauch, Strauch, Lauch, auch, Brauch
@@ -69,24 +46,16 @@ Tanz | Kranz, Glanz, Schwanz, ganz, Franz
 Spiel | Ziel, viel, Stiel, Kiel, fiel, Profil
 Reise | leise, Speise, Meise, Weise, Kreise, Preise
 Wagen | sagen, tragen, fragen, klagen, Magen, Kragen
-Rad | Bad, Pfad, Grad, Salat, Spinat, Draht
-Zug | Flug, Krug, Pflug, Betrug, klug, genug
 Schiff | Griff, Riff, Pfiff, Kniff, Schliff
-Maus | Haus, Laus, raus, Strauß, Klaus, Applaus #leicht
 Kuh | Schuh, Ruh, zu, du, Känguru
 Schwein | fein, klein, Wein, Bein, allein, Sonnenschein
 Hahn | Bahn, Zahn, Kahn, Schwan, getan
-Ziege | Fliege, Wiege, Liege, Stiege, Siege
 Pferd | Herd, Schwert, Wert, verkehrt, begehrt
-Biene | Schiene, Maschine, Miene, Gardine, Apfelsine
 Fliege | Ziege, Wiege, Liege, Intrige
-Hase | Nase, Vase, Blase, Oase #leicht
 Fuchs | Luchs, Wuchs, Buchs #schwer
-Bär | schwer, leer, Meer, mehr, her, Gewehr
 Schlange | Zange, Stange, Wange, bange, lange
 Traube | Taube, Haube, Laube, Schraube, Glaube
 Nuss | Kuss, Fluss, Schluss, muss, Genuss
-Wurst | Durst #leicht
 Suppe | Puppe, Gruppe, Truppe, Kuppe, Schuppe
 Braten | raten, Taten, Spaten, Soldaten, Tomaten, geraten
 Salz | Schmalz, Malz, Hals, Pfalz, Walz
@@ -380,6 +349,7 @@ Sopran, Alt, Tenor | Stimmlagen im Chor
 Bauer, Springer, Läufer | Schachfiguren
 Karo, Herz, Pik | Farben im Kartenspiel
 
+[passtnicht] Was passt nicht?
 Apfel, Birne, Möhre, Pflaume | Möhre | Sie ist ein Gemüse, die anderen sind Obst. #leicht
 Hund, Katze, Löwe, Hamster | Löwe | Er ist kein Haustier. #leicht
 Rose, Tulpe, Eiche, Nelke | Eiche | Sie ist ein Baum, die anderen sind Blumen. #leicht
