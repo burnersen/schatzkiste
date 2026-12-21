@@ -1,0 +1,263 @@
+# Schatzkiste – Nachschub Wissen: Kennzeichen, Hauptstädte, Maße, Küche, Berufe, Dinge von früher, Symbole, lange Wörter, Lieder
+
+[kennzeichen] Autokennzeichen
+AB | Aschaffenburg
+AN | Ansbach
+AUR | Aurich
+BT | Bayreuth
+BC | Biberach #schwer
+CE | Celle
+CUX | Cuxhaven #leicht
+DA | Darmstadt
+DN | Düren #schwer
+EL | Emsland #schwer
+EMD | Emden #leicht
+ER | Erlangen
+ES | Esslingen
+FD | Fulda
+FF | Frankfurt an der Oder #schwer
+FN | Friedrichshafen, Bodenseekreis
+FÜ | Fürth
+GE | Gelsenkirchen
+GI | Gießen
+GR | Görlitz
+GT | Gütersloh
+HAM | Hamm
+HF | Herford
+HGW | Greifswald
+HI | Hildesheim
+HN | Heilbronn
+HST | Stralsund
+IN | Ingolstadt
+KE | Kempten im Allgäu
+LA | Landshut
+LB | Ludwigsburg
+LER | Leer in Ostfriesland #leicht
+LG | Lüneburg
+LU | Ludwigshafen
+MR | Marburg
+NMS | Neumünster
+OF | Offenbach
+OB | Oberhausen
+PF | Pforzheim
+RO | Rosenheim
+RV | Ravensburg
+RT | Reutlingen
+RÜD | Rüdesheim am Rhein #leicht
+SHG | Schaumburg, Stadthagen #schwer
+SI | Siegen
+SO | Soest
+SP | Speyer
+SW | Schweinfurt
+TÜ | Tübingen #leicht
+UE | Uelzen
+VER | Verden an der Aller
+WE | Weimar
+WF | Wolfenbüttel
+WHV | Wilhelmshaven
+WO | Worms
+WOB | Wolfsburg
+WR | Wernigerode #schwer
+
+[hauptstaedte] Hauptstädte
+Albanien | Tirana #schwer
+Malta | Valletta #schwer
+Zypern | Nikosia #schwer
+Bosnien und Herzegowina | Sarajevo
+Montenegro | Podgorica #schwer
+Nordmazedonien | Skopje #schwer
+Moldau | Chișinău #schwer
+Belarus | Minsk
+Liechtenstein | Vaduz
+Schottland | Edinburgh
+Wales | Cardiff
+Nordirland | Belfast
+Tunesien | Tunis #leicht
+Algerien | Algier #leicht
+Kenia | Nairobi
+Äthiopien | Addis Abeba #schwer
+Iran | Teheran
+Irak | Bagdad
+Syrien | Damaskus
+Libanon | Beirut
+Jordanien | Amman #schwer
+Saudi-Arabien | Riad
+Thailand | Bangkok
+Vietnam | Hanoi
+Philippinen | Manila
+Südkorea | Seoul
+Mongolei | Ulan-Bator #schwer
+Nepal | Kathmandu
+Neuseeland | Wellington #schwer
+Chile | Santiago
+Peru | Lima
+Kolumbien | Bogotá
+Venezuela | Caracas
+Uruguay | Montevideo
+Ecuador | Quito #schwer
+Tirol | Innsbruck
+Kärnten | Klagenfurt
+Steiermark | Graz
+Vorarlberg | Bregenz
+Salzburger Land | Salzburg #leicht
+Oberösterreich | Linz
+Hawaii | Honolulu
+Kalifornien | Sacramento #schwer
+
+[masse] Alte Maße und Geld
+Wie viele Kilogramm hat eine Tonne? | 1000
+Wie viele Milliliter passen in einen Viertelliter? | 250 Milliliter
+Wie viele Tage hat ein Jahr? | 365, im Schaltjahr 366 #leicht
+Wie viele Jahre sind ein Jahrzehnt? | 10 #leicht
+Wie viele Jahre sind ein Jahrhundert? | 100 #leicht
+Wie viele Jahre sind ein Jahrtausend? | 1000 #leicht
+Wie viele Quadratmeter hat ein Ar? | 100 Quadratmeter
+Wie viel ist ein Esslöffel Flüssigkeit? | Etwa 15 Milliliter
+Wie viel ist ein Teelöffel Flüssigkeit? | Etwa 5 Milliliter
+Wie viel Liter fasst ein Hektoliter? | 100 Liter
+Wie viel ist eine Halbe? | Ein halber Liter Bier
+Wie viel ist ein Achtel Wein? | Ein achtel Liter, also 125 Milliliter
+Wie lang ist eine Seemeile? | 1852 Meter #schwer
+Was misst man in Knoten? | Die Geschwindigkeit von Schiffen, eine Seemeile in der Stunde
+Wie viele Blatt hatte ein Buch Papier? | 24 Blatt Schreibpapier oder 25 Blatt Druckpapier #schwer
+Was misst man in Karat? | Das Gewicht von Edelsteinen und den Goldgehalt von Schmuck
+Was misst man in Pferdestärken? | Die Leistung von Motoren
+Was misst man mit einem Barometer? | Den Luftdruck
+Was misst man mit einem Thermometer? | Die Temperatur #leicht
+Was misst man in Dezibel? | Die Lautstärke
+Was war ein Pfennigfuchser? | Ein sehr sparsamer oder geiziger Mensch
+Wie nannte man den Hundertmarkschein? | Einen Hunderter oder einen Blauen
+Was bedeutet „etwas auf die hohe Kante legen“? | Geld sparen
+Was war ein Notgeldschein? | Ersatzgeld, das Städte in der Inflation nach dem Ersten Weltkrieg ausgaben
+Wie viele Cent hat ein Euro? | 100 #leicht
+Wie viele Groschen hatte ein österreichischer Schilling? | 100
+Wie viele Rappen hat ein Schweizer Franken? | 100
+
+[kochen] Was wird gekocht?
+Rindfleisch, Zwiebeln, Paprika, lange schmoren | Gulasch #leicht
+Hackfleisch, Nudelplatten, Tomatensoße, Käse, Ofen | Lasagne
+Hefeteig, Tomaten, Käse, sehr heißer Ofen | Pizza #leicht
+Paprikaschoten, Hackfleisch, Reis, Tomatensoße | Gefüllte Paprika #leicht
+Schweinshaxe, Sauerkraut, Erbspüree | Eisbein mit Sauerkraut
+Hackfleisch, Brötchen, Ei, im Ganzen gebacken, innen ein Ei | Falscher Hase, Hackbraten
+Toastbrot, Schinken, Ananas, Käse | Toast Hawaii #leicht
+Kartoffeln, Zwiebeln, Speck, Ei, was vom Vortag übrig ist | Bauernfrühstück, Hoppelpoppel
+Gepökeltes Rindfleisch, Kartoffeln, Rote Bete, dazu Hering und Spiegelei | Labskaus #schwer
+Grünkohl, Kasseler, Mettwurst | Grünkohl mit Pinkel #schwer
+Kalbfleisch, Mehl, Ei, Semmelbrösel, Zitrone | Wiener Schnitzel #leicht
+Brötchen vom Vortag, Milch, Ei, Petersilie, zu Kugeln geformt | Semmelknödel
+Mehl, Hefe, Milch, im Dampf gegart, dazu Vanillesoße | Dampfnudeln, Germknödel
+Mehl, Eier, Milch, in der Pfanne zerrissen, Rosinen, Puderzucker | Kaiserschmarrn
+Mürbeteig, Nüsse, Himbeermarmelade, ein Gitter obendrauf | Linzer Torte
+Schokoladenteig, Aprikosenmarmelade, Schokoladenguss | Sachertorte
+Biskuit, Buttercreme, Krokant, in Kranzform | Frankfurter Kranz
+Kekse und Schokolade in Schichten, nicht gebacken | Kalter Hund #leicht
+Hefeteig, Mandeln und Honig obendrauf, Creme in der Mitte | Bienenstich
+Hefeteig, Butter, Zimt und Zucker, gerollt und geschnitten | Zimtschnecken
+Salat, Gurken, Tomaten, Essig, Öl | Gemischter Salat #leicht
+Gurke, Sahne, Dill, Zitrone | Gurkensalat #leicht
+Eier, Mayonnaise, Senf, Schnittlauch | Eiersalat #leicht
+Reis, Brühe, Weißwein, Parmesan, viel rühren | Risotto
+Forelle, Mehl, Butter, Zitrone, Petersilie | Forelle Müllerin
+Hering, Essig, Zwiebel, Gewürzgurke, zusammengerollt | Rollmops #leicht
+Zucker, Wasser, Butter, langsam braun rühren | Karamell
+Quark, Grieß, Ei, Pflaumen oder Rosinen, Ofen | Quarkauflauf
+Zitronen, Zucker, kaltes Wasser | Limonade #leicht
+Eier, Zucker, Alkohol, Sahne, gelb und dickflüssig | Eierlikör
+Rum, Zucker, heißes Wasser | Grog #leicht
+Früchte, Zucker, Rum, ein großer Topf, Monate warten | Rumtopf
+Waldmeister, Wein, Sekt | Maibowle
+Rhabarber, Zucker, ein wenig Wasser | Rhabarberkompott #leicht
+Spargel, Schinken, Kartoffeln, zerlassene Butter | Spargel mit Schinken #leicht
+
+[berufe] Berufe raten
+Rosen, Schleifen, Vasen, Draht | Floristin, Florist, Blumenbinderin #leicht
+Zelt, Rucksack, Seil, Gipfel | Bergführer
+Helm, Kran, Bauplan, Gerüst | Bauleiter, Polier
+Blaupause, Lineal, Modell aus Pappe | Architekt
+Bohrer, Spiegel, Watte, „Bitte weit aufmachen“ | Zahnarzt #leicht
+Pferd, Hund, Kuh, Spritze, Gummistiefel | Tierarzt #leicht
+Schirmmütze, Taxameter, Stadtplan | Taxifahrer #leicht
+Fahrschein, Zange, „Noch jemand ohne?“ | Schaffner, Straßenbahnschaffnerin #leicht
+Schminkpinsel, Perücken, Garderobe | Maskenbildnerin
+Nadelkissen, Laufsteg, Skizzen | Modezeichnerin, Modeschöpfer
+Bücherregale, Leihkarten, „Psst!“ | Bibliothekarin #leicht
+Globus, Rucksack, Sonnenschirm hochhalten | Reiseleiterin
+Hefe, Hopfen, Malz, Kupferkessel | Bierbrauer #leicht
+Reben, Bottich, Fass, Keller | Winzer #leicht
+Schwämmchen, Leiter, Eimer, Abzieher | Fensterputzer #leicht
+Klavier, Stimmgabel, feines Gehör | Klavierstimmer
+Kupferdraht, Phasenprüfer, Sicherung | Elektriker #leicht
+Hebebühne, Ölkanne, Schraubenschlüssel | Automechaniker #leicht
+Orange Weste, Tonnen, früher Morgen | Müllwerker #leicht
+Schlüsselbund, Besen, Heizungskeller | Hausmeister #leicht
+Marmor, Meißel, Schlägel, Staub | Bildhauer, Steinmetz
+Fernrohr, Sternkarte, wache Nächte | Astronom
+Bauklötze, Stuhlkreis, Lieder | Erzieherin, Kindergärtnerin #leicht
+Diktat, Füller, kurze Zeichen auf Papier | Stenotypistin
+Gewichte, Bilanz, dicke Bücher, Rechenmaschine | Buchhalter
+Silberputztuch, weiße Handschuhe, „Es ist angerichtet“ | Diener, Butler
+Korb, Wäsche, Kochtopf, Kinder, Feierabend nie | Hausfrau und Mutter #leicht
+Ruder, Stange, Lied, Venedig | Gondoliere
+Teer, Seil, Holz, Boote auf dem Trockenen | Bootsbauer
+
+[frueher-dinge] Dinge von früher
+Wozu brauchte man einen Tauchsieder? | Zum Erhitzen von Wasser direkt in der Tasse oder im Topf #kueche
+Wozu brauchte man einen Einkochtopf? | Zum Haltbarmachen von Obst und Gemüse in Gläsern, im Deckel steckte ein Thermometer #kueche
+Wozu brauchte man einen Eierwärmer? | Damit das Frühstücksei unter dem Häubchen warm blieb #kueche
+Wozu brauchte man eine Flotte Lotte? | Zum Passieren von Äpfeln, Tomaten und Beeren #kueche
+Wozu brauchte man ein Nudelbrett? | Zum Ausrollen und Schneiden von Teig #kueche
+Wozu brauchte man eine Milchsatte? | Eine flache Schüssel, in der Milch stehen blieb, bis sich der Rahm absetzte oder sie dick wurde
+Wozu brauchte man einen Spucknapf? | Zum Ausspucken, zum Beispiel beim Kautabak, in Wirtshäusern und Bahnhöfen
+Wozu brauchte man eine Schnupftabakdose? | Zum Aufbewahren einer Prise Schnupftabak
+Wozu brauchte man einen Muff? | Zum Wärmen der Hände im Winter, aus Pelz oder Stoff #mode #winter
+Wozu brauchte man Gamaschen? | Zum Schutz von Schuhen und Beinen vor Schmutz und Nässe #mode
+Wozu brauchte man Ärmelschoner? | Damit die Hemdsärmel bei der Büroarbeit nicht schmutzig oder blank wurden #beruf
+Wozu brauchte man einen Vatermörder? | Keine Angst: So hieß ein steifer, hoher Hemdkragen für feine Anlässe #mode
+Wozu brauchte man ein Monokel? | Als Sehhilfe für ein Auge
+Wozu brauchte man eine Taschenuhr mit Kette? | Um unterwegs die Zeit zu wissen, sie steckte in der Westentasche #uhr
+Wozu brauchte man ein Riechfläschchen? | Um jemanden bei Ohnmacht wieder munter zu machen
+Wozu brauchte man eine Bettpfanne aus Kupfer? | Mit Glut gefüllt wärmte sie das Bett vor #schlaf #winter
+Wozu brauchte man einen Kienspan? | Als einfache Lichtquelle, bevor es Lampen gab #licht
+Wozu brauchte man einen Blasebalg? | Zum Anfachen des Feuers im Herd oder in der Schmiede #licht
+Wozu brauchte man einen Kohlenanzünder? | Zum leichteren Anfeuern des Ofens #licht
+Wozu brauchte man einen Pferdeschlitten? | Um im Winter bei hohem Schnee voranzukommen #winter #pferde
+Wozu brauchte man eine Dezimalwaage? | Zum Wiegen schwerer Säcke, die Gewichte betrugen nur ein Zehntel der Last
+Wozu brauchte man einen Butterstempel? | Zum Verzieren der frischen Butter mit einem Muster #milch
+Wozu brauchte man eine Kiepe? | Ein Korb zum Tragen von Lasten auf dem Rücken #markt
+Wozu brauchte man einen Bauchladen? | Zum Verkaufen kleiner Waren im Gehen, etwa im Kino oder auf dem Markt #markt #kino
+Wozu brauchte man eine Litfaßsäule? | Zum Ankleben von Plakaten und Bekanntmachungen #stadt
+Wozu brauchte man einen Fernschreiber? | Zum Übermitteln geschriebener Nachrichten über die Leitung #telefon #post
+Wozu brauchte man Siegellack? | Zum Verschließen von Briefen und Paketen #post
+Wozu brauchte man einen Poststempel mit Datum? | Er zeigt, wo und wann ein Brief aufgegeben wurde #post
+Wozu brauchte man eine Laterna magica? | Zum Zeigen von Bildern an der Wand, ein Vorläufer des Diaprojektors #kino
+Wozu brauchte man eine Musiktruhe? | Radio und Plattenspieler in einem Möbelstück #musik #radio
+Wozu brauchte man eine Plattenbürste? | Zum Entfernen von Staub, damit die Schallplatte nicht knisterte #musik
+Wozu brauchte man eine Zimmerantenne? | Damit der Fernseher ein Bild bekam, oft musste man lange drehen #radio
+Wozu brauchte man eine Botanisiertrommel? | Zum Sammeln von Pflanzen auf Wanderungen #wandern
+Wozu brauchte man Stocknägel? | Als Andenken an Ausflugsziele, sie wurden an den Wanderstock genagelt #wandern
+Wozu brauchte man eine Laubsäge? | Zum Aussägen feiner Holzfiguren #handwerk
+Wozu brauchte man ein Stopfei? | Zum Stopfen von Strümpfen, wie den Stopfpilz #handarbeit
+Wozu brauchte man ein Kopierrädchen? | Zum Übertragen von Schnittmustern auf Stoff #handarbeit
+
+[langwoerter] Lange Wörter für „Wörter im Wort“
+Blumentopferde | Blume, Topf, Erde, Tor, Pferd, Feder, Ofen, Dom, Leute, Bote
+Sommergewitter | Sommer, Gewitter, Wetter, Tier, Meer, Ritter, Eimer, Rose, Geist, Reise
+Kaminfeuer | Kamin, Feuer, Keim, Reif, Eimer, Mauer, Kauf, Feier, Fink
+Bahnhofsuhr | Bahn, Hof, Uhr, Bahnhof, Fuhr, Sohn, Huhn, Raub
+Schneeballschlacht | Schnee, Ball, Schlacht, Nacht, Stall, Tasche, Schal, Lachen, Leben, Hals
+Kirschblüte | Kirsche, Blüte, Blech, Hirte, Stiel, Tisch, Küste, Reich, Sieb
+Marmeladenglas | Marmelade, Glas, Nadel, Laden, Segel, Regal, Magen, Saal, Dame
+Taschenlampe | Tasche, Lampe, Schal, Palme, Mantel, Masche, Stempel, Nase, Echse
+Wochenmarkt | Woche, Markt, Rock, Ton, Kante, Tor, Macht, Karten, Wachen, Arm
+Bilderrahmen | Bild, Rahmen, Liebe, Leder, Biene, Arm, Birne, Eimer, Made, Rad
+Himmelsleiter | Himmel, Leiter, Meister, Heim, Stiel, Eile, Hirte, Seil, Stimme, Reise
+Rosengarten | Rose, Garten, Rasen, Ente, Tonne, Regen, Sage, Sorge, Nest, Ernte
+Wanderstock | Wand, Stock, Rock, Sand, Tor, Rad, Not, Osten, Anker, Dose
+Fahrradklingel | Fahrrad, Klingel, Rad, Klinge, Feld, Adler, Finger, Glied, Hafer, Regal
+Mondscheinnacht | Mond, Schein, Nacht, Sonne, Dach, Tisch, Mais, Hand, Stein, China
+Obstkuchen | Obst, Kuchen, Buch, Stuben, Kunst, Tuch, Stock, Busch, Koch, Note
+Lagerfeuer | Lager, Feuer, Regal, Eule, Lauf, Frage, Regel
+Rosenkavalier | Rose, Kavalier, Reise, Vase, Kaiser, Reis, Eis, Rasen, Klavier, Insel
+Kreuzworträtsel | Kreuz, Wort, Rätsel, Rost, Wurzel, Terz, Torte, Kerze, Sorte
+Straßenbahnfahrt | Straße, Bahn, Fahrt, Hafen, Ast, Nest, Faser, Hase, Bart, Sahne

@@ -1,5 +1,5 @@
 /* Schatzkiste – Bedienung: Wege durch die App (Startseite, Schublade, Übung), Fenster, Bausteine für Formulare,
-   der Rahmen jeder Übung (oben Zurück und Werkzeuge, in der Mitte der Inhalt so groß wie möglich, unten Zurück, Lösung, Weiter). */
+   der Rahmen jeder Übung: der Inhalt so groß wie möglich, darunter eine schmale Leiste mit allem, was die Leitung braucht. */
 'use strict';
 (() => {
     const SK = window.SK, t = SK.t, h = SK.h, $ = SK.$;
@@ -23,7 +23,7 @@
         edit: 'M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4', full: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', star: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9L3.5 9.7l5.9-.8z',
         next: 'M9 5l7 7-7 7', prev: 'M15 5l-7 7 7 7', plus: 'M12 5v14M5 12h14', trash: 'M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13', search: 'M10.5 17a6.5 6.5 0 110-13 6.5 6.5 0 010 13zM20 20l-4.6-4.6',
         eye: 'M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12zM12 9.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5z', sound: 'M4 10v4h3l5 4V6L7 10H4zM16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11',
-        info: 'M12 8h.01M11 12h1v5h1M12 3a9 9 0 100 18 9 9 0 000-18z', print: 'M7 8V4h10v4M7 17H4v-7h16v7h-3M7 14h10v6H7z', check: 'M5 12.5l4.5 4.5L19 7.5',
+        info: 'M12 8h.01M11 12h1v5h1M12 3a9 9 0 100 18 9 9 0 000-18z', print: 'M7 8V4h10v4M7 17H4v-7h16v7h-3M7 14h10v6H7z', check: 'M5 12.5l4.5 4.5L19 7.5', up: 'M6 15l6-6 6 6',
     };
     ui.icon = n => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); s.classList.add('ic'); const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', ICONS[n] || ''); s.append(p); return s; };
     ui.ibtn = (icon, label, onclick, cls) => h('button', { class: 'iconbtn ' + (cls || ''), type: 'button', 'aria-label': label, title: label, onclick }, ui.icon(icon));
@@ -91,8 +91,10 @@
         app.replaceChildren();
         app.className = '';
         window.scrollTo(0, 0);
+        const mod = p[0] === 'm' ? SK.mod(p[1]) : null;
+        if (!mod) { ui.present(false); ui.wake(false); }   // Vollbild bleibt von Übung zu Übung stehen, erst außerhalb ist Schluss
         if (p[0] === 'd' && SK.DRAWERS[p[1]]) return SK.screens.drawer(app, p[1]);
-        if (p[0] === 'm' && SK.mod(p[1])) { cleanup = SK.stage(app, SK.mod(p[1]), p.slice(2).join('/')); return; }
+        if (mod) { cleanup = SK.stage(app, mod, p.slice(2).join('/')); return; }
         SK.screens.home(app);
     };
     ui.go = hash => { if (location.hash === hash) route(); else location.hash = hash; };
@@ -103,39 +105,92 @@
     ui.refresh = route;
 
     /* ---------- Einpassen: jede Anzeige so groß, wie ihr Feld es hergibt ---------- */
-    /** Kleinste Schrift, die aus der Runde noch gut lesbar ist. Passt ein langer Text damit nicht ins Feld, wird er geblättert statt verkleinert. */
-    ui.readable = () => Math.max(19, Math.round(Math.min(innerWidth, innerHeight) * .036));
-    /** Text randvoll einpassen: größte Schrift, bei der nichts übersteht und kein Wort getrennt wird.
-        Listen (.lines) dürfen dafür in zwei oder drei Spalten laufen. Lange Texte bleiben lesbar und lassen sich blättern. */
-    ui.fit = (el, max) => {
+    /** Kleinste Schrift, die aus der Runde und vom Sessel zum Fernseher noch gut lesbar ist. Passt ein langer Text damit nicht ins Feld,
+        wird er auf mehrere Seiten verteilt (Kartenübungen) oder geblättert, aber nicht weiter verkleinert. */
+    ui.readable = () => Math.max(19, Math.round(Math.min(innerWidth, innerHeight) * .05));
+    /** Text für die große Anzeige: Auslassungspunkte, Trennpunkte und Einheiten bleiben bei ihrem Wort und rutschen nicht allein in die nächste Zeile. */
+    ui.typo = v => typeof v === 'string' ? v.replace(/(^|\s)(\S{1,11}) (…|\.\.\.)(?=\s|$)/g, '$1$2\u00a0$3').replace(/^(\d+\.) /, '$1\u00a0').replace(/(Reihe|Platz|Stufe) (\d)/g, '$1\u00a0$2').replace(/ ·/g, '\u00a0·').replace(/(\d) (€|ct|Cent|Euro|Uhr|km|cm|kg|m|g|l|%)(?![\p{L}])/gu, '$1\u00a0$2') : v;
+    const SHY = '\u00ad';
+    const textNodes = el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), out = []; while (w.nextNode()) out.push(w.currentNode); return out; };
+    let cv = null;
+    /** Das breiteste Stück, das nicht umbrechen kann, mit Trennstrich trennen. Liefert false, wenn nichts zu trennen ist. */
+    const breakWidest = el => {
+        cv = cv || document.createElement('canvas').getContext('2d');
+        const cs = getComputedStyle(el);
+        cv.font = cs.fontWeight + ' 100px ' + cs.fontFamily;
+        let best = null, bw = 0;
+        for (const n of textNodes(el)) for (const m of n.data.matchAll(/[^\s\u00ad\-]+/g)) { const w = cv.measureText(m[0]).width; if (w > bw) { bw = w; best = [n, m]; } }
+        if (!best) return false;
+        const [n, m] = best, word = m[0].match(/[A-Za-zÄÖÜäöüß]{10,}/);
+        const i = word ? SK.hyphBest(word[0]) : 0;
+        if (!i) return false;
+        const at = m.index + word.index + i;
+        n.data = n.data.slice(0, at) + SHY + n.data.slice(at);
+        return true;
+    };
+    /** Text randvoll einpassen: größte Schrift, bei der nichts übersteht. Liefert die Schriftgröße.
+        Listen (.lines) dürfen dafür in zwei oder drei Spalten laufen. Drückt ein einzelnes langes Wort die Schrift klein, wird es an der
+        Wortfuge getrennt. Sehr lange Texte bleiben lesbar und lassen sich blättern, mit o.tight = true wird stattdessen verkleinert. */
+    ui.fit = (el, max, o) => {
         const box = el.parentElement;
-        if (!box || !box.clientHeight) return;
+        if (!box || !box.clientHeight) return 0;
         const scale = +getComputedStyle(document.documentElement).getPropertyValue('--stage') || 1;
         el.classList.remove('long', 'multi'); box.classList.remove('scrolly');
+        for (const n of textNodes(el)) if (n.data.includes(SHY)) n.data = n.data.split(SHY).join('');
         const cs = getComputedStyle(box), innerH = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-        const room = () => innerH - [...box.children].filter(c => c !== el).reduce((a, c) => { const m = getComputedStyle(c); return a + c.offsetHeight + parseFloat(m.marginTop) + parseFloat(m.marginBottom); }, 0);
-        const top = Math.max(16, Math.min(innerH * 1.05, max || 1200) * scale);
+        const others = [...box.children].filter(c => c !== el).reduce((a, c) => { const m = getComputedStyle(c); return m.position === 'absolute' ? a : a + c.offsetHeight + parseFloat(m.marginTop) + parseFloat(m.marginBottom); }, 0);
+        const room = innerH - others, top = Math.max(16, Math.min(innerH * 1.05, max || 1200) * scale);
         const search = () => {
             let lo = 12, hi = top;
-            for (let i = 0; i < 12; i++) {
+            for (let i = 0; i < 11; i++) {
                 const mid = (lo + hi) / 2;
                 el.style.fontSize = mid + 'px';
-                if (el.scrollWidth <= el.clientWidth + 1 && el.offsetHeight <= room() + 1) lo = mid; else hi = mid;
+                if (el.scrollWidth <= el.clientWidth + 1 && el.offsetHeight <= room + 1) lo = mid; else hi = mid;
             }
             return Math.floor(lo);
         };
-        let best = search(), cols = 1;
         const n = el.classList.contains('lines') ? el.children.length : 0;
-        if (n >= 4) for (let c = 2; c <= 3 && n / c >= 2; c++) {
-            el.classList.add('multi'); el.style.setProperty('--cols', c); el.style.setProperty('--rows', Math.ceil(n / c));
-            const v = search();
-            if (v > best * 1.12) { best = v; cols = c; }
+        const layout = () => {
+            el.classList.remove('multi');
+            let v = search(), cols = 1;
+            if (n >= 4) for (let c = 2; c <= 3 && n / c >= 2; c++) {
+                el.classList.add('multi'); el.style.setProperty('--cols', c); el.style.setProperty('--rows', Math.ceil(n / c));
+                const x = search();
+                if (x > v * 1.12) { v = x; cols = c; }
+            }
+            el.classList.toggle('multi', cols > 1);
+            if (cols > 1) { el.style.setProperty('--cols', cols); el.style.setProperty('--rows', Math.ceil(n / cols)); }
+            return v;
+        };
+        let best = layout();
+        /* Lange Wörter: nur trennen, wenn die Schrift sonst zu klein bliebe und das Trennen spürbar etwas bringt */
+        const comfy = Math.min(innerWidth, innerHeight) * .13 * scale;
+        if (best < comfy && best < top * .95) {
+            const nodes = textNodes(el), keep = () => nodes.map(x => x.data);
+            let good = keep(), size = best;
+            for (let k = 0; k < 4 && size < comfy; k++) {
+                if (!breakWidest(el)) break;
+                const v = layout();
+                if (v > size * 1.08) { size = v; good = keep(); }
+            }
+            if (size < best * 1.15) good = good.map(x => x.split(SHY).join(''));
+            nodes.forEach((x, i) => { x.data = good[i]; });
+            best = layout();
         }
-        el.classList.toggle('multi', cols > 1);
-        if (cols > 1) { el.style.setProperty('--cols', cols); el.style.setProperty('--rows', Math.ceil(n / cols)); }
         const min = Math.round(ui.readable() * scale);
-        if (best < min && el.textContent.length > 60) { el.classList.remove('multi'); el.classList.add('long'); box.classList.add('scrolly'); best = min; box.scrollTop = 0; }
+        if (!(o && o.tight) && best < min && el.textContent.length > 60) { el.classList.remove('multi'); el.classList.add('long'); box.classList.add('scrolly'); best = min; box.scrollTop = 0; }
         el.style.fontSize = best + 'px';
+        return best;
+    };
+    /** Einen langen Text an Satzenden in n etwa gleich lange Seiten teilen (oder weniger, wenn er nicht so viele Sätze hat) */
+    ui.pages = (text, n) => {   // ohne „lookbehind“, das kennen ältere iPads nicht
+        const parts = text.replace(/(\p{L}{2}[.!?…]["“”)]?|[)][.!?])\s+(?=["„(]?\p{Lu})/gu, '$1\n').split('\n'), len = text.length / n, out = [];
+        let cur = '';
+        for (const p of parts) {
+            if (cur && out.length < n - 1 && cur.length + p.length / 2 > len) { out.push(cur); cur = p; } else cur += (cur ? ' ' : '') + p;
+        }
+        if (cur) out.push(cur);
+        return out;
     };
     /** Bilder aus Bausteinen (Münzen, Farbwörter, Gruppen) wachsen lassen: größte Schrift, bei der der Baustein in sein Feld passt. Maße im Baustein stehen in em. */
     ui.grow = (node, max, min) => {
@@ -150,13 +205,14 @@
         }
         node.style.fontSize = Math.floor(lo) + 'px';
     };
-    /** Bestes Raster für n gleich große Felder in einer Fläche: { cols, rows, size }. ratio = Breite durch Höhe eines Feldes. */
-    ui.grid = (n, W, H, ratio, gap) => {
+    /** Bestes Raster für n gleich große Felder in einer Fläche: { cols, rows, size }. ratio = Breite durch Höhe eines Feldes.
+        full = true zieht volle Reihen vor, wenn die Felder dadurch kaum kleiner werden. */
+    ui.grid = (n, W, H, ratio, gap, full) => {
         let best = { cols: 1, rows: n, size: 0 };
         ratio = ratio || 1; gap = gap || 0;
         for (let c = 1; c <= n; c++) {
             const r = Math.ceil(n / c), size = Math.min((W - gap * (c - 1)) / c / ratio, (H - gap * (r - 1)) / r);
-            if (size > best.size) best = { cols: c, rows: r, size };
+            if (size > best.size * (full && best.full && n % c ? 1.15 : 1) || (full && !(n % c) && !best.full && size > best.size * .8)) best = { cols: c, rows: r, size, full: !(n % c) };
         }
         return best;
     };
@@ -199,17 +255,28 @@
             if (!on && lock) { await lock.release(); lock = null; }
         } catch (e) {}
     };
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && document.body.classList.contains('present')) ui.wake(true); });
+    /* Der Bildschirm bleibt an, solange eine Übung offen ist. Sonst reißt beim Spiegeln auf den Fernseher das Bild ab. */
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && $('#app.stage')) ui.wake(true); });
+    ui.presenting = () => document.body.classList.contains('present');
+    /** Vollbild für die Runde: nur noch der Inhalt. Die Leiste kommt über den kleinen Pfeil unten rechts und verschwindet von selbst wieder. */
     ui.present = on => {
+        if (on === ui.presenting()) return;
         document.body.classList.toggle('present', on);
-        ui.wake(on);
+        ui.controls(false);
         try {
             if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
             if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
         } catch (e) {}
+        if (on) { const n = SK.ls.get('hint_full', 0); if (n < 3) { SK.ls.set('hint_full', n + 1); SK.toast(t('Antippen geht weiter, Wischen vor und zurück. Knöpfe: kleiner Pfeil unten rechts.'), 4500); } }
         window.dispatchEvent(new Event('resize'));
     };
-    document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && document.body.classList.contains('present')) ui.present(false); });
+    let ctlT = 0;
+    ui.controls = on => {
+        clearTimeout(ctlT);
+        document.body.classList.toggle('ctl', on);
+        if (on) ctlT = setTimeout(() => { if ($('#layer').childElementCount) ui.controls(true); else ui.controls(false); }, 7000);
+    };
+    document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && ui.presenting()) ui.present(false); });
 
     /* ---------- Der Rahmen einer Übung ---------- */
     const AUD_LVL = { demenz: 1, kinder: 1, senioren: 2, alle: 2 };
@@ -221,23 +288,27 @@
         SK.recent.add(mod.id);
         app.className = 'stage';
         const opt = (k, def) => SK.opt(mod.id, k, def);
-        const title = h('h1', { text: t(mod.name) });
+        const title = h('h1', { text: t(mod.name) }), info = h('div', { class: 'stage-info' });
         const favBtn = ui.ibtn('star', t('Favorit'), () => { favBtn.classList.toggle('on', SK.fav.toggle(mod.id)); });
         favBtn.classList.toggle('on', SK.fav.has(mod.id));
         const tools = h('div', { class: 'tools' });
-        const top = h('header', { class: 'top' }, ui.ibtn('back', t('Zurück'), () => { if (document.body.classList.contains('present')) ui.present(false); else ui.back(); }), title, tools);
-        const info = h('div', { class: 'stage-info' });
+        const top = h('header', { class: 'top' }, ui.ibtn('back', t('Zurück'), () => { if (ui.presenting()) ui.present(false); else ui.back(); }), h('div', { class: 'tx' }, title, info), tools);
         const main = h('main', { class: 'stage-main' });
         const bar = h('footer', { class: 'bar' });
         const planStrip = SK.plan && SK.plan.strip ? SK.plan.strip(mod) : null;
-        app.append(top, info, main, bar, planStrip);
+        /* Alles für die Leitung steckt in einer Leiste am unteren Rand. Im Vollbild ist sie weg, der kleine Pfeil holt sie für ein paar Sekunden her. */
+        const dock = h('div', { class: 'dock' }, h('div', { class: 'dockrow' }, top, bar), planStrip);
+        const peep = h('button', { class: 'peep', type: 'button', 'aria-label': t('Knöpfe zeigen'), onclick: () => ui.controls(true) }, ui.icon('up'));
+        app.append(main, dock, peep);
+        for (const ev of ['pointerdown', 'keydown']) dock.addEventListener(ev, () => { if (ui.presenting()) ui.controls(true); });
+        ui.wake(true);
         const offs = [];
         const ctx = { mod, arg, opt, main, bar, info, tools, title, on: (target, ev, f, o) => { target.addEventListener(ev, f, o); offs.push(() => target.removeEventListener(ev, f, o)); }, redraw: () => {} };
 
         const optsBtn = () => ui.ibtn('gear', t('Anpassen'), () => SK.stageOpts(mod, () => ui.refresh()));
         const addTools = (...b) => tools.append(...b.filter(Boolean));
         const howBtn = mod.how ? ui.ibtn('info', t('So geht es'), () => ui.sheet(t(mod.name), h('div', { class: 'how' }, h('p', { text: t(mod.how) }), mod.goals ? h('p', { class: 'hint', text: t('Trainiert:') + ' ' + mod.goals.map(g => t(g)).join(', ') }) : null))) : null;
-        const fullBtn = ui.ibtn('full', t('Vollbild für die Runde'), () => ui.present(!document.body.classList.contains('present')));
+        const fullBtn = ui.ibtn('full', t('Vollbild für die Runde'), () => ui.present(!ui.presenting()));
 
         let end = null;
         if (mod.render) {
@@ -247,8 +318,11 @@
             addTools(howBtn, favBtn, optsBtn(), mod.src ? ui.ibtn('edit', t('Inhalte bearbeiten'), () => SK.edit.open(SK.modSrc(mod)[0])) : null, fullBtn);
             end = SK.cardStage(ctx);
         }
-        return () => { offs.forEach(f => f()); if (end) end(); if (document.body.classList.contains('present')) ui.present(false); };
+        return () => { offs.forEach(f => f()); if (end) end(); };
     };
+
+    /** „12 / 48“, bei der letzten Karte mit Ansage */
+    SK.countText = pi => pi.seen + ' / ' + pi.total + (pi.seen === pi.total && pi.total > 1 ? ' · ' + t('letzte Karte') : '');
 
     /** Quelle einer Übung: für Kinder die Kinder-Sammlung, wenn es eine gibt */
     SK.modSrc = mod => [].concat(SK.aud() === 'kinder' && mod.srcK ? mod.srcK : mod.src || []);
@@ -275,7 +349,23 @@
         ui.sheet(t('Anpassen') + ': ' + t(mod.name), body, { onclose: done });
     };
 
-    /** Rahmen für alle Übungen, die Karte um Karte zeigen: Inhalt, Lösung auf Wunsch, Weiter. Die Karte liefert mod.make oder die Sammlung. */
+    /** Schlusskarte für Übungen mit eigener Bedienung: liegt über dem Inhalt, bis jemand weitergeht. again() startet den neuen Durchgang. */
+    ui.endCard = (ctx, again) => {
+        const el = h('div', { class: 'pane a endcard tap-own', hidden: true, onclick: e => { e.stopPropagation(); go(); } });
+        const go = () => { if (el.hidden) return false; el.hidden = true; again(); return true; };
+        const fit = () => { if (!el.hidden && el.firstChild) ui.fit(el.firstChild, 0, { tight: true }); };
+        const show = (lines, note) => {
+            el.hidden = false;
+            el.replaceChildren(h('div', { class: 'fit lines' }, lines.map(x => h('div', { text: x }))), h('p', { class: 'note', text: note || t('Mit „Weiter“ beginnt es von vorn, neu gemischt.') }));
+            fit(); SK.speak(lines.join('. '));
+        };
+        ctx.main.append(el);
+        ctx.on(window, 'resize', SK.debounce(fit, 130));
+        return { show, go, hide: () => { el.hidden = true; } };
+    };
+
+    /** Rahmen für alle Übungen, die Karte um Karte zeigen: Inhalt, Lösung auf Wunsch, Weiter. Die Karte liefert mod.make oder die Sammlung.
+        Ist ein Stapel durch, kommt zuerst eine Schlusskarte und erst mit dem nächsten Weiter der neue Durchgang. */
     SK.cardStage = ctx => {
         const { mod, main, bar, info } = ctx;
         const lvl = ctx.opt('lvl', AUD_LVL[SK.aud()]);
@@ -285,32 +375,37 @@
         main.append(qBox, aBox);
         main.before(sand);
         const hist = [];
-        let pos = -1, shown = false, covered = false, timer = 0;
+        let pos = -1, shown = false, covered = false, timer = 0, page = 0, pages = 1;
 
-        /* Ein Feld füllen: Überschrift (klein, oben), Inhalt (Text, Zeilen oder Baustein) so groß wie möglich, Hinweis (klein, unten) */
-        const paint = (box, v, max, head, note) => {
+        /* Ein Feld füllen: Aufgabe (oben), Inhalt (Text, Zeilen oder Baustein) so groß wie möglich, Hinweis (unten). Liefert die Schriftgröße. */
+        const paint = (box, v, head, note, tight) => {
             box.replaceChildren(); box.classList.remove('scrolly');
-            if (v == null || v === '') return;
+            if (v == null || v === '') return 0;
             if (typeof v === 'function') v = v();
-            if (head) box.append(h('div', { class: 'pane-head', text: head }));
+            const heads = [].concat(head || []).filter(Boolean);
+            if (heads.length) box.append(h('div', { class: 'pane-head' }, heads.map(x => h('div', { text: ui.typo(x) }))));
+            const addNote = () => {
+                if (!note) return;
+                const p = h('p', { class: 'note', text: ui.typo(note) });
+                box.append(p);
+                for (let k = 1; k > .6 && p.scrollHeight > p.clientHeight + 1; k -= .08) p.style.setProperty('--k', k);
+            };
             if (v && v.nodeType) {
                 const wrap = h('div', { class: 'fitnode' }, v);
-                box.append(wrap);
-                if (note) box.append(h('p', { class: 'note', text: note }));
+                box.append(wrap); addNote();
                 if (v._fit) v._fit(wrap);
-                return;
+                return 0;
             }
             const el = h('div', { class: 'fit' + (Array.isArray(v) ? ' lines' : '') });
-            if (Array.isArray(v)) v.forEach(line => el.append(h('div', { text: line }))); else el.textContent = v;
-            box.append(el);
-            if (note) box.append(h('p', { class: 'note', text: note }));
-            ui.fit(el, max);
+            if (Array.isArray(v)) v.forEach(line => el.append(h('div', { text: ui.typo(line) }))); else el.textContent = ui.typo(v);
+            box.append(el); addNote();
+            return ui.fit(el, 0, { tight });
         };
         const plain = v => typeof v === 'string' ? v : Array.isArray(v) ? v.join(', ') : '';
         const stopTimer = () => { clearInterval(timer); timer = 0; sand.hidden = true; };
         const startTimer = () => {
             stopTimer();
-            if (!timerSec) return;
+            if (!timerSec || (hist[pos] && hist[pos].end)) return;
             const t0 = Date.now();
             sand.hidden = false; sand.firstChild.style.width = '100%';
             timer = setInterval(() => {
@@ -320,59 +415,101 @@
             }, 250);
         };
         const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+        const short = () => Math.min(innerWidth, innerHeight);
+        const stageScale = () => +getComputedStyle(document.documentElement).getPropertyValue('--stage') || 1;
+        const share = (side, q) => { main.classList.toggle('side', side); qBox.style.flex = q + ' 1 0'; aBox.style.flex = (1 - q) + ' 1 0'; };
+        /** Frage und Lösung zusammen: neben- oder übereinander, in der Aufteilung, bei der beide am größten werden. Liefert die Schrift der Frage. */
+        const both = (q, a, note) => {
+            const cap = short() * .2, W = main.clientWidth, H = main.clientHeight;
+            let best = -1, pick = null;
+            const tryIt = (side, f) => { share(side, f); return [paint(qBox, q, '', '', true), paint(aBox, a, '', note, true)]; };
+            for (const side of W > H * 1.2 ? [false, true] : [false]) for (const f of [.32, .43, .55]) {
+                const [x, y] = tryIt(side, f), v = Math.min(x * 1.3, y, cap) + (x + y) * .08 + (side ? 0 : 1);
+                if (v > best) { best = v; pick = [side, f]; }
+            }
+            return tryIt(...pick)[0];
+        };
         const layout = () => {
             const it = hist[pos];
             if (!it) return;
             const isNode = typeof it.q === 'function' || (it.q && it.q.nodeType);
             /* Aufdecken derselben Sache (Merkliste, Zahlen merken) oder Antworten, die die Fragen schon enthalten: ein Feld reicht */
-            const aOnly = shown && (it.aOnly || (it.hideQ && same(it.q, it.a)));
+            let aOnly = shown && (it.aOnly || (it.hideQ && same(it.q, it.a)));
+            const q = covered ? (it.coverQ || t('Was war zu sehen?')) : it.q, min = ui.readable() * stageScale();
             main.classList.toggle('solved', shown);
-            main.classList.toggle('nodeq', isNode);
-            const row = shown && !aOnly && main.clientWidth > main.clientHeight * (isNode || main.clientHeight < 340 ? 1.5 : 2.1);
-            main.classList.toggle('side', row);
-            aBox.hidden = !shown;
-            qBox.hidden = aOnly;
-            if (!aOnly) paint(qBox, covered ? (it.coverQ || t('Was war zu sehen?')) : it.q, shown && !isNode && !row ? 320 : 0, covered ? '' : it.head);
-            if (shown) paint(aBox, it.a, 0, '', it.n);
-            if (shown && !aOnly && !isNode) qBox.classList.toggle('keep', qBox.classList.contains('scrolly'));
+            main.classList.toggle('ended', !!it.end);
+            aBox.hidden = !shown; qBox.hidden = aOnly;
+            pages = 1;
+            const heads = covered ? [] : [it.label ? t(it.label) : it.end || SK.set.ask === false || !mod.ask ? '' : t(mod.ask), it.head];
+            if (!shown) {
+                main.classList.remove('side'); qBox.style.flex = '';
+                const note = it.a && it.a !== ' ' ? '' : it.n;
+                if (typeof q === 'string' && q.length > 90) {
+                    /* Lange Geschichten auf Seiten verteilen, statt sie klein zu machen */
+                    const want = q.length > 300 ? min * 1.4 : min;
+                    let list = [q], size = paint(qBox, q, heads, note, true);
+                    for (let n = 2; n <= 8 && size < want; n++) {
+                        const l = ui.pages(q, n);
+                        if (l.length < n) break;
+                        list = l; size = Math.min(...l.map(x => paint(qBox, x, heads, note, true)));
+                    }
+                    pages = list.length; page = Math.min(page, pages - 1);
+                    paint(qBox, list[page], heads, note);
+                    if (pages > 1) qBox.append(h('div', { class: 'dots', 'aria-label': t('Seite %s von %s', page + 1, pages) }, list.map((x, i) => h('i', { class: i === page ? 'on' : '' }))));
+                } else paint(qBox, q, heads, note);
+            } else if (aOnly) { aBox.style.flex = ''; main.classList.remove('side'); paint(aBox, it.a, '', it.n); }
+            else if (isNode) {
+                share(main.clientWidth > main.clientHeight * 1.15, .62);
+                paint(qBox, q, heads); paint(aBox, it.a, '', it.n);
+            } else if (both(q, it.a, it.n) < min * .95) {   // die Frage würde winzig: dann gehört der ganze Platz der Lösung
+                qBox.hidden = true; aBox.style.flex = ''; main.classList.remove('side'); paint(aBox, it.a, '', it.n);
+            }
             solveBtn.hidden = !it.a && !it.hideQ;
             solveBtn.textContent = it.hideQ && !covered && !shown ? t('Verdecken') : shown ? t('Lösung verdecken') : t(it.solveLabel || mod.solveLabel || 'Lösung zeigen');
-            prevBtn.disabled = pos <= 0;
-            info.textContent = [it.label ? t(it.label) : '', it.count || ''].filter(Boolean).join(' · ');
+            prevBtn.disabled = pos <= 0 && !page;
+            info.textContent = [it.count || '', pages > 1 && !shown ? t('Seite %s von %s', page + 1, pages) : ''].filter(Boolean).join(' · ');
         };
-        const show = () => { shown = false; covered = false; layout(); startTimer(); const it = hist[pos]; if (it) SK.speak(it.say || plain(it.q)); };
+        const show = () => { shown = false; covered = false; page = 0; layout(); startTimer(); const it = hist[pos]; if (it) SK.speak(it.say || plain(it.q)); };
+        const make = () => {
+            if (mod.make) return mod.make.uniq ? fresh() : mod.make(ctx, lvl);
+            const items = SK.items(SK.modSrc(mod), { lvl: mod.lvl === false ? 0 : lvl, tag: mod.tag });
+            const d = SK.draw(mod.id, items);
+            if (!d) return null;
+            const pi = SK.pileInfo(mod.id, items);
+            return { q: mod.hidden ? t('Antippen zum Aufdecken') : d.x, a: mod.hidden ? d.x : d.a, n: mod.hidden ? d.a : d.n, count: SK.countText(pi), say: mod.hidden ? ' ' : d.x };
+        };
         const next = () => {
+            if (page < pages - 1 && !shown) { page++; layout(); return; }
             if (pos < hist.length - 1) { pos++; return show(); }
-            let it = null;
-            if (mod.make) it = mod.make.uniq ? fresh() : mod.make(ctx, lvl);
-            else {
-                const items = SK.items(SK.modSrc(mod), { lvl: mod.lvl === false ? 0 : lvl, tag: mod.tag });
-                const d = SK.draw(mod.id, items);
-                if (d) { const pi = SK.pileInfo(mod.id, items); it = { q: mod.hidden ? t('Antippen zum Aufdecken') : d.x, a: mod.hidden ? d.x : d.a, n: mod.hidden ? d.a : d.n, count: pi.seen + ' / ' + pi.total, say: mod.hidden ? ' ' : d.x }; }
-            }
-            if (!it) { paint(qBox, t('Hier ist noch nichts drin. Über den Stift oben kommen eigene Einträge dazu.')); return; }
+            const r = SK.drawAsk(make);
+            let it = r.it;
+            if (!it && r.ended) it = { end: true, q: ['🎉 ' + t('Geschafft!'), r.ended.gen ? t('Alle %s Aufgaben waren dran.', SK.fmtNum(r.ended.total)) : t('Alle %s Karten waren dran.', SK.fmtNum(r.ended.total))], n: t('Mit „Weiter“ beginnt es von vorn, neu gemischt.') };
+            if (!it) { paint(qBox, t('Hier ist noch nichts drin. Über den Stift in der Leiste kommen eigene Einträge dazu.')); return; }
+            /* Nur ein Hinweis ohne eigene Lösung: Dann ist der Hinweis das, was groß aufgedeckt wird */
+            if (typeof it.a === 'string' && !it.a.trim() && it.a && it.n) { it.a = it.n; it.n = ''; }
             hist.push(it); pos = hist.length - 1;
             if (hist.length > 200) { hist.shift(); pos--; }
             show();
         };
         /* Neu erzeugte Aufgaben ohne Wiederholung: Das Gerät merkt sich je Übung und Stufe, was schon dran war.
-           Gibt es keine neue mehr (etwa bei der Uhr auf Stufe leicht), geht es mit einem Hinweis von vorn los. */
+           Gibt es keine neue mehr (etwa bei der Uhr auf Stufe leicht), kommt die Schlusskarte und danach geht es von vorn los. */
         const fresh = () => {
             const key = mod.id + ':' + lvl, mem = gens[key] || [], seen = new Set(mem);
-            let it = null, sig = '';
-            for (let i = 0; i < 300; i++) {
-                it = mod.make(ctx, lvl);
+            for (let i = 0; i < 1500; i++) {
+                const it = mod.make(ctx, lvl);
                 if (!it) return null;
-                sig = it.sig || JSON.stringify([it.head, it.q, it.a, it.label]);
-                if (!seen.has(sig)) break;
-                if (i === 299) { mem.length = 0; SK.toast(t('Alle Aufgaben dieser Stufe waren schon dran. Es geht von vorn los.')); }
+                const sig = it.sig || JSON.stringify([it.head, it.q, it.a, it.label]);
+                if (seen.has(sig)) continue;
+                mem.push(sig);
+                gens[key] = mem.slice(-3000);
+                saveGens();
+                return it;
             }
-            mem.push(sig);
-            gens[key] = mem.slice(-3000);
-            saveGens();
-            return it;
+            SK.draw.ended = { key, total: mem.length, gen: true };
+            delete gens[key]; saveGens();
+            return null;
         };
-        const prev = () => { if (pos > 0) { pos--; show(); } };
+        const prev = () => { if (page > 0 && !shown) { page--; layout(); return; } if (pos > 0) { pos--; show(); } };
         const solve = () => {
             const it = hist[pos];
             if (!it) return;
@@ -385,7 +522,7 @@
         const step = () => {
             const sc = [qBox, aBox].find(b => !b.hidden && b.classList.contains('scrolly') && b.scrollTop + b.clientHeight < b.scrollHeight - 8);
             if (sc) { sc.scrollBy({ top: sc.clientHeight * .8, behavior: 'smooth' }); return; }
-            const it = hist[pos]; if (it && (it.a || it.hideQ) && !shown) solve(); else next();
+            const it = hist[pos]; if (it && (it.a || it.hideQ) && !shown && page >= pages - 1) solve(); else next();
         };
 
         const prevBtn = h('button', { class: 'btn big', type: 'button', onclick: prev, 'aria-label': t('Zurück') }, ui.icon('prev'));
@@ -398,8 +535,8 @@
             if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); step(); }
             else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prev(); }
             else if (e.key === 'l' || e.key === 'L' || e.key === 'ArrowDown') solve();
-            else if (e.key === 'f' || e.key === 'F') ui.present(!document.body.classList.contains('present'));
-            else if (e.key === 'Escape') { if (document.body.classList.contains('present')) ui.present(false); else ui.back(); }
+            else if (e.key === 'f' || e.key === 'F') ui.present(!ui.presenting());
+            else if (e.key === 'Escape') { if (ui.presenting()) ui.present(false); else ui.back(); }
         });
         let sx = 0, sy = 0;
         ctx.on(main, 'touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
@@ -508,6 +645,7 @@
             h('h3', { text: t('Behutsame Themen') }),
             ui.check(t('Fragen zu Krieg, Flucht, Verlust und Krankheit zeigen'), !!SK.set.gentle, v => { SK.set.gentle = v; SK.saveSet(); if (v) ui.sheet(t('Behutsame Themen'), h('p', { text: t('Diese Fragen können schmerzhafte Erinnerungen wecken. Bitte nur in einer vertrauten Runde und mit Zeit verwenden. Niemand muss antworten. Wer erzählt, wird nicht unterbrochen und nicht korrigiert. Gefühle dürfen sein, und danach hilft ein ruhiger, schöner Abschluss, etwa ein Lied.') })); }),
             h('h3', { text: t('Hilfen für die Leitung') }),
+            ui.check(t('Über jeder Karte zeigen, was zu tun ist (etwa „Wie geht es weiter?“)'), SK.set.ask !== false, v => { SK.set.ask = v; SK.saveSet(); }),
             ui.check(t('Tipps unter den Gesprächskarten zeigen'), SK.set.tips !== false, v => { SK.set.tips = v; SK.saveSet(); }),
             SK.uiLangs.length > 1 ? h('h3', { text: t('Sprache') }) : null,
             SK.uiLangs.length > 1 ? ui.seg(SK.uiLangs.map(l => [l, ((window.SK_I18N || {})[l] || {})._name || 'Deutsch']), SK.lang, v => { SK.set.lang = v; SK.saveSet(); location.reload(); }) : null,

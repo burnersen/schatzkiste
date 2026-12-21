@@ -5,7 +5,7 @@
 ## Was drin ist
 
 - **99 Übungen und Werkzeuge** in acht Schubladen.
-- **13.191 Einträge** in 231 Sammlungen, nichts doppelt. Dazu Aufgaben, die jedes Mal neu erzeugt werden: Kopfrechnen, Zahlenreihen, Rechenketten, Einkaufen, Geld zählen, Uhr lesen, Suchbilder, Muster, Buchstabensalat.
+- **15.336 Einträge** in 231 Sammlungen, nichts doppelt. Dazu Aufgaben, die jedes Mal neu erzeugt werden: Kopfrechnen, Zahlenreihen, Rechenketten, Einkaufen, Geld zählen, Uhr lesen, Suchbilder, Muster, Buchstabensalat.
 - **121 Themenwelten** für Gesprächsrunden und ein **Lebensbuch** mit 24 Lebensphasen.
 
 | Schublade | Beispiele |
@@ -22,12 +22,14 @@
 ## So geht's
 
 - **Für wen?** Oben auf der Startseite: Senioren, Mit Demenz, Kinder oder Alle. Der Schalter stellt Auswahl und Schwierigkeit um. Für Menschen mit Demenz gibt es keine Sanduhr und keine Punkte, Kinder bekommen eigene Sammlungen.
-- **Jede Übung sieht gleich aus:** der Inhalt so groß wie möglich, unten Zurück, Lösung, Weiter (am Handy im Querformat stehen die Knöpfe rechts). Lange Texte bleiben lesbar und lassen sich blättern. Antippen, Wischen, Leertaste, Pfeiltasten oder ein Präsentations-Klicker gehen auch.
-- **Nichts wiederholt sich,** bis alles einmal dran war.
-- **Vollbild für die Runde:** der Knopf mit den vier Ecken oder die Taste F. Der Bildschirm bleibt an.
+- **Jede Übung sieht gleich aus:** der Inhalt so groß wie möglich, darunter eine schmale Leiste mit Zurück, Lösung und Weiter. Lange Wörter werden an der richtigen Stelle getrennt, lange Geschichten auf mehrere Seiten verteilt, damit die Schrift groß bleibt. Antippen, Wischen, Leertaste, Pfeiltasten oder ein Präsentations-Klicker gehen auch.
+- **Nichts wiederholt sich,** bis alles einmal dran war. Dann kommt eine Schlusskarte („Geschafft!“), und erst mit dem nächsten Weiter beginnt es von vorn, neu gemischt.
+- **Vollbild für Fernseher und Beamer:** der Knopf mit den vier Ecken oder die Taste F. Dann ist nur noch der Inhalt zu sehen. Antippen zeigt die Lösung und geht weiter, Wischen geht vor und zurück. Der kleine Pfeil unten rechts holt die Knöpfe für ein paar Sekunden zurück. Der Bildschirm bleibt an, solange eine Übung offen ist.
+- **Auf den Fernseher:** am iPad oder iPhone im Kontrollzentrum „Bildschirmsynchronisierung“ wählen und das Gerät quer halten, dann in der App auf Vollbild gehen.
 - **Anpassen** (Regler-Knopf): Stufe leicht, mittel, schwer, Sanduhr mit Gong und was die Übung sonst mitbringt.
 - **Gesprächsrunde:** ein Thema wählen oder ein beliebiges Wort eintippen. Die App baut eine Runde aus Einstieg, Erzählfragen, Fragen zum eigenen Leben, Aktivierung (passende Sprichwörter, Lieder, Rätsel, Quizfragen), Sinnesimpuls und Abschluss.
 - **Stunde planen:** Übungen zu einer Runde zusammenstellen, würfeln lassen oder eine Vorlage nehmen. Die App führt Schritt für Schritt hindurch.
+- **Die Aufgabe über der Karte** (etwa „Wie geht es weiter?“) lässt sich in den Einstellungen der App abschalten.
 - **Vorlesen** lässt sich in den Einstellungen einschalten.
 - **Behutsame Themen** (Krieg, Flucht, Verlust) sind von Haus aus ausgeblendet und lassen sich in den Einstellungen einschalten.
 
@@ -101,6 +103,7 @@ app/assets/      die App im Browser:
                  tools.js    Würfel, Timer, Paare, Bingo …   runde.js   Gesprächsrunde, Lebensbuch, Stunde
                  edit.js     Inhalte bearbeiten              sync.js    Konto und Abgleich
                  print.js    Drucken: Suche, Vorschau, PDF   modules.js alle Übungen, eine Zeile je Übung
+                 hyph.js     Silbentrennung für lange Wörter
 app/content/     die mitgelieferten Inhalte, Textdateien je Sprache (de.*.txt)
 tools/           Release bauen, Inhalte, Logik, Server und Übersetzungen prüfen
 docs/            Bilder und das Konzept
@@ -124,7 +127,7 @@ Vorbereitet, aber noch nicht gefüllt. Alle Texte der Bedienung laufen durch die
 
 ## Quellen und Rechte
 
-Fragen, Rätsel, Karten und Übungen sind für die Schatzkiste geschrieben. Lieder und Gedichte sind ausschließlich gemeinfrei (Volksgut oder Verfasser seit über 70 Jahren tot). Einige Listen stammen aus [Drehsel](https://github.com/burnersen/drehsel) vom selben Autor. Schriften: Atkinson Hyperlegible Next, Lexend, Andika, Nunito unter der SIL Open Font License, siehe `app/licenses/`.
+Fragen, Rätsel, Karten und Übungen sind für die Schatzkiste geschrieben. Lieder und Gedichte sind ausschließlich gemeinfrei (Volksgut oder Verfasser seit über 70 Jahren tot). Einige Listen stammen aus [Drehsel](https://github.com/burnersen/drehsel) vom selben Autor. Schriften: Atkinson Hyperlegible Next, Lexend, Andika, Nunito unter der SIL Open Font License. Trennmuster der Deutschsprachigen Trennmustermannschaft unter der MIT-Lizenz, siehe `app/licenses/`.
 
 Fehler in einem Eintrag gefunden? Bitte [melden](../../issues/new).
 

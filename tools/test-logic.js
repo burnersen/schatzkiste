@@ -14,7 +14,7 @@ global.Element = El;
 global.document = { documentElement: Object.assign(new El(), { dataset: { v: 'test', content: '{}', langs: '["de"]' } }), createElement: () => new El(), createElementNS: () => new El(), getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], addEventListener() {} };
 global.localStorage = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } };
 global.matchMedia = () => ({ matches: false, addEventListener() {} });
-for (const f of ['core.js', 'store.js', 'content.js', 'gen.js', 'print.js']) (0, eval)(fs.readFileSync(path.join(A, f), 'utf8'));
+for (const f of ['core.js', 'store.js', 'content.js', 'gen.js', 'print.js', 'hyph.js']) (0, eval)(fs.readFileSync(path.join(A, f), 'utf8'));
 const SK = global.SK;
 SK.ui = { fit() {} };
 
@@ -24,6 +24,7 @@ const ok = (cond, what) => { n++; if (!cond) { fails++; console.log('FEHLER  ' +
 /* Inhalte */
 for (const f of fs.readdirSync(C).filter(f => f.startsWith('de.')).sort()) SK.parseContent(fs.readFileSync(path.join(C, f), 'utf8'));
 ok(SK.col('sprichwoerter').items.length > 200, 'Sprichwörter sind geladen');
+ok(SK.col('symbole').items.find(i => i.x === '🍎').id === SK.hash('symbole|'), 'neue Symbole stehen hinter den alten, sonst rutschen eigene Änderungen auf das falsche');
 const sp = SK.col('sprichwoerter').items[0];
 ok(sp.x && sp.a && sp.id, 'ein Eintrag hat Text, Lösung und Kennung');
 const lb = SK.col('leben-elternhaus').items.find(i => i.x === 'Wo sind Sie geboren?');
@@ -60,6 +61,27 @@ ok(seen.size === 30, 'in einem Durchgang kommt jeder Eintrag genau einmal');
 let rep = 0, last = null;
 for (let i = 0; i < 300; i++) { const d = SK.draw('test2', pool).id; if (d === last) rep++; last = d; }
 ok(rep === 0, 'auch über mehrere Durchgänge nie zweimal hintereinander dasselbe');
+
+/* Durchgang zu Ende: mit drawAsk kommt genau einmal eine Pause, danach geht es neu gemischt von vorn los */
+{
+    const got = [], small = pool.slice(0, 5);
+    for (let i = 0; i < 5; i++) { const r = SK.drawAsk(() => SK.draw('test3', small)); if (r.it && !r.ended) got.push(r.it.id); }
+    ok(new Set(got).size === 5, 'Schlusskarte: vorher kommt jede Karte einmal und ohne Unterbrechung');
+    const end = SK.drawAsk(() => SK.draw('test3', small));
+    ok(end.it === null && end.ended && end.ended.total === 5, 'Schlusskarte: nach der letzten Karte wird das Ende gemeldet, mit Anzahl');
+    const again = SK.drawAsk(() => SK.draw('test3', small));
+    ok(again.it && !again.ended, 'Schlusskarte: danach beginnt der neue Durchgang');
+    ok(!SK.draw.ask, 'Schlusskarte: das Nachfragen schaltet sich wieder aus');
+}
+
+/* Silbentrennung für die große Anzeige */
+{
+    const cut = w => { const i = SK.hyphBest(w); return i ? w.slice(0, i) + '-' + w.slice(i) : w; };
+    for (const want of ['Kleider-schrank', 'Kartoffel-salat', 'Weihnachts-baum', 'Eisen-bahn']) ok(cut(want.replace('-', '')) === want, 'Trennung: ' + want + ', nicht ' + cut(want.replace('-', '')));
+    let bad = '';
+    for (const id of SK.colIds()) for (const it of SK.col(id).items) for (const w of (it.x + ' ' + (it.a || '')).match(/[A-Za-zÄÖÜäöüß]{10,}/g) || []) { const i = SK.hyphBest(w); if (i && (i < 2 || w.length - i < 2)) bad = cut(w); }
+    ok(!bad, 'Trennung: nie bleibt ein einzelner Buchstabe allein ' + bad);
+}
 
 /* Zusammenführen */
 const [m, more] = SK.db.merge({ a: { x: 1, t: 5 }, b: { x: 'neu', t: 9 }, c: { del: 1, t: 8 } }, { b: { x: 'alt', t: 3 }, c: { x: 'da', t: 2 }, d: { x: 4, t: 1 } });

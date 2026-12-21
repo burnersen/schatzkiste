@@ -104,25 +104,33 @@
     /* ---------- Ziehen ohne Wiederholung: je Stapel merkt sich das Gerät, was schon dran war ---------- */
     let piles = SK.ls.get('pile', {});
     const savePiles = SK.debounce(() => SK.ls.set('pile', piles), 400);
-    /** Zieht einen Eintrag, der in diesem Durchgang noch nicht dran war. Ist alles durch, beginnt es von vorn. */
+    const lastOf = {};
+    /** Zieht einen Eintrag, der in diesem Durchgang noch nicht dran war. Ist alles durch, beginnt es von vorn.
+        Mit SK.draw.ask = true geht das nicht stillschweigend: Dann kommt einmal null zurück, und SK.draw.ended sagt, welcher Stapel
+        leer ist ({ key, total }). Die Übung zeigt dazu ihre Schlusskarte, das nächste Ziehen beginnt den neuen Durchgang. */
     SK.draw = (key, items) => {
         if (!items.length) return null;
         const ids = new Set(items.map(it => it.id));
         let seen = [...new Set((piles[key] || []).filter(id => ids.has(id)))];
-        let seenSet = new Set(seen), left = items.filter(it => !seenSet.has(it.id));
+        const seenSet = new Set(seen);
+        let left = items.filter(it => !seenSet.has(it.id));
         SK.draw.wrapped = false;
         if (!left.length) {   // neue Runde, nur nicht gleich das Letzte noch einmal
-            const last = seen[seen.length - 1];
+            lastOf[key] = seen[seen.length - 1];
             seen = [];
-            left = items.filter(it => it.id !== last);
+            left = items;
             SK.draw.wrapped = true;
+            if (SK.draw.ask) { SK.draw.ended = { key, total: ids.size }; piles[key] = []; savePiles(); return null; }
         }
-        const it = SK.pick(left.length ? left : items);
-        seen = seen.filter(id => id !== it.id); seen.push(it.id);
+        if (!seen.length && left.length > 1 && lastOf[key]) left = left.filter(it => it.id !== lastOf[key]);
+        const it = SK.pick(left);
+        seen.push(it.id);
         piles[key] = seen.slice(-4000);
         savePiles();
         return it;
     };
+    /** Wie SK.draw, meldet aber das Ende eines Durchgangs: liefert { it } oder { ended: { key, total } } */
+    SK.drawAsk = f => { SK.draw.ask = true; SK.draw.ended = null; try { return { it: f(), ended: SK.draw.ended }; } finally { SK.draw.ask = false; } };
     SK.pileInfo = (key, items) => { const ids = new Set(items.map(it => it.id)); return { seen: new Set((piles[key] || []).filter(id => ids.has(id))).size, total: ids.size }; };
     SK.pileReset = key => { delete piles[key]; savePiles(); };
     SK.pilesClear = () => { piles = {}; SK.ls.del('pile'); };

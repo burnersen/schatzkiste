@@ -6,7 +6,7 @@
     const big = (label, f, cls) => h('button', { class: 'btn big grow ' + (cls || ''), type: 'button', text: label, onclick: f });
     /** Neu einpassen, wenn sich Fenster, Schrift oder Vollbild ändern */
     const onSize = (ctx, f) => { const d = SK.debounce(f, 120); ctx.on(window, 'resize', d); ctx.on(window, 'sk-look', d); if (document.fonts && document.fonts.ready) document.fonts.ready.then(f); };
-    const keys = (ctx, f) => ctx.on(document, 'keydown', e => { if (SK.$('#layer').childElementCount || e.target.matches('input, textarea, select')) return; if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); f(); } else if (e.key === 'Escape') ui.back(); });
+    const keys = (ctx, f) => ctx.on(document, 'keydown', e => { if (SK.$('#layer').childElementCount || e.target.matches('input, textarea, select')) return; if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); f(); } else if (e.key === 'f' || e.key === 'F') ui.present(!ui.presenting()); else if (e.key === 'Escape') { if (ui.presenting()) ui.present(false); else ui.back(); } });
 
     /* ---------- Würfel ---------- */
     const PIPS = { 1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 2, 3, 5, 6, 8], 7: [0, 2, 3, 4, 5, 6, 8], 8: [0, 1, 2, 3, 5, 6, 7, 8], 9: [0, 1, 2, 3, 4, 5, 6, 7, 8] };
@@ -53,8 +53,7 @@
             if (run) { stop(); paint(); return; }
             if (left <= 0) left = total;
             endAt = Date.now() + left * 1000;
-            ui.wake(true);
-            run = setInterval(() => { left = Math.max(0, (endAt - Date.now()) / 1000); if (left <= 0) { stop(); SK.gong(); setTimeout(SK.gong, 900); ui.wake(false); } paint(); }, 200);
+            run = setInterval(() => { left = Math.max(0, (endAt - Date.now()) / 1000); if (left <= 0) { stop(); SK.gong(); setTimeout(SK.gong, 900); } paint(); }, 200);
             paint();
         };
         const setT = s => { stop(); total = left = s; SK.opt(ctx.mod.id, 'sec', undefined, s); paint(); };
@@ -66,7 +65,7 @@
         keys(ctx, toggle);
         onSize(ctx, paint);
         paint();
-        return () => { stop(); ui.wake(false); };
+        return () => { stop(); };
     };
 
     /* ---------- Punktetafel ---------- */
@@ -78,7 +77,7 @@
         const draw = () => {
             box.replaceChildren(...teams.map((tm, i) => h('div', { class: 'team' },
                 h('button', { class: 'team-name', type: 'button', text: tm.n, onclick: async () => { const v = await ui.prompt(t('Name'), t('Name der Gruppe'), tm.n, { max: 30 }); if (v) { tm.n = v; save(); draw(); } } }),
-                h('div', { class: 'team-p', text: tm.p }),
+                h('div', { class: 'team-p', text: tm.p, style: { '--d': Math.max(1.3, String(tm.p).length) } }),
                 h('div', { class: 'team-btns' }, h('button', { class: 'btn big', type: 'button', text: '−', 'aria-label': t('Punkt abziehen'), onclick: () => { tm.p--; save(); draw(); } }), h('button', { class: 'btn big primary', type: 'button', text: '+', 'aria-label': t('Punkt geben'), onclick: () => { tm.p++; save(); draw(); } })),
                 teams.length > 1 ? h('button', { class: 'linkbtn', type: 'button', text: t('Entfernen'), onclick: () => { teams.splice(i, 1); save(); draw(); } }) : null)));
             size();
@@ -108,11 +107,13 @@
     T.werdran = ctx => {
         const pane = h('div', { class: 'pane q' }), sub = h('div', { class: 'stage-sub' });
         ctx.main.append(pane, sub);
+        const end = ui.endCard(ctx, () => next());
         const next = () => {
+            if (end.go()) return;
             const l = namesOf();
             if (!l || !l.rec.names.length) { pane.replaceChildren(h('div', { class: 'fit', text: t('Noch keine Namen.') })); ui.fit(pane.firstChild, 120); return; }
-            const items = l.rec.names.map(n => ({ id: n, x: n })), it = SK.draw('names:' + l.key, items), pi = SK.pileInfo('names:' + l.key, items);
-            if (SK.draw.wrapped) SK.toast(t('Alle waren dran. Es geht von vorn los.'));
+            const items = l.rec.names.map(n => ({ id: n, x: n })), { it, ended } = SK.drawAsk(() => SK.draw('names:' + l.key, items)), pi = SK.pileInfo('names:' + l.key, items);
+            if (ended) return end.show([t('Alle waren einmal dran.')], t('Mit „Wer ist dran?“ beginnt eine neue Runde.'));
             const el = h('div', { class: 'fit', text: it.x });
             pane.replaceChildren(el); ui.fit(el);
             sub.textContent = l.rec.name + ' · ' + pi.seen + ' / ' + pi.total;
@@ -129,7 +130,7 @@
         ctx.main.append(box);
         const make = () => {
             const l = namesOf(), n = ctx.opt('n', 2);
-            if (!l || l.rec.names.length < 2) { box.replaceChildren(h('p', { class: 'hint', text: t('Zum Einteilen braucht es mindestens zwei Namen.') })); return; }
+            if (!l || l.rec.names.length < 2) { box.replaceChildren(h('p', { class: 'empty', text: t('Zum Einteilen braucht es mindestens zwei Namen.') })); box.style.fontSize = ''; return; }
             const mix = SK.shuffle(l.rec.names), gs = Array.from({ length: Math.min(n, mix.length) }, () => []);
             mix.forEach((nm, i) => gs[i % gs.length].push(nm));
             box.replaceChildren(...gs.map((g, i) => h('div', { class: 'group' }, h('h2', { text: t('Gruppe %s', i + 1) }), h('ul', {}, g.map(nm => h('li', { text: nm }))))));
@@ -181,14 +182,16 @@
             ui.fit(ball);
             ctx.info.textContent = t('%s von %s gezogen', drawn.length, max);
         };
+        const end = ui.endCard(ctx, () => {});
         const next = () => {
+            if (end.go()) return;
             const left = Array.from({ length: max }, (_, i) => i + 1).filter(n => !drawn.includes(n));
-            if (!left.length) return SK.toast(t('Alle Zahlen sind gezogen.'));
+            if (!left.length) return end.show(['🎉 ' + t('Alle %s Zahlen sind gezogen.', max)], t('Unter „Neue Runde“ geht es von vorn los.'));
             const n = SK.pick(left);
             drawn.push(n); SK.ls.set('bingo' + max, drawn); paint();
             SK.speak(letter(n) + n);
         };
-        ctx.bar.append(big(t('Neue Runde'), async () => { if (!drawn.length || await ui.confirm(t('Neue Runde?'), t('Alle gezogenen Zahlen werden gelöscht.'))) { drawn = []; SK.ls.set('bingo' + max, drawn); paint(); } }), big(t('Zahl ziehen'), next, 'primary'));
+        ctx.bar.append(big(t('Neue Runde'), async () => { if (!drawn.length || await ui.confirm(t('Neue Runde?'), t('Alle gezogenen Zahlen werden gelöscht.'))) { end.hide(); drawn = []; SK.ls.set('bingo' + max, drawn); paint(); } }), big(t('Zahl ziehen'), next, 'primary'));
         pane.addEventListener('click', next);
         keys(ctx, next);
         ctx.main.classList.add('bingo');
@@ -251,7 +254,7 @@
         holder.addEventListener('click', spin);
         keys(ctx, spin);
         load(); build();
-        res.textContent = t('Antippen zum Drehen'); ui.fit(res, 90);
+        res.textContent = t('Antippen zum Drehen'); ui.fit(res, 90, { tight: true });
         onSize(ctx, () => ui.fit(res, busy || res.textContent === t('Antippen zum Drehen') ? 90 : 0));
     };
 
@@ -270,10 +273,9 @@
                 timer = setTimeout(cycle, outS * 1000);
             }, inS * 1000);
         };
-        ui.wake(true);
         setTimeout(cycle, 300);
         ctx.bar.append(big(t('Fertig'), () => ui.back(), 'primary'));
-        return () => { run = false; clearTimeout(timer); ui.wake(false); };
+        return () => { run = false; clearTimeout(timer); };
     };
 
     /* ---------- Kalenderblatt: Was ist heute? ---------- */
@@ -292,7 +294,11 @@
             impuls ? { q: impuls.x, label: 'Impuls für die Runde' } : null,
         ].filter(Boolean);
         let i = -1;
-        return SK.cardStage(Object.assign(ctx, { mod: Object.assign({}, ctx.mod, { lvl: false, make: () => { i = (i + 1) % cards.length; return Object.assign({ count: (i + 1) + ' / ' + cards.length }, cards[i]); } }) }));
+        return SK.cardStage(Object.assign(ctx, { mod: Object.assign({}, ctx.mod, { lvl: false, make: () => {
+            i++;
+            if (i >= cards.length) { i = -1; return { end: true, q: ['📅 ' + t('Das war das Kalenderblatt.')], n: t('Mit „Weiter“ beginnt es wieder beim Wochentag.') }; }
+            return Object.assign({ count: (i + 1) + ' / ' + cards.length }, cards[i]);
+        } }) }));
     };
 
     /* ---------- Paare finden ---------- */
@@ -301,7 +307,9 @@
         const box = h('div', { class: 'memo' });
         ctx.main.append(box);
         let open = [], found = 0, moves = 0, lock = false;
+        const end = ui.endCard(ctx, () => start());
         const start = () => {
+            end.hide();
             let pairs;
             if (kind === 'wort') pairs = SK.sample(SK.items('zwillinge').filter(x => x.a && x.a.length < 14 && x.x.length < 22), pairsN).map(p => [p.x.replace(/\s*(\.\.\.|…)\s*$/, ''), p.a]);
             else pairs = SK.sample(SK.items('symbole'), pairsN).map(s => [s.x, kind === 'bildwort' ? s.a : s.x]);
@@ -318,8 +326,8 @@
         const size = () => {
             const n = box.children.length;
             if (!n) return;
-            box.style.setProperty('--n', ui.grid(n, box.clientWidth, box.clientHeight, kind === 'bild' ? .9 : 1.5, 8).cols);
-            SK.$$('.fit', box).forEach(el => ui.fit(el, 160));
+            box.style.setProperty('--n', ui.grid(n, box.clientWidth, box.clientHeight, kind === 'bild' ? .9 : 1.5, 8, true).cols);
+            SK.$$('.fit', box).forEach(el => ui.fit(el, 160, { tight: true }));
         };
         onSize(ctx, size);
         const info = () => { ctx.info.textContent = t('%s von %s Paaren', found, pairsN) + (SK.aud() === 'demenz' ? '' : ' · ' + t('%s Züge', moves)); };
@@ -329,7 +337,7 @@
             if (open.length < 2) return;
             moves++;
             const [[b1, c1], [b2, c2]] = open;
-            if (c1.k === c2.k) { b1.classList.add('done'); b2.classList.add('done'); open = []; found++; if (found === pairsN) { SK.gong(); SK.toast(t('Geschafft! Alle Paare gefunden.'), 4000); } }
+            if (c1.k === c2.k) { b1.classList.add('done'); b2.classList.add('done'); open = []; found++; if (found === pairsN) { SK.gong(); setTimeout(() => { if (found === pairsN) end.show(['🎉 ' + t('Geschafft!'), t('Alle Paare gefunden.')], t('Antippen mischt neu.')); }, 1800); } }
             else { lock = true; setTimeout(() => { b1.classList.remove('up'); b2.classList.remove('up'); open = []; lock = false; }, SK.aud() === 'demenz' ? 2600 : 1500); }
             info();
         };
@@ -344,19 +352,22 @@
         let wordsNow = SK.ls.get('w3', []).slice(0, n);
         const box = h('div', { class: 'w3' });
         ctx.main.append(box);
-        const drawOne = i => { const s = src(), ids = n <= 3 ? s[i % 3] : s[Math.min(i, 2) === 2 ? 2 : i]; const it = SK.draw('w3-' + ids.join(), SK.items(ids)); return it ? it.x : '?'; };
+        let over = false;   // ein Topf (Personen, Orte oder Dinge) war leer und wurde neu gemischt
+        const end = ui.endCard(ctx, () => paint());
+        const told = () => { if (over) { over = false; end.show([t('Einmal ganz durch!'), t('Ein Teil der Wörter war schon komplett dran.')], t('Ab jetzt können bekannte Wörter wiederkommen. Antippen zeigt die neuen Wörter.')); } };
+        const drawOne = i => { const s = src(), ids = n <= 3 ? s[i % 3] : s[Math.min(i, 2) === 2 ? 2 : i]; const r = SK.drawAsk(() => SK.draw('w3-' + ids.join(), SK.items(ids))); if (r.ended) over = true; return r.it ? r.it.x : r.ended ? drawOne(i) : '?'; };
         const paint = () => {
-            box.replaceChildren(...wordsNow.map((w, i) => { const el = h('div', { class: 'fit', text: w }); const cell = h('button', { class: 'w3-cell', type: 'button', title: t('Nur dieses Wort neu ziehen'), onclick: () => { wordsNow[i] = drawOne(i); save(); paint(); } }, el); return cell; }));
+            box.replaceChildren(...wordsNow.map((w, i) => { const el = h('div', { class: 'fit', text: w }); const cell = h('button', { class: 'w3-cell', type: 'button', title: t('Nur dieses Wort neu ziehen'), onclick: () => { wordsNow[i] = drawOne(i); save(); paint(); told(); } }, el); return cell; }));
             /* nebeneinander, untereinander oder in zwei Reihen: Es gewinnt die Aufteilung, in der das kleinste Wort am größten wird */
             const els = SK.$$('.fit', box), k = wordsNow.length;
-            const lay = c => { box.style.setProperty('--c', c); els.forEach(el => ui.fit(el)); return Math.min(...els.map(el => parseFloat(el.style.fontSize))); };
+            const lay = c => { box.style.setProperty('--c', c); els.forEach(el => ui.fit(el, 0, { tight: true })); return Math.min(...els.map(el => parseFloat(el.style.fontSize))); };
             let best = 0, bestC = 1;
             for (const c of [...new Set([1, k, k > 3 ? 2 : 1])]) { const v = lay(c); if (v > best * 1.05) { best = v; bestC = c; } }
             lay(bestC);
             SK.ls.set('w3', wordsNow);
         };
         const save = () => SK.ls.set('w3', wordsNow);
-        const all = () => { wordsNow = Array.from({ length: n }, (_, i) => drawOne(i)); paint(); SK.speak(wordsNow.join(', ')); };
+        const all = () => { if (end.go()) return; wordsNow = Array.from({ length: n }, (_, i) => drawOne(i)); paint(); if (over) told(); else SK.speak(wordsNow.join(', ')); };
         const own = async () => {
             const v = await ui.prompt(t('Eigene Wörter'), t('Wörter mit Komma oder in neuen Zeilen'), wordsNow.join(', '), { multi: true, yes: t('Zeigen') });
             if (v == null) return;
@@ -384,15 +395,15 @@
         if (SK.$('#layer').childElementCount || e.target.matches('input, textarea, select')) return;
         if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); next(); }
         else if ((e.key === 'ArrowLeft' || e.key === 'PageUp') && prev) { e.preventDefault(); prev(); }
-        else if (e.key === 'f' || e.key === 'F') ui.present(!document.body.classList.contains('present'));
-        else if (e.key === 'Escape') { if (document.body.classList.contains('present')) ui.present(false); else ui.back(); }
+        else if (e.key === 'f' || e.key === 'F') ui.present(!ui.presenting());
+        else if (e.key === 'Escape') { if (ui.presenting()) ui.present(false); else ui.back(); }
     });
 
     /** ABC-Runde: Das Thema bleibt stehen, darunter läuft der Buchstabe von A bis Z (oder gemischt). */
     T.abc = ctx => {
         const letters = lettersOf(ctx), random = ctx.opt('order', 'abc') === 'zufall';
         const th = paneOf('q abc-theme', t('Thema')), le = paneOf('a abc-letter');
-        const strip = letterStrip(ctx, letters, c => { if (cur) done.add(cur); done.delete(c); cur = c; hist.push(c); paint(true); });
+        const strip = letterStrip(ctx, letters, c => { end.hide(); if (cur) done.add(cur); done.delete(c); cur = c; hist.push(c); paint(true); });
         const split = h('div', { class: 'split' }, th.pane, le.pane);
         ctx.main.append(split, strip.box);
         let theme = null, seq = [], cur = '', done = new Set(), hist = [], count = '';
@@ -403,16 +414,20 @@
         };
         const paint = say => {
             th.fit.textContent = theme ? theme.x : t('Hier ist noch nichts drin. Über den Stift oben kommen eigene Einträge dazu.');
-            le.fit.textContent = cur || '✔';
+            le.fit.textContent = cur || '✓';
             strip.mark(done, cur);
-            ctx.info.textContent = [cur ? t('Buchstabe %s von %s', done.size + 1, letters.length) : t('Alle Buchstaben waren dran. „Weiter“ zieht ein neues Thema.'), count ? t('Thema') + ' ' + count : ''].filter(Boolean).join(' · ');
+            ctx.info.textContent = [cur ? t('Buchstabe %s von %s', done.size + 1, letters.length) : '', count ? t('Thema') + ' ' + count : ''].filter(Boolean).join(' · ');
             prevBtn.disabled = hist.length < 2;
             layout();
             if (say && cur) SK.speak(cur);
         };
+        const end = ui.endCard(ctx, () => newTheme());
         const newTheme = () => {
+            end.hide();
             const items = SK.items('abc-themen');
-            theme = SK.draw('abc', items);
+            const r = SK.drawAsk(() => SK.draw('abc', items));
+            if (r.ended) return end.show(['🎉 ' + t('Geschafft!'), t('Alle %s Themen waren dran.', r.ended.total)]);
+            theme = r.it;
             if (theme) { const pi = SK.pileInfo('abc', items); count = pi.seen + ' / ' + pi.total; }
             seq = random ? SK.shuffle([...letters]) : [...letters];
             done = new Set(); cur = seq[0]; hist = [cur];
@@ -420,14 +435,15 @@
             if (theme) SK.speak(theme.x + '. ' + cur);
         };
         const next = () => {
-            if (!cur) return newTheme();
+            if (end.go()) return;
             done.add(cur);
             const i = seq.indexOf(cur);
             cur = seq.slice(i + 1).concat(seq.slice(0, i)).find(c => !done.has(c)) || '';
-            if (cur) hist.push(cur);
+            if (!cur) { paint(false); return end.show(['🎉 ' + t('Einmal durchs ganze Alphabet!')], t('Mit „Weiter“ kommt ein neues Thema.')); }
+            hist.push(cur);
             paint(true);
         };
-        const prev = () => { if (hist.length < 2) return; if (cur) hist.pop(); cur = hist[hist.length - 1]; done.delete(cur); paint(true); };
+        const prev = () => { end.hide(); if (hist.length < 2) return; if (cur) hist.pop(); cur = hist[hist.length - 1]; done.delete(cur); paint(true); };
         const prevBtn = h('button', { class: 'btn big', type: 'button', onclick: prev, 'aria-label': t('Zurück') }, ui.icon('prev'));
         ctx.bar.append(prevBtn, big('🔄 ' + t('Neues Thema'), newTheme), h('button', { class: 'btn big primary grow', type: 'button', onclick: next }, t('Weiter'), ui.icon('next')));
         split.addEventListener('click', next);
@@ -441,7 +457,7 @@
         const letters = lettersOf(ctx), n = ctx.opt('n', 1);
         const src = SK.aud() === 'kinder' ? 'kategorien-kinder' : ctx.opt('set', 'gross') === 'klassisch' ? 'kategorien-klassisch' : 'kategorien';
         const le = paneOf('a abc-letter'), ca = paneOf('q abc-theme', n > 1 ? t('Kategorien') : t('Kategorie'));
-        const strip = letterStrip(ctx, letters, c => { if (cur) done.add(cur); cur = c; paint(true); });
+        const strip = letterStrip(ctx, letters, c => { end.hide(); if (cur) done.add(cur); cur = c; paint(true); });
         const split = h('div', { class: 'split' }, le.pane, ca.pane);
         ctx.main.append(split, strip.box);
         let cur = '', cats = [], done = new Set();
@@ -461,12 +477,23 @@
         const newLetter = () => {
             if (cur) done.add(cur);
             let left = letters.filter(c => !done.has(c));
-            if (!left.length) { done = new Set(); left = letters.filter(c => c !== cur); }
+            if (!left.length) { done = new Set(); left = letters.filter(c => c !== cur); msg = t('Alle Buchstaben waren dran.'); }
             cur = SK.pick(left);
         };
-        const newCats = () => { cats = []; for (let i = 0; i < n * 3 && cats.length < n; i++) { const c = SK.draw('slf-' + src, SK.items(src)); if (c && !cats.includes(c.x)) cats.push(c.x); } };
-        const both = () => { newLetter(); newCats(); paint(true); };
-        ctx.bar.append(big('🔤 ' + t('Neuer Buchstabe'), () => { newLetter(); paint(true); }), big('🗂️ ' + t('Neue Kategorie'), () => { newCats(); paint(true); }), h('button', { class: 'btn big primary grow', type: 'button', onclick: both }, t('Beides neu'), ui.icon('next')));
+        const newCats = () => {
+            cats = [];
+            for (let i = 0; i < n * 3 && cats.length < n; i++) {
+                const r = SK.drawAsk(() => SK.draw('slf-' + src, SK.items(src)));
+                if (r.ended) msg = t('Alle %s Kategorien waren dran.', r.ended.total);
+                if (r.it && !cats.includes(r.it.x)) cats.push(r.it.x);
+            }
+        };
+        /* War ein Topf leer, kommt erst der Hinweis und mit dem nächsten Antippen die neue Aufgabe */
+        let msg = '';
+        const end = ui.endCard(ctx, () => paint(true));
+        const draw = f => { if (end.go()) return; f(); paint(!msg); if (msg) end.show(['🎉 ' + msg], t('Ab jetzt wird neu gemischt. Antippen geht weiter.')); msg = ''; };
+        const both = () => draw(() => { newLetter(); newCats(); });
+        ctx.bar.append(big('🔤 ' + t('Neuer Buchstabe'), () => draw(newLetter)), big('🗂️ ' + t('Neue Kategorie'), () => draw(newCats)), h('button', { class: 'btn big primary grow', type: 'button', onclick: both }, t('Beides neu'), ui.icon('next')));
         ctx.info.textContent = t('Wer findet zuerst etwas Passendes?');
         split.addEventListener('click', both);
         stageKeys(ctx, both);
@@ -478,18 +505,23 @@
     T.buchstabe = ctx => {
         const letters = [...SK.loc(ctx.opt('alle', false) ? '_alphabetFull' : '_alphabet')];
         const le = paneOf('q abc-letter');
-        const strip = letterStrip(ctx, letters, c => { if (cur) done.add(cur); done.delete(c); cur = c; paint(); });
+        const strip = letterStrip(ctx, letters, c => { end.hide(); if (cur) done.add(cur); done.delete(c); cur = c; paint(); });
         ctx.main.append(le.pane, strip.box);
         let cur = '', done = new Set();
         const layout = () => { strip.size(); ui.fit(le.fit); };
         const paint = () => { le.fit.textContent = cur || '?'; strip.mark(done, cur); ctx.info.textContent = t('%s von %s gezogen', done.size + (cur ? 1 : 0), letters.length); layout(); };
+        let last = '';
+        const end = ui.endCard(ctx, () => next());
         const next = () => {
+            if (end.go()) return;
             if (cur) done.add(cur);
             let left = letters.filter(c => !done.has(c));
-            if (!left.length) { done = new Set(); left = letters.filter(c => c !== cur); SK.toast(t('Alle Buchstaben waren dran. Es geht von vorn los.')); }
+            if (!left.length) { done = new Set(); last = cur; cur = ''; return end.show(['🎉 ' + t('Alle Buchstaben waren dran.')]); }
+            if (last && left.length > 1) left = left.filter(c => c !== last);
+            last = '';
             cur = SK.pick(left); paint(); SK.speak(cur);
         };
-        ctx.bar.append(big(t('Von vorn'), () => { done = new Set(); cur = ''; paint(); }), h('button', { class: 'btn big primary grow', type: 'button', onclick: next }, t('Ziehen'), ui.icon('next')));
+        ctx.bar.append(big(t('Von vorn'), () => { end.hide(); done = new Set(); cur = ''; paint(); }), h('button', { class: 'btn big primary grow', type: 'button', onclick: next }, t('Ziehen'), ui.icon('next')));
         le.pane.addEventListener('click', next);
         stageKeys(ctx, next);
         onSize(ctx, layout);

@@ -12,3 +12,6 @@ Sie wurden für Drehsel auf lateinische Buchstaben verkleinert (Subset) und ins 
 
 All fonts are licensed under the SIL Open Font License 1.1. They were subset to Latin and converted to WOFF2.
 The subset of Andika is renamed "Drehsel Fibel" because "Andika" and "SIL" are Reserved Font Names.
+
+Worttrennung / Hyphenation: app/assets/hyph.js enthält die deutschen Trennmuster der Deutschsprachigen
+Trennmustermannschaft unter der MIT-Lizenz, siehe MIT-Trennmuster.txt.

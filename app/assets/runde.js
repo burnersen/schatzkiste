@@ -74,7 +74,7 @@
         if (!isWord && !theme) return chooser(ctx);
         const name = theme ? theme.name : key;
         ctx.title.textContent = name;
-        const cards = build(theme, key);
+        let cards = build(theme, key);
         let i = -1;
         const isSaved = () => SK.db.all('r:').some(s => theme ? s.rec.theme === key : s.rec.word === key);
         const saveBtn = ui.ibtn('plus', t('Runde merken'), () => { if (isSaved()) return SK.toast(t('Diese Runde ist schon gemerkt.')); SK.db.put('r:' + SK.uid(), theme ? { name, theme: key } : { name: key, word: key }, 'user'); SK.toast(t('Gemerkt. Die Runde steht jetzt unter „Gemerkte Runden“.')); });
@@ -82,7 +82,7 @@
         const tips = SK.items('leitung-tipps');
         const mod = Object.assign({}, ctx.mod, { lvl: false, solveLabel: 'Auflösung zeigen', make: () => {
             i++;
-            if (i >= cards.length) { i = -1; return { q: [t('Die Runde ist zu Ende.'), '👏'], label: 'Abschluss', n: t('Mit „Weiter“ beginnt eine neue Runde zum selben Thema, mit anderen Fragen.') }; }
+            if (i >= cards.length) { i = -1; cards = build(theme, key); return { end: true, q: ['👏 ' + t('Die Runde ist zu Ende.')], n: t('Mit „Weiter“ beginnt eine neue Runde zum selben Thema, mit anderen Fragen.') }; }
             const c = cards[i], tip = SK.set.tips !== false && !c.a && !c.n && tips.length && (c.phase === 'frage' || c.phase === 'bio') && i % 3 === 1 ? SK.pick(tips).x : '';
             return Object.assign({}, c, { count: (i + 1) + ' / ' + cards.length, a: c.a || (tip ? ' ' : ''), n: c.n || tip, solveLabel: c.a ? 'Auflösung zeigen' : 'Tipp für die Leitung' });
         } });
@@ -107,7 +107,7 @@
             const items = SK.items(ph.x), d = SK.draw('leben:' + ph.x, items);
             if (!d) return null;
             const pi = SK.pileInfo('leben:' + ph.x, items), tip = SK.set.tips !== false && !d.n && tips.length && n++ % 3 === 1 ? SK.pick(tips).x : '';
-            return { q: d.x, a: d.n || tip ? ' ' : '', n: d.n || tip, count: pi.seen + ' / ' + pi.total, solveLabel: d.n ? 'Nachfragen zum Vertiefen' : 'Tipp für die Leitung' };
+            return { q: d.x, a: d.n || tip ? ' ' : '', n: d.n || tip, count: SK.countText(pi), solveLabel: d.n ? 'Nachfragen zum Vertiefen' : 'Tipp für die Leitung' };
         } });
         ctx.tools.prepend(ui.ibtn('edit', t('Inhalte bearbeiten'), () => SK.edit.open(ph.x)));
         return SK.cardStage(Object.assign(ctx, { mod }));

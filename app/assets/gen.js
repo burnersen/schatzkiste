@@ -235,7 +235,7 @@
     G.zahl = ctx => {
         const max = ctx.opt('max', 10), items = Array.from({ length: max }, (_, i) => ({ id: String(i + 1), x: String(i + 1) }));
         const it = SK.draw('zahl' + max, items), pi = SK.pileInfo('zahl' + max, items);
-        if (SK.draw.wrapped) SK.toast(t('Alle Zahlen waren dran. Es geht von vorn los.'));
+        if (!it) return null;
         return { q: it.x, count: t('%s von %s gezogen', pi.seen, pi.total) };
     };
     G.muenze = () => ({ q: SK.rnd(2) ? [t('Kopf'), '🙂'] : [t('Zahl'), '1️⃣'] });

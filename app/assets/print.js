@@ -198,9 +198,10 @@
                     const col = [];
                     while (i < blocks.length) {
                         const b = blocks[i];
-                        if (cy && cy + b.h - b.pad > colH) break;
+                        if ((cy || !fresh) && cy + b.h - b.pad > colH) break;   // auf einem angefangenen Blatt muss auch der erste Baustein einer Spalte passen
                         col.push({ b, y: cy }); cy += b.h; i++;
                     }
+                    if (!col.length) break;
                     cols.push(col); used = Math.max(used, cy);
                 }
                 return { cols, end: i, used };

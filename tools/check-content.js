@@ -2,7 +2,7 @@
 /* Schatzkiste – prüft die mitgelieferten Inhalte (app/content/<Sprache>.*.txt):
      - jede Zeile gehört zu einer Sammlung, jede Sammlung hat Einträge
      - nichts doppelt: innerhalb einer Sammlung kein Text zweimal (auch nicht mit anderen Satzzeichen oder Groß- und Kleinschreibung),
-       längere Texte (ab vier Wörtern) auch nicht in zwei verschiedenen Sammlungen
+       längere Texte (ab vier Wörtern) auch nicht in zwei verschiedenen Sammlungen (Ausnahme: Liedtitel und Liedanfänge)
      - jede Übung aus modules.js findet ihre Sammlung
    Aufruf: node tools/check-content.js [Sprache] [--fix] [--stats]
    --fix entfernt Doppelte (der erste Eintrag bleibt), --stats zeigt die Zahl der Einträge je Sammlung. */
@@ -14,7 +14,9 @@ const lang = args.find(a => /^[a-z]{2}$/.test(a)) || 'de';
 const norm = s => String(s).toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const TAGS = /((?:\s+#[a-zäöüß0-9\-]+)+)\s*$/i;
 /* Sammlungen, die sich Einträge teilen dürfen (dieselbe Frage für Erwachsene und Kinder, Wörter in mehreren Wortlisten) */
-const shareOk = (a, b) => a.replace(/-kinder$/, '') === b.replace(/-kinder$/, '');
+/* Ein Lied darf als Titel zum Ansingen und mit seiner Anfangszeile zum Weitersingen vorkommen: das sind zwei verschiedene Übungen */
+const TITEL = ['liedtitel', 'kinderlieder'], songOk = (a, b) => a === 'lieder' && TITEL.includes(b) || b === 'lieder' && TITEL.includes(a);
+const shareOk = (a, b) => a.replace(/-kinder$/, '') === b.replace(/-kinder$/, '') || songOk(a, b);
 
 const files = fs.readdirSync(dir).filter(f => f.startsWith(lang + '.') && f.endsWith('.txt')).sort();
 const cols = {}, seenIn = {}, seenAll = new Map();
